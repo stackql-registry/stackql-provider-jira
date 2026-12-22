@@ -25,7 +25,7 @@ The `jira` provider maps the Jira Cloud platform REST API (v3) and the Jira Soft
 :::info[Provider Summary] 
 
 total services: __17__  
-total resources: __217__  
+total resources: __218__  
 source project: __[stackql-provider-jira](https://github.com/stackql-registry/stackql-provider-jira)__  
 
 :::

@@ -81,7 +81,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Get the user's default workflow editor. This can be either the new editor or the legacy editor.</td>
+    <td>Get the user's default workflow editor. The legacy workflow editor has been removed, so this always returns `NEW`.</td>
 </tr>
 </tbody>
 </table>
@@ -117,7 +117,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Get the user's default workflow editor. This can be either the new editor or the legacy editor.
+Get the user's default workflow editor. The legacy workflow editor has been removed, so this always returns `NEW`.
 
 ```sql
 SELECT

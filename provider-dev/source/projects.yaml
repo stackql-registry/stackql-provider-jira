@@ -2,7 +2,7 @@ openapi: 3.0.1
 info:
   title: Jira Projects
   description: 'Projects and their configuration: components, versions, roles and role actors, categories, properties, features, templates, types and project policies.'
-  version: 1001.0.0-SNAPSHOT-c708f3bbbb25201455fbb24169cbdc71ef7764bf
+  version: 1001.0.0-SNAPSHOT-b645a4b125af27868e93be51f0205cb9f3c1026d
   x-stackQL-sourceSpec: platform
 paths:
   /rest/api/3/component:
@@ -406,7 +406,7 @@ paths:
       description: |-
         Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.
 
-        Omit cursor for the first page and pass the returned \{@code nextPageCursor\} for subsequent pages. The legacy \{@code startAt\} and \{@code total\} fields are null because an offset and total are not available in cursor mode.
+        Omit cursor for the first page and pass the returned `nextPageCursor` for subsequent pages. The legacy `startAt` and `total` fields are null because an offset and total are not available in cursor mode.
       operationId: listPolicies
       parameters:
         - description: legacy 0-based offset (default 0); only 0 is accepted in cursor mode
@@ -1422,12 +1422,12 @@ paths:
         ***Note: Custom Templates are only supported for Jira Enterprise edition.***
       operationId: liveTemplate
       parameters:
-        - description: optional - The \{@link String\} containing the project key linked to the custom template to retrieve
+        - description: optional - The project key linked to the custom template to retrieve
           in: query
           name: projectId
           schema:
             type: string
-        - description: optional - The \{@link String\} containing the key of the custom template to retrieve
+        - description: optional - The key of the custom template to retrieve
           in: query
           name: templateKey
           schema:
@@ -1469,7 +1469,7 @@ paths:
         ***Note: Custom Templates are only supported for Jira Enterprise edition.***
       operationId: removeTemplate
       parameters:
-        - description: The \{@link String\} containing the key of the custom template to remove
+        - description: The key of the custom template to remove
           in: query
           name: templateKey
           required: true
@@ -1786,18 +1786,25 @@ paths:
                 - deleted
               type: string
             type: array
-        - description: EXPERIMENTAL. A list of project properties to return for the project. This parameter accepts a comma-separated list.
+        - description: A list of project properties to return for the project. This parameter accepts a comma-separated list.
           in: query
           name: properties
           schema:
             items:
               $ref: '#/components/schemas/StringList'
             type: array
-        - description: EXPERIMENTAL. A query string used to search properties. The query string cannot be specified using a JSON object. For example, to search for the value of `nested` from `{"something":{"nested":1,"other":2}}` use `[thepropertykey].something.nested=1`. Note that the propertyQuery key is enclosed in square brackets to enable searching where the propertyQuery key includes dot (.) or equals (=) characters. Note that `thepropertykey` is only returned when included in `properties`.
+        - description: A query string used to search properties. The query string cannot be specified using a JSON object. For example, to search for the value of `nested` from `{"something":{"nested":1,"other":2}}` use `[thepropertykey].something.nested=1`. Note that the propertyQuery key is enclosed in square brackets to enable searching where the propertyQuery key includes dot (.) or equals (=) characters. Note that `thepropertykey` is only returned when included in `properties`.
           in: query
           name: propertyQuery
           schema:
             type: string
+        - description: EXPERIMENTAL. When true, projects without an issue update are sorted last when ordering by `lastIssueUpdatedTime`, in either direction. Ignored for other `orderBy` fields. Requires `expand=insight`, otherwise no project has issue update data to sort by.
+          in: query
+          name: nullsLast
+          schema:
+            default: false
+            description: EXPERIMENTAL. Sort projects without a last issue update last when ordering by lastIssueUpdatedTime. Ignored for other orderBy fields. Requires expand=insight.
+            type: boolean
       responses:
         '200':
           content:
@@ -7436,7 +7443,6 @@ components:
             - com.pyxis.greenhopper.jira:gh-cross-team-planning-template
             - com.atlassian.servicedesk:simplified-it-service-management
             - com.atlassian.servicedesk:simplified-it-service-management-basic
-            - com.atlassian.servicedesk:simplified-it-service-management-operations
             - com.atlassian.servicedesk:simplified-internal-service-desk
             - com.atlassian.servicedesk:simplified-external-service-desk
             - com.atlassian.servicedesk:simplified-hr-service-desk

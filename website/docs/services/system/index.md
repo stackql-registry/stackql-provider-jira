@@ -18,7 +18,7 @@ system service documentation.
 
 :::info[Service Summary]
 
-total resources: __22__  
+total resources: __23__  
 
 :::
 
@@ -26,6 +26,7 @@ total resources: __22__
 <div class="row">
 <div class="providerDocColumn">
 <a href="/services/system/advanced_settings/">advanced_settings</a><br />
+<a href="/services/system/agent_session_repositories/">agent_session_repositories</a><br />
 <a href="/services/system/agent_sessions/">agent_sessions</a><br />
 <a href="/services/system/announcement_banners/">announcement_banners</a><br />
 <a href="/services/system/application_properties/">application_properties</a><br />

@@ -2,7 +2,7 @@ openapi: 3.0.1
 info:
   title: Jira Workflows
   description: Workflows, workflow schemes and their drafts and project associations, statuses and status categories.
-  version: 1001.0.0-SNAPSHOT-c708f3bbbb25201455fbb24169cbdc71ef7764bf
+  version: 1001.0.0-SNAPSHOT-b645a4b125af27868e93be51f0205cb9f3c1026d
   x-stackQL-sourceSpec: platform
 paths:
   /rest/api/3/status:
@@ -750,7 +750,7 @@ paths:
       description: |-
         Returns a workflow and related statuses for a specified workflow id and version number.
 
-        **Note:** Stored workflow data expires after 60 days. Additionally, no data from before the 30th of October 2025 is available.
+        **Note:** Stored workflow data expires after 365 days.
 
         **[Permissions](#permissions) required:**
 
@@ -771,7 +771,7 @@ paths:
         '200':
           content:
             application/json:
-              example: '{"statuses":[{"description":"An example status description.","id":"10003","name":"To Do","scope":{"type":"GLOBAL"},"statusCategory":"To Do Category","statusReference":"10003"}],"workflows":[{"created":"2025-10-20 02:32:12.410331","description":"An example workflow description.","id":"c5ef565c-1b1e-427e-bc3b-e677b0dc027c","lastUpdateAuthorAAID":"123456789","name":"Example Workflow","scope":{"type":"GLOBAL"},"startPointLayout":{"x":20.0,"y":40.0},"statuses":[{"deprecated":false,"layout":{"x":10.0,"y":20.0},"properties":{},"statusReference":"10003"}],"transitions":[],"updated":"2025-11-21 03:20:39.15096","version":{"id":"93a7cb12-c503-442a-9e09-654eb7f4dfe2","versionNumber":4}}]}'
+              example: '{"statuses":[{"description":"An example status description.","id":"10003","name":"To Do","scope":{"type":"GLOBAL"},"statusCategory":"To Do Category","statusReference":"10003"}],"workflows":[{"changeSummary":{"fromVersion":3,"summary":"Added a Done status and a transition to it.","writtenAt":"2025-11-21 03:20:39.672"},"created":"2025-10-20 02:32:12.410331","description":"An example workflow description.","id":"c5ef565c-1b1e-427e-bc3b-e677b0dc027c","lastUpdateAuthorAAID":"123456789","name":"Example Workflow","scope":{"type":"GLOBAL"},"startPointLayout":{"x":20.0,"y":40.0},"statuses":[{"deprecated":false,"layout":{"x":10.0,"y":20.0},"properties":{},"statusReference":"10003"}],"transitions":[],"updated":"2025-11-21 03:20:39.15096","version":{"id":"93a7cb12-c503-442a-9e09-654eb7f4dfe2","versionNumber":4}}]}'
               schema:
                 $ref: '#/components/schemas/WorkflowHistoryReadResponseDTO'
           description: Returned if the request is successful.
@@ -802,7 +802,7 @@ paths:
       description: |-
         Returns a list of workflow history entries for a specified workflow id.
 
-        **Note:** Stored workflow data expires after 60 days. Additionally, no data from before the 30th of October 2025 is available.
+        **Note:** Stored workflow data expires after 365 days.
 
         **[Permissions](#permissions) required:**
 
@@ -830,7 +830,7 @@ paths:
         '200':
           content:
             application/json:
-              example: '{"entries":[{"isIntermediate":false,"workflowId":"c5ef565c-1b1e-427e-bc3b-e677b0dc027c","workflowVersion":4,"writtenAt":"2025-11-20 02:21:19.598"},{"isIntermediate":true,"workflowId":"c5ef565c-1b1e-427e-bc3b-e677b0dc027c","workflowVersion":3,"writtenAt":"2025-11-19 02:23:17.465"}]}'
+              example: '{"entries":[{"changeSummary":{"fromVersion":3,"summary":"Added a Done status and a transition to it.","writtenAt":"2025-11-20 02:21:20.112"},"isIntermediate":false,"workflowId":"c5ef565c-1b1e-427e-bc3b-e677b0dc027c","workflowVersion":4,"writtenAt":"2025-11-20 02:21:19.598"},{"isIntermediate":true,"workflowId":"c5ef565c-1b1e-427e-bc3b-e677b0dc027c","workflowVersion":3,"writtenAt":"2025-11-19 02:23:17.465"}]}'
               schema:
                 $ref: '#/components/schemas/WorkflowHistoryListResponseDTO'
           description: Returned if the request is successful.
@@ -2210,8 +2210,8 @@ paths:
       x-atlassian-connect-scope: INACCESSIBLE
   /rest/api/3/workflows/defaultEditor:
     get:
-      deprecated: false
-      description: Get the user's default workflow editor. This can be either the new editor or the legacy editor.
+      deprecated: true
+      description: Get the user's default workflow editor. The legacy workflow editor has been removed, so this always returns `NEW`.
       operationId: getDefaultEditor
       parameters: []
       responses:
@@ -2238,6 +2238,11 @@ paths:
           scopes:
             - read:workflow:jira
           state: Beta
+      x-changes:
+        - announced: '2026-12-15'
+          details: https://developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-3707
+          effective: '2027-06-15'
+          type: removed
       x-atlassian-connect-scope: INACCESSIBLE
   /rest/api/3/workflows/preview:
     post:
@@ -2416,7 +2421,8 @@ paths:
                   statusCategory: DONE
                   statusReference: 6b3fc04d-3316-46c5-a257-65751aeb8849
               workflows:
-                - defaultStatusMappings:
+                - changeSummary: Added a Done status and a transition to it.
+                  defaultStatusMappings:
                     - newStatusReference: '10011'
                       oldStatusReference: '10010'
                   description: ''
@@ -2561,7 +2567,8 @@ paths:
                     statusCategory: DONE
                     statusReference: 6b3fc04d-3316-46c5-a257-65751aeb8849
                 workflows:
-                  - defaultStatusMappings:
+                  - changeSummary: Added a Done status and a transition to it.
+                    defaultStatusMappings:
                       - newStatusReference: '10011'
                         oldStatusReference: '10010'
                     description: ''
@@ -6433,6 +6440,21 @@ components:
       additionalProperties: false
       description: The workflow stored for the specified version.
       properties:
+        changeSummary:
+          description: The description of the changes made by the update that created this workflow version. This is omitted if no description was provided.
+          additionalProperties: false
+          properties:
+            fromVersion:
+              description: The workflow version that the update was made from.
+              format: int64
+              type: integer
+            summary:
+              description: The description of the changes.
+              type: string
+            writtenAt:
+              description: The timestamp when the description was last written.
+              type: string
+          type: object
         created:
           type: string
         description:
@@ -6468,6 +6490,21 @@ components:
       additionalProperties: false
       description: A single entry in the WorkflowHistoryPage.
       properties:
+        changeSummary:
+          description: The description of the changes made by the update that created this workflow version. This is omitted if no description was provided, or if the version is an intermediate workflow state.
+          additionalProperties: false
+          properties:
+            fromVersion:
+              description: The workflow version that the update was made from.
+              format: int64
+              type: integer
+            summary:
+              description: The description of the changes.
+              type: string
+            writtenAt:
+              description: The timestamp when the description was last written.
+              type: string
+          type: object
         isIntermediate:
           description: Whether the version is an intermediate workflow state, sometimes created during workflow updates.
           type: boolean
@@ -6969,6 +7006,11 @@ components:
       description: The details of the workflows to update.
       maximum: 20
       properties:
+        changeSummary:
+          description: A description of the changes made by this update, shown against the new version in the workflow's history. It can't contain control characters, and a blank value is treated as not provided.
+          maxLength: 2048
+          nullable: true
+          type: string
         defaultStatusMappings:
           description: The mapping of old to new status ID.
           items:
@@ -7822,6 +7864,21 @@ components:
       properties:
         id:
           description: The workflow ID.
+          type: string
+      type: object
+    WorkflowChangeSummary:
+      additionalProperties: false
+      description: A description of the changes that a workflow update made, provided by a user.
+      properties:
+        fromVersion:
+          description: The workflow version that the update was made from.
+          format: int64
+          type: integer
+        summary:
+          description: The description of the changes.
+          type: string
+        writtenAt:
+          description: The timestamp when the description was last written.
           type: string
       type: object
     WorkflowLayout:

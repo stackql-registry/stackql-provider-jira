@@ -82,6 +82,11 @@ Returned if the request is successful.
     <td>The display URL of Confluence. (wire: displayUrlConfluence)</td>
 </tr>
 <tr>
+    <td><CopyableCode code="display_url_csm_help_seeker" /></td>
+    <td><code>string</code></td>
+    <td>The display URL of the CSM support site. (wire: displayUrlCSMHelpSeeker)</td>
+</tr>
+<tr>
     <td><CopyableCode code="display_url_servicedesk_help_center" /></td>
     <td><code>string</code></td>
     <td>The display URL of the Servicedesk Help Center. (wire: displayUrlServicedeskHelpCenter)</td>
@@ -192,6 +197,7 @@ build_number,
 deployment_type,
 display_url,
 display_url_confluence,
+display_url_csm_help_seeker,
 display_url_servicedesk_help_center,
 health_checks,
 scm_info,

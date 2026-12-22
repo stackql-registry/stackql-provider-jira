@@ -104,7 +104,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-cursor"><code>cursor</code></a></td>
-    <td>Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.&lt;br /&gt;&lt;br /&gt;Omit cursor for the first page and pass the returned \&#123;@code nextPageCursor\&#125; for subsequent pages. The legacy \&#123;@code startAt\&#125; and \&#123;@code total\&#125; fields are null because an offset and total are not available in cursor mode.</td>
+    <td>Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.&lt;br /&gt;&lt;br /&gt;Omit cursor for the first page and pass the returned `nextPageCursor` for subsequent pages. The legacy `startAt` and `total` fields are null because an offset and total are not available in cursor mode.</td>
 </tr>
 <tr>
     <td><a href="#apply"><CopyableCode code="apply" /></a></td>
@@ -174,7 +174,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.&lt;br /&gt;&lt;br /&gt;Omit cursor for the first page and pass the returned \&#123;@code nextPageCursor\&#125; for subsequent pages. The legacy \&#123;@code startAt\&#125; and \&#123;@code total\&#125; fields are null because an offset and total are not available in cursor mode.
+Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.&lt;br /&gt;&lt;br /&gt;Omit cursor for the first page and pass the returned `nextPageCursor` for subsequent pages. The legacy `startAt` and `total` fields are null because an offset and total are not available in cursor mode.
 
 ```sql
 SELECT

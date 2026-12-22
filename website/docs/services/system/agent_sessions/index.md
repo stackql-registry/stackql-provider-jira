@@ -64,6 +64,13 @@ The following methods are available for this resource:
     <td></td>
     <td>Starts the same agent on between 1 and 50 issues, with an optional prompt shared by every invocation. Supply numeric issue-ID strings, and a Rovo agent ID. Session-start outcomes are returned inline; the agent's work continues asynchronously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  Global bulk change &#91;permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-global-permissions/).&lt;br /&gt; *  Browse &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) in all projects that contain the selected issues.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.</td>
 </tr>
+<tr>
+    <td><a href="#search"><CopyableCode code="search" /></a></td>
+    <td><CopyableCode code="exec" /></td>
+    <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
+    <td></td>
+    <td>Lists public summaries of the supported agent sessions on between 1 and 20 work items. Each work item is authorized and paged independently: pass a work item's nextCursor as its cursor to read its next page. A page can be empty and still return a nextCursor. A work item that is missing or not visible returns JIRA\_WORK\_ITEM\_NOT\_VISIBLE without affecting the other work items. Summaries contain no conversation content.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** for each work item,&lt;br /&gt;&lt;br /&gt; *  Browse &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) in the project that contains the work item.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the work item.</td>
+</tr>
 </tbody>
 </table>
 
@@ -96,7 +103,8 @@ EXEC variables use wire (API) names.
     defaultValue="start_batch"
     values={[
         { label: 'start_batch', value: 'start_batch' },
-        { label: 'start_uniform', value: 'start_uniform' }
+        { label: 'start_uniform', value: 'start_uniform' },
+        { label: 'search', value: 'search' }
     ]}
 >
 <TabItem value="start_batch">
@@ -127,6 +135,20 @@ EXEC jira.system.agent_sessions.start_uniform
 "clientMutationId": "{{ clientMutationId }}", 
 "issueIds": "{{ issueIds }}", 
 "userPrompt": "{{ userPrompt }}"
+}'
+;
+```
+</TabItem>
+<TabItem value="search">
+
+Lists public summaries of the supported agent sessions on between 1 and 20 work items. Each work item is authorized and paged independently: pass a work item's nextCursor as its cursor to read its next page. A page can be empty and still return a nextCursor. A work item that is missing or not visible returns JIRA\_WORK\_ITEM\_NOT\_VISIBLE without affecting the other work items. Summaries contain no conversation content.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** for each work item,&lt;br /&gt;&lt;br /&gt; *  Browse &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) in the project that contains the work item.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the work item.
+
+```sql
+EXEC jira.system.agent_sessions.search 
+@cloud_id='{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set 
+@@json=
+'{
+"workItems": "{{ workItems }}"
 }'
 ;
 ```

@@ -367,6 +367,9 @@ export const METHOD_RULES = [
   // ----------------------------------------------------------------- system
   { service: 'system', verb: 'post', re: P(`${A}/agents/bulk/invoke/batch`), resource: 'agent_sessions', method: 'start_batch', sqlVerb: 'exec' },
   { service: 'system', verb: 'post', re: P(`${A}/agents/bulk/invoke/uniform`), resource: 'agent_sessions', method: 'start_uniform', sqlVerb: 'exec' },
+  // session summaries for 1 to 20 work items, each paged by its own cursor in the body: a procedure, not a row source
+  { service: 'system', verb: 'post', re: P(`${A}/agents/sessions/search`), resource: 'agent_sessions', method: 'search', sqlVerb: 'exec' },
+  { service: 'system', verb: 'get', re: P(`${A}/issue/{}/agents/sessions/{}/repositories`), resource: 'agent_session_repositories', method: 'get', sqlVerb: 'select', objectKey: '' },
   { service: 'system', verb: 'post', re: P(`${A}/expression/analyse`), resource: 'expressions', method: 'analyse', sqlVerb: 'exec' },
   { service: 'system', verb: 'post', re: P(`${A}/expression/evaluate`), resource: 'expressions', method: 'evaluate', sqlVerb: 'exec' },
   { service: 'system', verb: 'post', re: P(`${A}/forge/panel/action/bulk/async`), resource: 'issue_panels', method: 'bulk_pin', sqlVerb: 'exec' },
