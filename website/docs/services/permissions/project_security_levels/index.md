@@ -106,7 +106,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_key_or_id"><code>project_key_or_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns all &#91;issue security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) levels for the project that the user has access to.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) for the project, however, issue security levels are only returned for authenticated user with *Set Issue Security* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) for the project.</td>
+    <td>Returns all &#91;issue security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) levels for the project that the user has access to.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) for the project, however, issue security levels are only returned for authenticated user with *Set Issue Security* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) for the project.</td>
 </tr>
 </tbody>
 </table>
@@ -147,7 +147,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns all &#91;issue security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) levels for the project that the user has access to.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) for the project, however, issue security levels are only returned for authenticated user with *Set Issue Security* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) for the project.
+Returns all &#91;issue security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) levels for the project that the user has access to.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) for the project, however, issue security levels are only returned for authenticated user with *Set Issue Security* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) for the project.
 
 ```sql
 SELECT

@@ -183,49 +183,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns an issue priority. To fetch multiple priorities at once, use &#91;Search priorities&#93;(#api-rest-api-3-priority-search-get) instead.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Returns an issue priority. To fetch multiple priorities at once, use &#91;Search priorities&#93;(#api-rest-api-3-priority-search-get) instead.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-priority_name"><code>priority_name</code></a>, <a href="#parameter-only_default"><code>only_default</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of priorities. The list can contain all priorities or a subset determined by any combination of these criteria:&lt;br /&gt;&lt;br /&gt; *  a list of priority IDs. Any invalid priority IDs are ignored.&lt;br /&gt; *  a list of project IDs. Only priorities that are available in these projects will be returned. Any invalid project IDs are ignored.&lt;br /&gt; *  whether the field configuration is a default. This returns priorities from company-managed (classic) projects only, as there is no concept of default priorities in team-managed projects.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `onlyDefault` parameter is deprecated and will be removed at a later date. See &#91;CHANGE-1655&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1655).&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `isDefault` property of priorities is deprecated and will be removed at a later date. See &#91;CHANGE-1655&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1655).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of priorities. The list can contain all priorities or a subset determined by any combination of these criteria:<br /><br /> *  a list of priority IDs. Any invalid priority IDs are ignored.<br /> *  a list of project IDs. Only priorities that are available in these projects will be returned. Any invalid project IDs are ignored.<br /> *  whether the field configuration is a default. This returns priorities from company-managed (classic) projects only, as there is no concept of default priorities in team-managed projects.<br /><br />**Deprecation notice:** The `onlyDefault` parameter is deprecated and will be removed at a later date. See &#91;CHANGE-1655&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1655).<br /><br />**Deprecation notice:** The `isDefault` property of priorities is deprecated and will be removed at a later date. See &#91;CHANGE-1655&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1655).<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-status_color"><code>status_color</code></a></td>
     <td></td>
-    <td>Creates an issue priority.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates an issue priority.<br /><br />**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates an issue priority.&lt;br /&gt;&lt;br /&gt;At least one request body parameter must be defined.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates an issue priority.<br /><br />At least one request body parameter must be defined.<br /><br />**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes an issue priority.&lt;br /&gt;&lt;br /&gt;This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes an issue priority.<br /><br />This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#set_default"><CopyableCode code="set_default" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-id"><code>id</code></a></td>
     <td></td>
-    <td>Sets default issue priority.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Sets default issue priority.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#move"><CopyableCode code="move" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-ids"><code>ids</code></a></td>
     <td></td>
-    <td>Changes the order of issue priorities.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Changes the order of issue priorities.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -302,7 +302,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns an issue priority. To fetch multiple priorities at once, use &#91;Search priorities&#93;(#api-rest-api-3-priority-search-get) instead.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Returns an issue priority. To fetch multiple priorities at once, use &#91;Search priorities&#93;(#api-rest-api-3-priority-search-get) instead.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 SELECT
@@ -323,7 +323,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of priorities. The list can contain all priorities or a subset determined by any combination of these criteria:&lt;br /&gt;&lt;br /&gt; *  a list of priority IDs. Any invalid priority IDs are ignored.&lt;br /&gt; *  a list of project IDs. Only priorities that are available in these projects will be returned. Any invalid project IDs are ignored.&lt;br /&gt; *  whether the field configuration is a default. This returns priorities from company-managed (classic) projects only, as there is no concept of default priorities in team-managed projects.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `onlyDefault` parameter is deprecated and will be removed at a later date. See &#91;CHANGE-1655&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1655).&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `isDefault` property of priorities is deprecated and will be removed at a later date. See &#91;CHANGE-1655&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1655).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Returns a &#91;paginated&#93;(#pagination) list of priorities. The list can contain all priorities or a subset determined by any combination of these criteria:<br /><br /> *  a list of priority IDs. Any invalid priority IDs are ignored.<br /> *  a list of project IDs. Only priorities that are available in these projects will be returned. Any invalid project IDs are ignored.<br /> *  whether the field configuration is a default. This returns priorities from company-managed (classic) projects only, as there is no concept of default priorities in team-managed projects.<br /><br />**Deprecation notice:** The `onlyDefault` parameter is deprecated and will be removed at a later date. See &#91;CHANGE-1655&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1655).<br /><br />**Deprecation notice:** The `isDefault` property of priorities is deprecated and will be removed at a later date. See &#91;CHANGE-1655&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1655).<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 SELECT
@@ -362,7 +362,7 @@ AND expand = '{{ expand }}'
 >
 <TabItem value="create">
 
-Creates an issue priority.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates an issue priority.<br /><br />**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.issue_attributes.priorities (
@@ -430,7 +430,7 @@ id
 >
 <TabItem value="replace">
 
-Updates an issue priority.&lt;br /&gt;&lt;br /&gt;At least one request body parameter must be defined.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates an issue priority.<br /><br />At least one request body parameter must be defined.<br /><br />**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 REPLACE jira.issue_attributes.priorities
@@ -458,7 +458,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Deletes an issue priority.&lt;br /&gt;&lt;br /&gt;This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes an issue priority.<br /><br />This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.issue_attributes.priorities
@@ -483,7 +483,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="set_default">
 
-Sets default issue priority.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Sets default issue priority.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.issue_attributes.priorities.set_default 
@@ -497,7 +497,7 @@ EXEC jira.issue_attributes.priorities.set_default
 </TabItem>
 <TabItem value="move">
 
-Changes the order of issue priorities.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Changes the order of issue priorities.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.issue_attributes.priorities.move 

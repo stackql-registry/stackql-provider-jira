@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-field_name"><code>field_name</code></a>, <a href="#parameter-field_value"><code>field_value</code></a>, <a href="#parameter-predicate_name"><code>predicate_name</code></a>, <a href="#parameter-predicate_value"><code>predicate_value</code></a>, <a href="#parameter-max_results"><code>max_results</code></a></td>
-    <td>Returns the JQL search auto complete suggestions for a field.&lt;br /&gt;&lt;br /&gt;Suggestions can be obtained by providing:&lt;br /&gt;&lt;br /&gt; *  `fieldName` to get a list of all values for the field.&lt;br /&gt; *  `fieldName` and `fieldValue` to get a list of values containing the text in `fieldValue`.&lt;br /&gt; *  `fieldName` and `predicateName` to get a list of all predicate values for the field.&lt;br /&gt; *  `fieldName`, `predicateName`, and `predicateValue` to get a list of predicate values containing the text in `predicateValue`.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns the JQL search auto complete suggestions for a field.<br /><br />Suggestions can be obtained by providing:<br /><br /> *  `fieldName` to get a list of all values for the field.<br /> *  `fieldName` and `fieldValue` to get a list of values containing the text in `fieldValue`.<br /> *  `fieldName` and `predicateName` to get a list of all predicate values for the field.<br /> *  `fieldName`, `predicateName`, and `predicateValue` to get a list of predicate values containing the text in `predicateValue`.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 </tbody>
 </table>
@@ -147,7 +147,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns the JQL search auto complete suggestions for a field.&lt;br /&gt;&lt;br /&gt;Suggestions can be obtained by providing:&lt;br /&gt;&lt;br /&gt; *  `fieldName` to get a list of all values for the field.&lt;br /&gt; *  `fieldName` and `fieldValue` to get a list of values containing the text in `fieldValue`.&lt;br /&gt; *  `fieldName` and `predicateName` to get a list of all predicate values for the field.&lt;br /&gt; *  `fieldName`, `predicateName`, and `predicateValue` to get a list of predicate values containing the text in `predicateValue`.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns the JQL search auto complete suggestions for a field.<br /><br />Suggestions can be obtained by providing:<br /><br /> *  `fieldName` to get a list of all values for the field.<br /> *  `fieldName` and `fieldValue` to get a list of values containing the text in `fieldValue`.<br /> *  `fieldName` and `predicateName` to get a list of all predicate values for the field.<br /> *  `fieldName`, `predicateName`, and `predicateValue` to get a list of predicate values containing the text in `predicateValue`.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 SELECT

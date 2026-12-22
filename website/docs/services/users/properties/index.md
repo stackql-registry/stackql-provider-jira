@@ -113,28 +113,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-user_key"><code>user_key</code></a>, <a href="#parameter-username"><code>username</code></a></td>
-    <td>Returns the value of a user's property. If no property key is provided &#91;Get user property keys&#93;(#api-rest-api-3-user-properties-get) is called.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to get a property from any user.&lt;br /&gt; *  Access to Jira, to get a property from the calling user's record.</td>
+    <td>Returns the value of a user's property. If no property key is provided &#91;Get user property keys&#93;(#api-rest-api-3-user-properties-get) is called.<br /><br />Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to get a property from any user.<br /> *  Access to Jira, to get a property from the calling user's record.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-user_key"><code>user_key</code></a>, <a href="#parameter-username"><code>username</code></a></td>
-    <td>Returns the keys of all properties for a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to access the property keys on any user.&lt;br /&gt; *  Access to Jira, to access the calling user's property keys.</td>
+    <td>Returns the keys of all properties for a user.<br /><br />Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to access the property keys on any user.<br /> *  Access to Jira, to access the calling user's property keys.</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-user_key"><code>user_key</code></a>, <a href="#parameter-username"><code>username</code></a></td>
-    <td>Sets the value of a user's property. Use this resource to store custom data against a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set a property on any user.&lt;br /&gt; *  Access to Jira, to set a property on the calling user's record.</td>
+    <td>Sets the value of a user's property. Use this resource to store custom data against a user.<br /><br />Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set a property on any user.<br /> *  Access to Jira, to set a property on the calling user's record.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-user_key"><code>user_key</code></a>, <a href="#parameter-username"><code>username</code></a></td>
-    <td>Deletes a property from a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to delete a property from any user.&lt;br /&gt; *  Access to Jira, to delete a property from the calling user's record.</td>
+    <td>Deletes a property from a user.<br /><br />Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to delete a property from any user.<br /> *  Access to Jira, to delete a property from the calling user's record.</td>
 </tr>
 </tbody>
 </table>
@@ -191,7 +191,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the value of a user's property. If no property key is provided &#91;Get user property keys&#93;(#api-rest-api-3-user-properties-get) is called.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to get a property from any user.&lt;br /&gt; *  Access to Jira, to get a property from the calling user's record.
+Returns the value of a user's property. If no property key is provided &#91;Get user property keys&#93;(#api-rest-api-3-user-properties-get) is called.<br /><br />Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to get a property from any user.<br /> *  Access to Jira, to get a property from the calling user's record.
 
 ```sql
 SELECT
@@ -208,7 +208,7 @@ AND username = '{{ username }}'
 </TabItem>
 <TabItem value="list">
 
-Returns the keys of all properties for a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to access the property keys on any user.&lt;br /&gt; *  Access to Jira, to access the calling user's property keys.
+Returns the keys of all properties for a user.<br /><br />Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to access the property keys on any user.<br /> *  Access to Jira, to access the calling user's property keys.
 
 ```sql
 SELECT
@@ -235,7 +235,7 @@ AND username = '{{ username }}'
 >
 <TabItem value="replace">
 
-Sets the value of a user's property. Use this resource to store custom data against a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set a property on any user.&lt;br /&gt; *  Access to Jira, to set a property on the calling user's record.
+Sets the value of a user's property. Use this resource to store custom data against a user.<br /><br />Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set a property on any user.<br /> *  Access to Jira, to set a property on the calling user's record.
 
 ```sql
 REPLACE jira.users.properties
@@ -262,7 +262,7 @@ AND username = '{{ username}}';
 >
 <TabItem value="delete">
 
-Deletes a property from a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to delete a property from any user.&lt;br /&gt; *  Access to Jira, to delete a property from the calling user's record.
+Deletes a property from a user.<br /><br />Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to delete a property from any user.<br /> *  Access to Jira, to delete a property from the calling user's record.
 
 ```sql
 DELETE FROM jira.users.properties

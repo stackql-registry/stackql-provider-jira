@@ -156,7 +156,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-query"><code>query</code></a>, <a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-order_by"><code>order_by</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of fields in the trash. The list may be restricted to fields whose field name or description partially match a string.&lt;br /&gt;&lt;br /&gt;Only custom fields can be queried, `type` must be set to `custom`.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of fields in the trash. The list may be restricted to fields whose field name or description partially match a string.<br /><br />Only custom fields can be queried, `type` must be set to `custom`.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -222,7 +222,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of fields in the trash. The list may be restricted to fields whose field name or description partially match a string.&lt;br /&gt;&lt;br /&gt;Only custom fields can be queried, `type` must be set to `custom`.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a &#91;paginated&#93;(#pagination) list of fields in the trash. The list may be restricted to fields whose field name or description partially match a string.<br /><br />Only custom fields can be queried, `type` must be set to `custom`.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT

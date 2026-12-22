@@ -188,7 +188,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-epic_id_or_key"><code>epic_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Moves (ranks) an epic before or after a given epic.&lt;br /&gt;&lt;br /&gt;If rankCustomFieldId is not defined, the default rank field will be used.&lt;br /&gt;&lt;br /&gt;**Note:** This operation does not work for epics in next-gen projects.</td>
+    <td>Moves (ranks) an epic before or after a given epic.<br /><br />If rankCustomFieldId is not defined, the default rank field will be used.<br /><br />**Note:** This operation does not work for epics in next-gen projects.</td>
 </tr>
 </tbody>
 </table>
@@ -367,7 +367,7 @@ EXEC jira.agile.epics.move_issues
 </TabItem>
 <TabItem value="rank">
 
-Moves (ranks) an epic before or after a given epic.&lt;br /&gt;&lt;br /&gt;If rankCustomFieldId is not defined, the default rank field will be used.&lt;br /&gt;&lt;br /&gt;**Note:** This operation does not work for epics in next-gen projects.
+Moves (ranks) an epic before or after a given epic.<br /><br />If rankCustomFieldId is not defined, the default rank field will be used.<br /><br />**Note:** This operation does not work for epics in next-gen projects.
 
 ```sql
 EXEC jira.agile.epics.rank 

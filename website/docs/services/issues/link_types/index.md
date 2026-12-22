@@ -143,35 +143,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-issue_link_type_id"><code>issue_link_type_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns an issue link type.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project in the site.</td>
+    <td>Returns an issue link type.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project in the site.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a list of all issue link types.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project in the site.</td>
+    <td>Returns a list of all issue link types.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project in the site.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Creates an issue link type. Use this operation to create descriptions of the reasons why issues are linked. The issue link type consists of a name and descriptions for a link's inward and outward relationships.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates an issue link type. Use this operation to create descriptions of the reasons why issues are linked. The issue link type consists of a name and descriptions for a link's inward and outward relationships.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_link_type_id"><code>issue_link_type_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates an issue link type.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates an issue link type.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-issue_link_type_id"><code>issue_link_type_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes an issue link type.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes an issue link type.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -213,7 +213,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns an issue link type.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project in the site.
+Returns an issue link type.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project in the site.
 
 ```sql
 SELECT
@@ -230,7 +230,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list">
 
-Returns a list of all issue link types.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project in the site.
+Returns a list of all issue link types.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project in the site.
 
 ```sql
 SELECT
@@ -258,7 +258,7 @@ WHERE cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="create">
 
-Creates an issue link type. Use this operation to create descriptions of the reasons why issues are linked. The issue link type consists of a name and descriptions for a link's inward and outward relationships.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates an issue link type. Use this operation to create descriptions of the reasons why issues are linked. The issue link type consists of a name and descriptions for a link's inward and outward relationships.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.issues.link_types (
@@ -331,7 +331,7 @@ self
 >
 <TabItem value="replace">
 
-Updates an issue link type.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates an issue link type.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 REPLACE jira.issues.link_types
@@ -364,7 +364,7 @@ self;
 >
 <TabItem value="delete">
 
-Deletes an issue link type.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes an issue link type.<br /><br />To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.issues.link_types

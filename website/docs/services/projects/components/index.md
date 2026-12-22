@@ -285,49 +285,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a component.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for project containing the component.</td>
+    <td>Returns a component.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for project containing the component.</td>
 </tr>
 <tr>
     <td><a href="#list_by_project"><CopyableCode code="list_by_project" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-order_by"><code>order_by</code></a>, <a href="#parameter-component_source"><code>component_source</code></a>, <a href="#parameter-query"><code>query</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of all components in a project. See the &#91;Get project components&#93;(#api-rest-api-3-project-projectIdOrKey-components-get) resource if you want to get a full list of versions without pagination.&lt;br /&gt;&lt;br /&gt;If your project uses Compass components, this API will return a list of Compass components that are linked to issues in that project.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of all components in a project. See the &#91;Get project components&#93;(#api-rest-api-3-project-projectIdOrKey-components-get) resource if you want to get a full list of versions without pagination.<br /><br />If your project uses Compass components, this API will return a list of Compass components that are linked to issues in that project.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-project_ids_or_keys"><code>project_ids_or_keys</code></a>, <a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-order_by"><code>order_by</code></a>, <a href="#parameter-query"><code>query</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of all components in a project, including global (Compass) components when applicable.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of all components in a project, including global (Compass) components when applicable.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Creates a component. Use components to provide containers for issues within a project. Use components to provide containers for issues within a project.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project in which the component is created or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates a component. Use components to provide containers for issues within a project. Use components to provide containers for issues within a project.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project in which the component is created or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates a component. Any fields included in the request are overwritten. If `leadAccountId` is an empty string ("") the component lead is removed.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the component or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates a component. Any fields included in the request are overwritten. If `leadAccountId` is an empty string ("") the component lead is removed.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the component or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-move_issues_to"><code>move_issues_to</code></a></td>
-    <td>Deletes a component.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the component or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes a component.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the component or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list_all_by_project"><CopyableCode code="list_all_by_project" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-componentSource"><code>componentSource</code></a></td>
-    <td>Returns all components in a project. See the &#91;Get project components paginated&#93;(#api-rest-api-3-project-projectIdOrKey-component-get) resource if you want to get a full list of components with pagination.&lt;br /&gt;&lt;br /&gt;If your project uses Compass components, this API will return a paginated list of Compass components that are linked to issues in that project.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
+    <td>Returns all components in a project. See the &#91;Get project components paginated&#93;(#api-rest-api-3-project-projectIdOrKey-component-get) resource if you want to get a full list of components with pagination.<br /><br />If your project uses Compass components, this API will return a paginated list of Compass components that are linked to issues in that project.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
 </tr>
 </tbody>
 </table>
@@ -415,7 +415,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a component.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for project containing the component.
+Returns a component.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for project containing the component.
 
 ```sql
 SELECT
@@ -443,7 +443,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list_by_project">
 
-Returns a &#91;paginated&#93;(#pagination) list of all components in a project. See the &#91;Get project components&#93;(#api-rest-api-3-project-projectIdOrKey-components-get) resource if you want to get a full list of versions without pagination.&lt;br /&gt;&lt;br /&gt;If your project uses Compass components, this API will return a list of Compass components that are linked to issues in that project.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
+Returns a &#91;paginated&#93;(#pagination) list of all components in a project. See the &#91;Get project components&#93;(#api-rest-api-3-project-projectIdOrKey-components-get) resource if you want to get a full list of versions without pagination.<br /><br />If your project uses Compass components, this API will return a list of Compass components that are linked to issues in that project.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
 
 ```sql
 SELECT
@@ -473,7 +473,7 @@ AND query = '{{ query }}'
 </TabItem>
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of all components in a project, including global (Compass) components when applicable.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
+Returns a &#91;paginated&#93;(#pagination) list of all components in a project, including global (Compass) components when applicable.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
 
 ```sql
 SELECT
@@ -507,7 +507,7 @@ AND query = '{{ query }}'
 >
 <TabItem value="create">
 
-Creates a component. Use components to provide containers for issues within a project. Use components to provide containers for issues within a project.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project in which the component is created or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates a component. Use components to provide containers for issues within a project. Use components to provide containers for issues within a project.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project in which the component is created or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.projects.components (
@@ -602,7 +602,7 @@ self
 >
 <TabItem value="replace">
 
-Updates a component. Any fields included in the request are overwritten. If `leadAccountId` is an empty string ("") the component lead is removed.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the component or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates a component. Any fields included in the request are overwritten. If `leadAccountId` is an empty string ("") the component lead is removed.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the component or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 REPLACE jira.projects.components
@@ -648,7 +648,7 @@ self;
 >
 <TabItem value="delete">
 
-Deletes a component.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the component or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes a component.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the component or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.projects.components
@@ -673,7 +673,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="list_all_by_project">
 
-Returns all components in a project. See the &#91;Get project components paginated&#93;(#api-rest-api-3-project-projectIdOrKey-component-get) resource if you want to get a full list of components with pagination.&lt;br /&gt;&lt;br /&gt;If your project uses Compass components, this API will return a paginated list of Compass components that are linked to issues in that project.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
+Returns all components in a project. See the &#91;Get project components paginated&#93;(#api-rest-api-3-project-projectIdOrKey-component-get) resource if you want to get a full list of components with pagination.<br /><br />If your project uses Compass components, this API will return a paginated list of Compass components that are linked to issues in that project.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
 
 ```sql
 EXEC jira.projects.components.list_all_by_project 

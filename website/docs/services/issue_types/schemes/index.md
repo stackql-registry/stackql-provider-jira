@@ -101,49 +101,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-order_by"><code>order_by</code></a>, <a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-query_string"><code>query_string</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of issue type schemes.&lt;br /&gt;&lt;br /&gt;Only issue type schemes used in classic projects are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of issue type schemes.<br /><br />Only issue type schemes used in classic projects are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-issue_type_ids"><code>issue_type_ids</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td></td>
-    <td>Creates an issue type scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates an issue type scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_type_scheme_id"><code>issue_type_scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates an issue type scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates an issue type scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-issue_type_scheme_id"><code>issue_type_scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes an issue type scheme.&lt;br /&gt;&lt;br /&gt;Only issue type schemes used in classic projects can be deleted. Only issue type schemes not associated with a project can be deleted&lt;br /&gt;&lt;br /&gt;A validation error will be returned if the specified scheme is associated with one or more projects. Use &#91;Get issue type scheme API&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-type-schemes/#api-rest-api-3-issuetypescheme-get) (with the projects expand, and id query parameter) to get a list of projects. Then, use &#91;Assign issue type scheme to project API&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-type-schemes/#api-rest-api-3-issuetypescheme-project-put) to associate all projects to another scheme before deleting.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes an issue type scheme.<br /><br />Only issue type schemes used in classic projects can be deleted. Only issue type schemes not associated with a project can be deleted<br /><br />A validation error will be returned if the specified scheme is associated with one or more projects. Use &#91;Get issue type scheme API&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-type-schemes/#api-rest-api-3-issuetypescheme-get) (with the projects expand, and id query parameter) to get a list of projects. Then, use &#91;Assign issue type scheme to project API&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-type-schemes/#api-rest-api-3-issuetypescheme-project-put) to associate all projects to another scheme before deleting.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#add_issue_types"><CopyableCode code="add_issue_types" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-issue_type_scheme_id"><code>issue_type_scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-issueTypeIds"><code>issueTypeIds</code></a></td>
     <td></td>
-    <td>Adds issue types to an issue type scheme.&lt;br /&gt;&lt;br /&gt;The added issue types are appended to the issue types list.&lt;br /&gt;&lt;br /&gt;If any of the issue types exist in the issue type scheme, the operation fails and no issue types are added.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Adds issue types to an issue type scheme.<br /><br />The added issue types are appended to the issue types list.<br /><br />If any of the issue types exist in the issue type scheme, the operation fails and no issue types are added.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#reorder_issue_types"><CopyableCode code="reorder_issue_types" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-issue_type_scheme_id"><code>issue_type_scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-issueTypeIds"><code>issueTypeIds</code></a></td>
     <td></td>
-    <td>Changes the order of issue types in an issue type scheme.&lt;br /&gt;&lt;br /&gt;The request body parameters must meet the following requirements:&lt;br /&gt;&lt;br /&gt; *  all of the issue types must belong to the issue type scheme.&lt;br /&gt; *  either `after` or `position` must be provided.&lt;br /&gt; *  the issue type in `after` must not be in the issue type list.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Changes the order of issue types in an issue type scheme.<br /><br />The request body parameters must meet the following requirements:<br /><br /> *  all of the issue types must belong to the issue type scheme.<br /> *  either `after` or `position` must be provided.<br /> *  the issue type in `after` must not be in the issue type list.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_issue_type"><CopyableCode code="remove_issue_type" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-issue_type_scheme_id"><code>issue_type_scheme_id</code></a>, <a href="#parameter-issue_type_id"><code>issue_type_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Removes an issue type from an issue type scheme.&lt;br /&gt;&lt;br /&gt;This operation cannot remove:&lt;br /&gt;&lt;br /&gt; *  any issue type used by issues.&lt;br /&gt; *  any issue types from the default issue type scheme.&lt;br /&gt; *  the last standard issue type from an issue type scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Removes an issue type from an issue type scheme.<br /><br />This operation cannot remove:<br /><br /> *  any issue type used by issues.<br /> *  any issue types from the default issue type scheme.<br /> *  the last standard issue type from an issue type scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -219,7 +219,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of issue type schemes.&lt;br /&gt;&lt;br /&gt;Only issue type schemes used in classic projects are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a &#91;paginated&#93;(#pagination) list of issue type schemes.<br /><br />Only issue type schemes used in classic projects are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -253,7 +253,7 @@ AND query_string = '{{ query_string }}'
 >
 <TabItem value="create">
 
-Creates an issue type scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates an issue type scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.issue_types.schemes (
@@ -315,7 +315,7 @@ issue_type_scheme_id
 >
 <TabItem value="replace">
 
-Updates an issue type scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates an issue type scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 REPLACE jira.issue_types.schemes
@@ -341,7 +341,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Deletes an issue type scheme.&lt;br /&gt;&lt;br /&gt;Only issue type schemes used in classic projects can be deleted. Only issue type schemes not associated with a project can be deleted&lt;br /&gt;&lt;br /&gt;A validation error will be returned if the specified scheme is associated with one or more projects. Use &#91;Get issue type scheme API&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-type-schemes/#api-rest-api-3-issuetypescheme-get) (with the projects expand, and id query parameter) to get a list of projects. Then, use &#91;Assign issue type scheme to project API&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-type-schemes/#api-rest-api-3-issuetypescheme-project-put) to associate all projects to another scheme before deleting.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes an issue type scheme.<br /><br />Only issue type schemes used in classic projects can be deleted. Only issue type schemes not associated with a project can be deleted<br /><br />A validation error will be returned if the specified scheme is associated with one or more projects. Use &#91;Get issue type scheme API&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-type-schemes/#api-rest-api-3-issuetypescheme-get) (with the projects expand, and id query parameter) to get a list of projects. Then, use &#91;Assign issue type scheme to project API&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-type-schemes/#api-rest-api-3-issuetypescheme-project-put) to associate all projects to another scheme before deleting.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.issue_types.schemes
@@ -367,7 +367,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="add_issue_types">
 
-Adds issue types to an issue type scheme.&lt;br /&gt;&lt;br /&gt;The added issue types are appended to the issue types list.&lt;br /&gt;&lt;br /&gt;If any of the issue types exist in the issue type scheme, the operation fails and no issue types are added.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Adds issue types to an issue type scheme.<br /><br />The added issue types are appended to the issue types list.<br /><br />If any of the issue types exist in the issue type scheme, the operation fails and no issue types are added.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.issue_types.schemes.add_issue_types 
@@ -382,7 +382,7 @@ EXEC jira.issue_types.schemes.add_issue_types
 </TabItem>
 <TabItem value="reorder_issue_types">
 
-Changes the order of issue types in an issue type scheme.&lt;br /&gt;&lt;br /&gt;The request body parameters must meet the following requirements:&lt;br /&gt;&lt;br /&gt; *  all of the issue types must belong to the issue type scheme.&lt;br /&gt; *  either `after` or `position` must be provided.&lt;br /&gt; *  the issue type in `after` must not be in the issue type list.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Changes the order of issue types in an issue type scheme.<br /><br />The request body parameters must meet the following requirements:<br /><br /> *  all of the issue types must belong to the issue type scheme.<br /> *  either `after` or `position` must be provided.<br /> *  the issue type in `after` must not be in the issue type list.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.issue_types.schemes.reorder_issue_types 
@@ -399,7 +399,7 @@ EXEC jira.issue_types.schemes.reorder_issue_types
 </TabItem>
 <TabItem value="remove_issue_type">
 
-Removes an issue type from an issue type scheme.&lt;br /&gt;&lt;br /&gt;This operation cannot remove:&lt;br /&gt;&lt;br /&gt; *  any issue type used by issues.&lt;br /&gt; *  any issue types from the default issue type scheme.&lt;br /&gt; *  the last standard issue type from an issue type scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Removes an issue type from an issue type scheme.<br /><br />This operation cannot remove:<br /><br /> *  any issue type used by issues.<br /> *  any issue types from the default issue type scheme.<br /> *  the last standard issue type from an issue type scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.issue_types.schemes.remove_issue_type 

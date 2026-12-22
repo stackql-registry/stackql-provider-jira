@@ -233,56 +233,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a dashboard.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.&lt;br /&gt;&lt;br /&gt;However, to get a dashboard, the dashboard must be shared with the user or the user must own it. Note, users with the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) are considered owners of the System dashboard. The System dashboard is considered to be shared with all other users.</td>
+    <td>Returns a dashboard.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.<br /><br />However, to get a dashboard, the dashboard must be shared with the user or the user must own it. Note, users with the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) are considered owners of the System dashboard. The System dashboard is considered to be shared with all other users.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-dashboard_name"><code>dashboard_name</code></a>, <a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-owner"><code>owner</code></a>, <a href="#parameter-groupname"><code>groupname</code></a>, <a href="#parameter-group_id"><code>group_id</code></a>, <a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-order_by"><code>order_by</code></a>, <a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-status"><code>status</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of dashboards. This operation is similar to &#91;Get dashboards&#93;(#api-rest-api-3-dashboard-get) except that the results can be refined to include dashboards that have specific attributes. For example, dashboards with a particular name. When multiple attributes are specified only filters matching all attributes are returned.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** The following dashboards that match the query parameters are returned:&lt;br /&gt;&lt;br /&gt; *  Dashboards owned by the user. Not returned for anonymous users.&lt;br /&gt; *  Dashboards shared with a group that the user is a member of. Not returned for anonymous users.&lt;br /&gt; *  Dashboards shared with a private project that the user can browse. Not returned for anonymous users.&lt;br /&gt; *  Dashboards shared with a public project.&lt;br /&gt; *  Dashboards shared with the public.</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of dashboards. This operation is similar to &#91;Get dashboards&#93;(#api-rest-api-3-dashboard-get) except that the results can be refined to include dashboards that have specific attributes. For example, dashboards with a particular name. When multiple attributes are specified only filters matching all attributes are returned.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** The following dashboards that match the query parameters are returned:<br /><br /> *  Dashboards owned by the user. Not returned for anonymous users.<br /> *  Dashboards shared with a group that the user is a member of. Not returned for anonymous users.<br /> *  Dashboards shared with a private project that the user can browse. Not returned for anonymous users.<br /> *  Dashboards shared with a public project.<br /> *  Dashboards shared with the public.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-edit_permissions"><code>edit_permissions</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-share_permissions"><code>share_permissions</code></a></td>
     <td><a href="#parameter-extend_admin_permissions"><code>extend_admin_permissions</code></a></td>
-    <td>Creates a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Creates a dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-edit_permissions"><code>edit_permissions</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-share_permissions"><code>share_permissions</code></a></td>
     <td><a href="#parameter-extend_admin_permissions"><code>extend_admin_permissions</code></a></td>
-    <td>Updates a dashboard, replacing all the dashboard details with those provided.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboard to be updated must be owned by the user.</td>
+    <td>Updates a dashboard, replacing all the dashboard details with those provided.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None<br /><br />The dashboard to be updated must be owned by the user.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboard to be deleted must be owned by the user.</td>
+    <td>Deletes a dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None<br /><br />The dashboard to be deleted must be owned by the user.</td>
 </tr>
 <tr>
     <td><a href="#list_all"><CopyableCode code="list_all" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-filter"><code>filter</code></a>, <a href="#parameter-startAt"><code>startAt</code></a>, <a href="#parameter-maxResults"><code>maxResults</code></a></td>
-    <td>Returns a list of dashboards owned by or shared with the user. The list may be filtered to include only favorite or owned dashboards.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns a list of dashboards owned by or shared with the user. The list may be filtered to include only favorite or owned dashboards.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#bulk_edit"><CopyableCode code="bulk_edit" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-action"><code>action</code></a>, <a href="#parameter-entityIds"><code>entityIds</code></a></td>
     <td></td>
-    <td>Bulk edit dashboards. Maximum number of dashboards to be edited at the same time is 100.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboards to be updated must be owned by the user, or the user must be an administrator.</td>
+    <td>Bulk edit dashboards. Maximum number of dashboards to be edited at the same time is 100.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None<br /><br />The dashboards to be updated must be owned by the user, or the user must be an administrator.</td>
 </tr>
 <tr>
     <td><a href="#copy"><CopyableCode code="copy" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-editPermissions"><code>editPermissions</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-sharePermissions"><code>sharePermissions</code></a></td>
     <td><a href="#parameter-extendAdminPermissions"><code>extendAdminPermissions</code></a></td>
-    <td>Copies a dashboard. Any values provided in the `dashboard` parameter replace those in the copied dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboard to be copied must be owned by or shared with the user.</td>
+    <td>Copies a dashboard. Any values provided in the `dashboard` parameter replace those in the copied dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None<br /><br />The dashboard to be copied must be owned by or shared with the user.</td>
 </tr>
 </tbody>
 </table>
@@ -404,7 +404,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a dashboard.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.&lt;br /&gt;&lt;br /&gt;However, to get a dashboard, the dashboard must be shared with the user or the user must own it. Note, users with the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) are considered owners of the System dashboard. The System dashboard is considered to be shared with all other users.
+Returns a dashboard.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.<br /><br />However, to get a dashboard, the dashboard must be shared with the user or the user must own it. Note, users with the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) are considered owners of the System dashboard. The System dashboard is considered to be shared with all other users.
 
 ```sql
 SELECT
@@ -430,7 +430,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of dashboards. This operation is similar to &#91;Get dashboards&#93;(#api-rest-api-3-dashboard-get) except that the results can be refined to include dashboards that have specific attributes. For example, dashboards with a particular name. When multiple attributes are specified only filters matching all attributes are returned.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** The following dashboards that match the query parameters are returned:&lt;br /&gt;&lt;br /&gt; *  Dashboards owned by the user. Not returned for anonymous users.&lt;br /&gt; *  Dashboards shared with a group that the user is a member of. Not returned for anonymous users.&lt;br /&gt; *  Dashboards shared with a private project that the user can browse. Not returned for anonymous users.&lt;br /&gt; *  Dashboards shared with a public project.&lt;br /&gt; *  Dashboards shared with the public.
+Returns a &#91;paginated&#93;(#pagination) list of dashboards. This operation is similar to &#91;Get dashboards&#93;(#api-rest-api-3-dashboard-get) except that the results can be refined to include dashboards that have specific attributes. For example, dashboards with a particular name. When multiple attributes are specified only filters matching all attributes are returned.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** The following dashboards that match the query parameters are returned:<br /><br /> *  Dashboards owned by the user. Not returned for anonymous users.<br /> *  Dashboards shared with a group that the user is a member of. Not returned for anonymous users.<br /> *  Dashboards shared with a private project that the user can browse. Not returned for anonymous users.<br /> *  Dashboards shared with a public project.<br /> *  Dashboards shared with the public.
 
 ```sql
 SELECT
@@ -478,7 +478,7 @@ AND expand = '{{ expand }}'
 >
 <TabItem value="create">
 
-Creates a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Creates a dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 INSERT INTO jira.dashboards.dashboards (
@@ -1376,7 +1376,7 @@ view
 >
 <TabItem value="replace">
 
-Updates a dashboard, replacing all the dashboard details with those provided.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboard to be updated must be owned by the user.
+Updates a dashboard, replacing all the dashboard details with those provided.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None<br /><br />The dashboard to be updated must be owned by the user.
 
 ```sql
 REPLACE jira.dashboards.dashboards
@@ -1422,7 +1422,7 @@ view;
 >
 <TabItem value="delete">
 
-Deletes a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboard to be deleted must be owned by the user.
+Deletes a dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None<br /><br />The dashboard to be deleted must be owned by the user.
 
 ```sql
 DELETE FROM jira.dashboards.dashboards
@@ -1448,7 +1448,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="list_all">
 
-Returns a list of dashboards owned by or shared with the user. The list may be filtered to include only favorite or owned dashboards.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns a list of dashboards owned by or shared with the user. The list may be filtered to include only favorite or owned dashboards.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 EXEC jira.dashboards.dashboards.list_all 
@@ -1461,7 +1461,7 @@ EXEC jira.dashboards.dashboards.list_all
 </TabItem>
 <TabItem value="bulk_edit">
 
-Bulk edit dashboards. Maximum number of dashboards to be edited at the same time is 100.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboards to be updated must be owned by the user, or the user must be an administrator.
+Bulk edit dashboards. Maximum number of dashboards to be edited at the same time is 100.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None<br /><br />The dashboards to be updated must be owned by the user, or the user must be an administrator.
 
 ```sql
 EXEC jira.dashboards.dashboards.bulk_edit 
@@ -1479,7 +1479,7 @@ EXEC jira.dashboards.dashboards.bulk_edit
 </TabItem>
 <TabItem value="copy">
 
-Copies a dashboard. Any values provided in the `dashboard` parameter replace those in the copied dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboard to be copied must be owned by or shared with the user.
+Copies a dashboard. Any values provided in the `dashboard` parameter replace those in the copied dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None<br /><br />The dashboard to be copied must be owned by or shared with the user.
 
 ```sql
 EXEC jira.dashboards.dashboards.copy 

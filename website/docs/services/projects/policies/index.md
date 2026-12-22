@@ -104,21 +104,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-cursor"><code>cursor</code></a></td>
-    <td>Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.&lt;br /&gt;&lt;br /&gt;Omit cursor for the first page and pass the returned `nextPageCursor` for subsequent pages. The legacy `startAt` and `total` fields are null because an offset and total are not available in cursor mode.</td>
+    <td>Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.<br /><br />Omit cursor for the first page and pass the returned `nextPageCursor` for subsequent pages. The legacy `startAt` and `total` fields are null because an offset and total are not available in cursor mode.</td>
 </tr>
 <tr>
     <td><a href="#apply"><CopyableCode code="apply" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-policy_id"><code>policy_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Adds a policy to a set of projects. Handles partial results: each project is processed independently, and failures on individual projects do not prevent the operation from proceeding on the remaining projects.&lt;br /&gt;&lt;br /&gt;Jira Admin only. Returns 200 with the successful and failed project results if at least one project succeeds, or 409 if none do.</td>
+    <td>Adds a policy to a set of projects. Handles partial results: each project is processed independently, and failures on individual projects do not prevent the operation from proceeding on the remaining projects.<br /><br />Jira Admin only. Returns 200 with the successful and failed project results if at least one project succeeds, or 409 if none do.</td>
 </tr>
 <tr>
     <td><a href="#remove"><CopyableCode code="remove" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-policy_id"><code>policy_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Removes a policy from a set of projects. Handles partial results: each project is processed independently, and failures on individual projects do not prevent the operation from proceeding on the remaining projects.&lt;br /&gt;&lt;br /&gt;Jira Admin only. Returns 200 with the successful and failed project results if at least one project succeeds, or 409 if none do.</td>
+    <td>Removes a policy from a set of projects. Handles partial results: each project is processed independently, and failures on individual projects do not prevent the operation from proceeding on the remaining projects.<br /><br />Jira Admin only. Returns 200 with the successful and failed project results if at least one project succeeds, or 409 if none do.</td>
 </tr>
 </tbody>
 </table>
@@ -174,7 +174,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.&lt;br /&gt;&lt;br /&gt;Omit cursor for the first page and pass the returned `nextPageCursor` for subsequent pages. The legacy `startAt` and `total` fields are null because an offset and total are not available in cursor mode.
+Returns a paginated summary of all known policies, including their names, descriptions, and which projects each policy is assigned to.<br /><br />Omit cursor for the first page and pass the returned `nextPageCursor` for subsequent pages. The legacy `startAt` and `total` fields are null because an offset and total are not available in cursor mode.
 
 ```sql
 SELECT
@@ -208,7 +208,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="apply">
 
-Adds a policy to a set of projects. Handles partial results: each project is processed independently, and failures on individual projects do not prevent the operation from proceeding on the remaining projects.&lt;br /&gt;&lt;br /&gt;Jira Admin only. Returns 200 with the successful and failed project results if at least one project succeeds, or 409 if none do.
+Adds a policy to a set of projects. Handles partial results: each project is processed independently, and failures on individual projects do not prevent the operation from proceeding on the remaining projects.<br /><br />Jira Admin only. Returns 200 with the successful and failed project results if at least one project succeeds, or 409 if none do.
 
 ```sql
 EXEC jira.projects.policies.apply 
@@ -223,7 +223,7 @@ EXEC jira.projects.policies.apply
 </TabItem>
 <TabItem value="remove">
 
-Removes a policy from a set of projects. Handles partial results: each project is processed independently, and failures on individual projects do not prevent the operation from proceeding on the remaining projects.&lt;br /&gt;&lt;br /&gt;Jira Admin only. Returns 200 with the successful and failed project results if at least one project succeeds, or 409 if none do.
+Removes a policy from a set of projects. Handles partial results: each project is processed independently, and failures on individual projects do not prevent the operation from proceeding on the remaining projects.<br /><br />Jira Admin only. Returns 200 with the successful and failed project results if at least one project succeeds, or 409 if none do.
 
 ```sql
 EXEC jira.projects.policies.remove 

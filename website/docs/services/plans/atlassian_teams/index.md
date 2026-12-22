@@ -101,28 +101,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-atlassian_team_id"><code>atlassian_team_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns planning settings for an Atlassian team in a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns planning settings for an Atlassian team in a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-planning_style"><code>planning_style</code></a></td>
     <td></td>
-    <td>Adds an existing Atlassian team to a plan and configures their plannning settings.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Adds an existing Atlassian team to a plan and configures their plannning settings.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-atlassian_team_id"><code>atlassian_team_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates any of the following planning settings of an Atlassian team in a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).&lt;br /&gt;&lt;br /&gt; *  planningStyle&lt;br /&gt; *  issueSourceId&lt;br /&gt; *  sprintLength&lt;br /&gt; *  capacity&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt;&lt;br /&gt;*Note that "add" operations do not respect array indexes in target locations. Call the "Get Atlassian team in plan" endpoint to find out the order of array elements.*</td>
+    <td>Updates any of the following planning settings of an Atlassian team in a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).<br /><br /> *  planningStyle<br /> *  issueSourceId<br /> *  sprintLength<br /> *  capacity<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /><br />*Note that "add" operations do not respect array indexes in target locations. Call the "Get Atlassian team in plan" endpoint to find out the order of array elements.*</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-atlassian_team_id"><code>atlassian_team_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Removes an Atlassian team from a plan and deletes their planning settings.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Removes an Atlassian team from a plan and deletes their planning settings.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -168,7 +168,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns planning settings for an Atlassian team in a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns planning settings for an Atlassian team in a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -198,7 +198,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="create">
 
-Adds an existing Atlassian team to a plan and configures their plannning settings.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Adds an existing Atlassian team to a plan and configures their plannning settings.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.plans.atlassian_teams (
@@ -269,7 +269,7 @@ SELECT
 >
 <TabItem value="replace">
 
-Updates any of the following planning settings of an Atlassian team in a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).&lt;br /&gt;&lt;br /&gt; *  planningStyle&lt;br /&gt; *  issueSourceId&lt;br /&gt; *  sprintLength&lt;br /&gt; *  capacity&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt;&lt;br /&gt;*Note that "add" operations do not respect array indexes in target locations. Call the "Get Atlassian team in plan" endpoint to find out the order of array elements.*
+Updates any of the following planning settings of an Atlassian team in a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).<br /><br /> *  planningStyle<br /> *  issueSourceId<br /> *  sprintLength<br /> *  capacity<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /><br />*Note that "add" operations do not respect array indexes in target locations. Call the "Get Atlassian team in plan" endpoint to find out the order of array elements.*
 
 ```sql
 REPLACE jira.plans.atlassian_teams
@@ -294,7 +294,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Removes an Atlassian team from a plan and deletes their planning settings.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Removes an Atlassian team from a plan and deletes their planning settings.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.plans.atlassian_teams

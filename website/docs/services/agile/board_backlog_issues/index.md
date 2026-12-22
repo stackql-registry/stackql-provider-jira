@@ -153,14 +153,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Move issues to the backlog.  &lt;br /&gt;This operation is equivalent to remove future and active sprints from a given set of issues. At most 50 issues may be moved at once.</td>
+    <td>Move issues to the backlog.  <br />This operation is equivalent to remove future and active sprints from a given set of issues. At most 50 issues may be moved at once.</td>
 </tr>
 <tr>
     <td><a href="#move_to_board_backlog"><CopyableCode code="move_to_board_backlog" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-board_id"><code>board_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Move issues to the backlog of a particular board (if they are already on that board).  &lt;br /&gt;This operation is equivalent to remove future and active sprints from a given set of issues if the board has sprints If the board does not have sprints this will put the issues back into the backlog from the board. At most 50 issues may be moved at once.</td>
+    <td>Move issues to the backlog of a particular board (if they are already on that board).  <br />This operation is equivalent to remove future and active sprints from a given set of issues if the board has sprints If the board does not have sprints this will put the issues back into the backlog from the board. At most 50 issues may be moved at once.</td>
 </tr>
 </tbody>
 </table>
@@ -283,7 +283,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="move_to_backlog">
 
-Move issues to the backlog.  &lt;br /&gt;This operation is equivalent to remove future and active sprints from a given set of issues. At most 50 issues may be moved at once.
+Move issues to the backlog.  <br />This operation is equivalent to remove future and active sprints from a given set of issues. At most 50 issues may be moved at once.
 
 ```sql
 EXEC jira.agile.board_backlog_issues.move_to_backlog 
@@ -297,7 +297,7 @@ EXEC jira.agile.board_backlog_issues.move_to_backlog
 </TabItem>
 <TabItem value="move_to_board_backlog">
 
-Move issues to the backlog of a particular board (if they are already on that board).  &lt;br /&gt;This operation is equivalent to remove future and active sprints from a given set of issues if the board has sprints If the board does not have sprints this will put the issues back into the backlog from the board. At most 50 issues may be moved at once.
+Move issues to the backlog of a particular board (if they are already on that board).  <br />This operation is equivalent to remove future and active sprints from a given set of issues if the board has sprints If the board does not have sprints this will put the issues back into the backlog from the board. At most 50 issues may be moved at once.
 
 ```sql
 EXEC jira.agile.board_backlog_issues.move_to_board_backlog 

@@ -163,49 +163,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a &#91;notification scheme&#93;(https:​//confluence.atlassian.com/x/8YdKLg), including the list of events and the recipients who will receive notifications for those events.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user must have permission to administer at least one project associated with the notification scheme.</td>
+    <td>Returns a &#91;notification scheme&#93;(https:​//confluence.atlassian.com/x/8YdKLg), including the list of events and the recipients who will receive notifications for those events.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user must have permission to administer at least one project associated with the notification scheme.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-only_default"><code>only_default</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of &#91;notification schemes&#93;(https:​//confluence.atlassian.com/x/8YdKLg) ordered by the display name.&lt;br /&gt;&lt;br /&gt;*Note that you should allow for events without recipients to appear in responses.*&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user must have permission to administer at least one project associated with a notification scheme for it to be returned.</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of &#91;notification schemes&#93;(https:​//confluence.atlassian.com/x/8YdKLg) ordered by the display name.<br /><br />*Note that you should allow for events without recipients to appear in responses.*<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user must have permission to administer at least one project associated with a notification scheme for it to be returned.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td></td>
-    <td>Creates a notification scheme with notifications. You can create up to 1000 notifications per request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates a notification scheme with notifications. You can create up to 1000 notifications per request.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates a notification scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates a notification scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-notification_scheme_id"><code>notification_scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a notification scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes a notification scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#add_notifications"><CopyableCode code="add_notifications" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-notificationSchemeEvents"><code>notificationSchemeEvents</code></a></td>
     <td></td>
-    <td>Adds notifications to a notification scheme. You can add up to 1000 notifications per request.&lt;br /&gt;&lt;br /&gt;*Deprecated: The notification type `EmailAddress` is no longer supported in Cloud. Refer to the &#91;changelog&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1031) for more details.*&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Adds notifications to a notification scheme. You can add up to 1000 notifications per request.<br /><br />*Deprecated: The notification type `EmailAddress` is no longer supported in Cloud. Refer to the &#91;changelog&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1031) for more details.*<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_notification"><CopyableCode code="remove_notification" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-notification_scheme_id"><code>notification_scheme_id</code></a>, <a href="#parameter-notification_id"><code>notification_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Removes a notification from a notification scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Removes a notification from a notification scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -287,7 +287,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a &#91;notification scheme&#93;(https:​//confluence.atlassian.com/x/8YdKLg), including the list of events and the recipients who will receive notifications for those events.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user must have permission to administer at least one project associated with the notification scheme.
+Returns a &#91;notification scheme&#93;(https:​//confluence.atlassian.com/x/8YdKLg), including the list of events and the recipients who will receive notifications for those events.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user must have permission to administer at least one project associated with the notification scheme.
 
 ```sql
 SELECT
@@ -307,7 +307,7 @@ AND expand = '{{ expand }}'
 </TabItem>
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of &#91;notification schemes&#93;(https:​//confluence.atlassian.com/x/8YdKLg) ordered by the display name.&lt;br /&gt;&lt;br /&gt;*Note that you should allow for events without recipients to appear in responses.*&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user must have permission to administer at least one project associated with a notification scheme for it to be returned.
+Returns a &#91;paginated&#93;(#pagination) list of &#91;notification schemes&#93;(https:​//confluence.atlassian.com/x/8YdKLg) ordered by the display name.<br /><br />*Note that you should allow for events without recipients to appear in responses.*<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user must have permission to administer at least one project associated with a notification scheme for it to be returned.
 
 ```sql
 SELECT
@@ -343,7 +343,7 @@ AND expand = '{{ expand }}'
 >
 <TabItem value="create">
 
-Creates a notification scheme with notifications. You can create up to 1000 notifications per request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates a notification scheme with notifications. You can create up to 1000 notifications per request.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.notifications.schemes (
@@ -401,7 +401,7 @@ id
 >
 <TabItem value="replace">
 
-Updates a notification scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates a notification scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 REPLACE jira.notifications.schemes
@@ -426,7 +426,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Deletes a notification scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes a notification scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.notifications.schemes
@@ -451,7 +451,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="add_notifications">
 
-Adds notifications to a notification scheme. You can add up to 1000 notifications per request.&lt;br /&gt;&lt;br /&gt;*Deprecated: The notification type `EmailAddress` is no longer supported in Cloud. Refer to the &#91;changelog&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1031) for more details.*&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Adds notifications to a notification scheme. You can add up to 1000 notifications per request.<br /><br />*Deprecated: The notification type `EmailAddress` is no longer supported in Cloud. Refer to the &#91;changelog&#93;(https:​//developer.atlassian.com/cloud/jira/platform/changelog/#CHANGE-1031) for more details.*<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.notifications.schemes.add_notifications 
@@ -466,7 +466,7 @@ EXEC jira.notifications.schemes.add_notifications
 </TabItem>
 <TabItem value="remove_notification">
 
-Removes a notification from a notification scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Removes a notification from a notification scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.notifications.schemes.remove_notification 

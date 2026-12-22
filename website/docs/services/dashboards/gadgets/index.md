@@ -106,28 +106,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-dashboard_id"><code>dashboard_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-module_key"><code>module_key</code></a>, <a href="#parameter-uri"><code>uri</code></a>, <a href="#parameter-gadget_id"><code>gadget_id</code></a></td>
-    <td>Returns a list of dashboard gadgets on a dashboard.&lt;br /&gt;&lt;br /&gt;This operation returns:&lt;br /&gt;&lt;br /&gt; *  Gadgets from a list of IDs, when `id` is set.&lt;br /&gt; *  Gadgets with a module key, when `moduleKey` is set.&lt;br /&gt; *  Gadgets from a list of URIs, when `uri` is set.&lt;br /&gt; *  All gadgets, when no other parameters are set.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns a list of dashboard gadgets on a dashboard.<br /><br />This operation returns:<br /><br /> *  Gadgets from a list of IDs, when `id` is set.<br /> *  Gadgets with a module key, when `moduleKey` is set.<br /> *  Gadgets from a list of URIs, when `uri` is set.<br /> *  All gadgets, when no other parameters are set.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-dashboard_id"><code>dashboard_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Adds a gadget to a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Adds a gadget to a dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dashboard_id"><code>dashboard_id</code></a>, <a href="#parameter-gadget_id"><code>gadget_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Changes the title, position, and color of the gadget on a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Changes the title, position, and color of the gadget on a dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-dashboard_id"><code>dashboard_id</code></a>, <a href="#parameter-gadget_id"><code>gadget_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Removes a dashboard gadget from a dashboard.&lt;br /&gt;&lt;br /&gt;When a gadget is removed from a dashboard, other gadgets in the same column are moved up to fill the emptied position.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Removes a dashboard gadget from a dashboard.<br /><br />When a gadget is removed from a dashboard, other gadgets in the same column are moved up to fill the emptied position.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 </tbody>
 </table>
@@ -188,7 +188,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a list of dashboard gadgets on a dashboard.&lt;br /&gt;&lt;br /&gt;This operation returns:&lt;br /&gt;&lt;br /&gt; *  Gadgets from a list of IDs, when `id` is set.&lt;br /&gt; *  Gadgets with a module key, when `moduleKey` is set.&lt;br /&gt; *  Gadgets from a list of URIs, when `uri` is set.&lt;br /&gt; *  All gadgets, when no other parameters are set.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns a list of dashboard gadgets on a dashboard.<br /><br />This operation returns:<br /><br /> *  Gadgets from a list of IDs, when `id` is set.<br /> *  Gadgets with a module key, when `moduleKey` is set.<br /> *  Gadgets from a list of URIs, when `uri` is set.<br /> *  All gadgets, when no other parameters are set.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 SELECT
@@ -221,7 +221,7 @@ AND gadget_id = '{{ gadget_id }}'
 >
 <TabItem value="create">
 
-Adds a gadget to a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Adds a gadget to a dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 INSERT INTO jira.dashboards.gadgets (
@@ -306,7 +306,7 @@ uri
 >
 <TabItem value="replace">
 
-Changes the title, position, and color of the gadget on a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Changes the title, position, and color of the gadget on a dashboard.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 REPLACE jira.dashboards.gadgets
@@ -333,7 +333,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Removes a dashboard gadget from a dashboard.&lt;br /&gt;&lt;br /&gt;When a gadget is removed from a dashboard, other gadgets in the same column are moved up to fill the emptied position.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Removes a dashboard gadget from a dashboard.<br /><br />When a gadget is removed from a dashboard, other gadgets in the same column are moved up to fill the emptied position.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 DELETE FROM jira.dashboards.gadgets

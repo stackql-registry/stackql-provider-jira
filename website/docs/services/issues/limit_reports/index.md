@@ -96,7 +96,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-is_returning_keys"><code>is_returning_keys</code></a></td>
-    <td>Returns all issues breaching and approaching per-issue limits.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) is required for the project the issues are in. Results may be incomplete otherwise&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns all issues breaching and approaching per-issue limits.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) is required for the project the issues are in. Results may be incomplete otherwise<br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +137,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns all issues breaching and approaching per-issue limits.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) is required for the project the issues are in. Results may be incomplete otherwise&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns all issues breaching and approaching per-issue limits.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) is required for the project the issues are in. Results may be incomplete otherwise<br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT

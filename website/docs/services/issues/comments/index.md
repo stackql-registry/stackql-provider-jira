@@ -213,42 +213,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a comment.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.</td>
+    <td>Returns a comment.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-order_by"><code>order_by</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns all comments for an issue.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Comments are included in the response where the user has:&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the comment has visibility restrictions, belongs to the group or has the role visibility is role visibility is restricted to.</td>
+    <td>Returns all comments for an issue.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Comments are included in the response where the user has:<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the comment has visibility restrictions, belongs to the group or has the role visibility is role visibility is restricted to.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Adds a comment to an issue.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Add comments* &#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.</td>
+    <td>Adds a comment to an issue.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* and *Add comments* &#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-notify_users"><code>notify_users</code></a>, <a href="#parameter-override_editable_flag"><code>override_editable_flag</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Updates a comment.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Edit all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any comment or *Edit own comments* to update comment created by the user.&lt;br /&gt; *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.&lt;br /&gt;&lt;br /&gt;**WARNING:** Child comments inherit visibility from their parent comment. Attempting to update a child comment's visibility will result in a 400 (Bad Request) error.</td>
+    <td>Updates a comment.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  *Edit all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any comment or *Edit own comments* to update comment created by the user.<br /> *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.<br /><br />**WARNING:** Child comments inherit visibility from their parent comment. Attempting to update a child comment's visibility will result in a 400 (Bad Request) error.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a comment.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Delete all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete any comment or *Delete own comments* to delete comment created by the user,&lt;br /&gt; *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.</td>
+    <td>Deletes a comment.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  *Delete all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete any comment or *Delete own comments* to delete comment created by the user,<br /> *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.</td>
 </tr>
 <tr>
     <td><a href="#list_by_ids"><CopyableCode code="list_by_ids" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-ids"><code>ids</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of comments specified by a list of comment IDs.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Comments are returned where the user:&lt;br /&gt;&lt;br /&gt; *  has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the comment has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of comments specified by a list of comment IDs.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Comments are returned where the user:<br /><br /> *  has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the comment has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
 </tr>
 </tbody>
 </table>
@@ -325,7 +325,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a comment.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.
+Returns a comment.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.
 
 ```sql
 SELECT
@@ -351,7 +351,7 @@ AND expand = '{{ expand }}'
 </TabItem>
 <TabItem value="list">
 
-Returns all comments for an issue.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Comments are included in the response where the user has:&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the comment has visibility restrictions, belongs to the group or has the role visibility is role visibility is restricted to.
+Returns all comments for an issue.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Comments are included in the response where the user has:<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the comment has visibility restrictions, belongs to the group or has the role visibility is role visibility is restricted to.
 
 ```sql
 SELECT
@@ -391,7 +391,7 @@ AND expand = '{{ expand }}'
 >
 <TabItem value="create">
 
-Adds a comment to an issue.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Add comments* &#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.
+Adds a comment to an issue.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* and *Add comments* &#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.
 
 ```sql
 INSERT INTO jira.issues.comments (
@@ -473,7 +473,7 @@ visibility
 >
 <TabItem value="replace">
 
-Updates a comment.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Edit all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any comment or *Edit own comments* to update comment created by the user.&lt;br /&gt; *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.&lt;br /&gt;&lt;br /&gt;**WARNING:** Child comments inherit visibility from their parent comment. Attempting to update a child comment's visibility will result in a 400 (Bad Request) error.
+Updates a comment.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  *Edit all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any comment or *Edit own comments* to update comment created by the user.<br /> *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.<br /><br />**WARNING:** Child comments inherit visibility from their parent comment. Attempting to update a child comment's visibility will result in a 400 (Bad Request) error.
 
 ```sql
 REPLACE jira.issues.comments
@@ -516,7 +516,7 @@ visibility;
 >
 <TabItem value="delete">
 
-Deletes a comment.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Delete all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete any comment or *Delete own comments* to delete comment created by the user,&lt;br /&gt; *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.
+Deletes a comment.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  *Delete all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete any comment or *Delete own comments* to delete comment created by the user,<br /> *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.
 
 ```sql
 DELETE FROM jira.issues.comments
@@ -541,7 +541,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="list_by_ids">
 
-Returns a &#91;paginated&#93;(#pagination) list of comments specified by a list of comment IDs.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Comments are returned where the user:&lt;br /&gt;&lt;br /&gt; *  has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the comment has visibility restrictions, belongs to the group or has the role visibility is restricted to.
+Returns a &#91;paginated&#93;(#pagination) list of comments specified by a list of comment IDs.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Comments are returned where the user:<br /><br /> *  has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the comment.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the comment has visibility restrictions, belongs to the group or has the role visibility is restricted to.
 
 ```sql
 EXEC jira.issues.comments.list_by_ids 

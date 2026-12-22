@@ -55,21 +55,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-validation"><code>validation</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-queries"><code>queries</code></a></td>
     <td></td>
-    <td>Parses and validates JQL queries.&lt;br /&gt;&lt;br /&gt;Validation is performed in context of the current user.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Parses and validates JQL queries.<br /><br />Validation is performed in context of the current user.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#convert_user_identifiers"><CopyableCode code="convert_user_identifiers" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Converts one or more JQL queries with user identifiers (username or user key) to equivalent JQL queries with account IDs.&lt;br /&gt;&lt;br /&gt;You may wish to use this operation if your system stores JQL queries and you want to make them GDPR-compliant. For more information about GDPR-related changes, see the &#91;migration guide&#93;(https:​//developer.atlassian.com/cloud/jira/platform/deprecation-notice-user-privacy-api-migration-guide/).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Converts one or more JQL queries with user identifiers (username or user key) to equivalent JQL queries with account IDs.<br /><br />You may wish to use this operation if your system stores JQL queries and you want to make them GDPR-compliant. For more information about GDPR-related changes, see the &#91;migration guide&#93;(https:​//developer.atlassian.com/cloud/jira/platform/deprecation-notice-user-privacy-api-migration-guide/).<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#sanitize"><CopyableCode code="sanitize" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-queries"><code>queries</code></a></td>
     <td></td>
-    <td>Sanitizes one or more JQL queries by converting readable details into IDs where a user doesn't have permission to view the entity.&lt;br /&gt;&lt;br /&gt;For example, if the query contains the clause *project = 'Secret project'*, and a user does not have browse permission for the project "Secret project", the sanitized query replaces the clause with *project = 12345"* (where 12345 is the ID of the project). If a user has the required permission, the clause is not sanitized. If the account ID is null, sanitizing is performed for an anonymous user.&lt;br /&gt;&lt;br /&gt;Note that sanitization doesn't make the queries GDPR-compliant, because it doesn't remove user identifiers (username or user key). If you need to make queries GDPR-compliant, use &#91;Convert user identifiers to account IDs in JQL queries&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-jql/#api-rest-api-3-jql-sanitize-post).&lt;br /&gt;&lt;br /&gt;Before sanitization each JQL query is parsed. The queries are returned in the same order that they were passed.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Sanitizes one or more JQL queries by converting readable details into IDs where a user doesn't have permission to view the entity.<br /><br />For example, if the query contains the clause *project = 'Secret project'*, and a user does not have browse permission for the project "Secret project", the sanitized query replaces the clause with *project = 12345"* (where 12345 is the ID of the project). If a user has the required permission, the clause is not sanitized. If the account ID is null, sanitizing is performed for an anonymous user.<br /><br />Note that sanitization doesn't make the queries GDPR-compliant, because it doesn't remove user identifiers (username or user key). If you need to make queries GDPR-compliant, use &#91;Convert user identifiers to account IDs in JQL queries&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-jql/#api-rest-api-3-jql-sanitize-post).<br /><br />Before sanitization each JQL query is parsed. The queries are returned in the same order that they were passed.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -114,7 +114,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="parse">
 
-Parses and validates JQL queries.&lt;br /&gt;&lt;br /&gt;Validation is performed in context of the current user.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Parses and validates JQL queries.<br /><br />Validation is performed in context of the current user.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 EXEC jira.jql.queries.parse 
@@ -129,7 +129,7 @@ EXEC jira.jql.queries.parse
 </TabItem>
 <TabItem value="convert_user_identifiers">
 
-Converts one or more JQL queries with user identifiers (username or user key) to equivalent JQL queries with account IDs.&lt;br /&gt;&lt;br /&gt;You may wish to use this operation if your system stores JQL queries and you want to make them GDPR-compliant. For more information about GDPR-related changes, see the &#91;migration guide&#93;(https:​//developer.atlassian.com/cloud/jira/platform/deprecation-notice-user-privacy-api-migration-guide/).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Converts one or more JQL queries with user identifiers (username or user key) to equivalent JQL queries with account IDs.<br /><br />You may wish to use this operation if your system stores JQL queries and you want to make them GDPR-compliant. For more information about GDPR-related changes, see the &#91;migration guide&#93;(https:​//developer.atlassian.com/cloud/jira/platform/deprecation-notice-user-privacy-api-migration-guide/).<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 EXEC jira.jql.queries.convert_user_identifiers 
@@ -143,7 +143,7 @@ EXEC jira.jql.queries.convert_user_identifiers
 </TabItem>
 <TabItem value="sanitize">
 
-Sanitizes one or more JQL queries by converting readable details into IDs where a user doesn't have permission to view the entity.&lt;br /&gt;&lt;br /&gt;For example, if the query contains the clause *project = 'Secret project'*, and a user does not have browse permission for the project "Secret project", the sanitized query replaces the clause with *project = 12345"* (where 12345 is the ID of the project). If a user has the required permission, the clause is not sanitized. If the account ID is null, sanitizing is performed for an anonymous user.&lt;br /&gt;&lt;br /&gt;Note that sanitization doesn't make the queries GDPR-compliant, because it doesn't remove user identifiers (username or user key). If you need to make queries GDPR-compliant, use &#91;Convert user identifiers to account IDs in JQL queries&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-jql/#api-rest-api-3-jql-sanitize-post).&lt;br /&gt;&lt;br /&gt;Before sanitization each JQL query is parsed. The queries are returned in the same order that they were passed.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Sanitizes one or more JQL queries by converting readable details into IDs where a user doesn't have permission to view the entity.<br /><br />For example, if the query contains the clause *project = 'Secret project'*, and a user does not have browse permission for the project "Secret project", the sanitized query replaces the clause with *project = 12345"* (where 12345 is the ID of the project). If a user has the required permission, the clause is not sanitized. If the account ID is null, sanitizing is performed for an anonymous user.<br /><br />Note that sanitization doesn't make the queries GDPR-compliant, because it doesn't remove user identifiers (username or user key). If you need to make queries GDPR-compliant, use &#91;Convert user identifiers to account IDs in JQL queries&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-jql/#api-rest-api-3-jql-sanitize-post).<br /><br />Before sanitization each JQL query is parsed. The queries are returned in the same order that they were passed.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.jql.queries.sanitize 

@@ -197,21 +197,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Creates a future sprint. Sprint name and origin board id are required. Start date, end date, and goal are optional.&lt;br /&gt;&lt;br /&gt;Note that the sprint name is trimmed. Also, when starting sprints from the UI, the "endDate" set through this call is ignored and instead the last sprint's duration is used to fill the form.</td>
+    <td>Creates a future sprint. Sprint name and origin board id are required. Start date, end date, and goal are optional.<br /><br />Note that the sprint name is trimmed. Also, when starting sprints from the UI, the "endDate" set through this call is ignored and instead the last sprint's duration is used to fill the form.</td>
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-sprint_id"><code>sprint_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Performs a partial update of a sprint. A partial update means that fields not present in the request JSON will not be updated.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.</td>
+    <td>Performs a partial update of a sprint. A partial update means that fields not present in the request JSON will not be updated.<br /><br />Notes:<br /><br /> *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.<br /> *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.<br /> *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.<br /> *  Other changes to state are not allowed.<br /> *  The completeDate field cannot be updated manually.</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-sprint_id"><code>sprint_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Performs a full update of a sprint. A full update means that the result will be exactly the same as the request body. Any fields not present in the request JSON will be set to null.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.</td>
+    <td>Performs a full update of a sprint. A full update means that the result will be exactly the same as the request body. Any fields not present in the request JSON will be set to null.<br /><br />Notes:<br /><br /> *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.<br /> *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.<br /> *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.<br /> *  Other changes to state are not allowed.<br /> *  The completeDate field cannot be updated manually.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -351,7 +351,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="create">
 
-Creates a future sprint. Sprint name and origin board id are required. Start date, end date, and goal are optional.&lt;br /&gt;&lt;br /&gt;Note that the sprint name is trimmed. Also, when starting sprints from the UI, the "endDate" set through this call is ignored and instead the last sprint's duration is used to fill the form.
+Creates a future sprint. Sprint name and origin board id are required. Start date, end date, and goal are optional.<br /><br />Note that the sprint name is trimmed. Also, when starting sprints from the UI, the "endDate" set through this call is ignored and instead the last sprint's duration is used to fill the form.
 
 ```sql
 INSERT INTO jira.agile.sprints (
@@ -415,7 +415,7 @@ state
 >
 <TabItem value="update">
 
-Performs a partial update of a sprint. A partial update means that fields not present in the request JSON will not be updated.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.
+Performs a partial update of a sprint. A partial update means that fields not present in the request JSON will not be updated.<br /><br />Notes:<br /><br /> *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.<br /> *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.<br /> *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.<br /> *  Other changes to state are not allowed.<br /> *  The completeDate field cannot be updated manually.
 
 ```sql
 UPDATE jira.agile.sprints
@@ -458,7 +458,7 @@ state;
 >
 <TabItem value="replace">
 
-Performs a full update of a sprint. A full update means that the result will be exactly the same as the request body. Any fields not present in the request JSON will be set to null.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.
+Performs a full update of a sprint. A full update means that the result will be exactly the same as the request body. Any fields not present in the request JSON will be set to null.<br /><br />Notes:<br /><br /> *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.<br /> *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.<br /> *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.<br /> *  Other changes to state are not allowed.<br /> *  The completeDate field cannot be updated manually.
 
 ```sql
 REPLACE jira.agile.sprints

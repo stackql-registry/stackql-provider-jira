@@ -127,7 +127,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-board_id"><code>board_id</code></a>, <a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td></td>
-    <td>Sets the value of the specified board's property.&lt;br /&gt;&lt;br /&gt;You can use this resource to store a custom data against the board identified by the id. The user who stores the data is required to have permissions to modify the board.</td>
+    <td>Sets the value of the specified board's property.<br /><br />You can use this resource to store a custom data against the board identified by the id. The user who stores the data is required to have permissions to modify the board.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -221,7 +221,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="replace">
 
-Sets the value of the specified board's property.&lt;br /&gt;&lt;br /&gt;You can use this resource to store a custom data against the board identified by the id. The user who stores the data is required to have permissions to modify the board.
+Sets the value of the specified board's property.<br /><br />You can use this resource to store a custom data against the board identified by the id. The user who stores the data is required to have permissions to modify the board.
 
 ```sql
 REPLACE jira.agile.board_properties

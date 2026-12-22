@@ -123,49 +123,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-option_id"><code>option_id</code></a>, <a href="#parameter-query"><code>query</code></a>, <a href="#parameter-only_options"><code>only_options</code></a>, <a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of all custom field option for a context. Options are returned first then cascading options, in the order they display in Jira.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). *Edit Workflow* &#91;edit workflow permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/permissions-for-company-managed-projects/#Edit-Workflows)</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of all custom field option for a context. Options are returned first then cascading options, in the order they display in Jira.<br /><br />This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). *Edit Workflow* &#91;edit workflow permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/permissions-for-company-managed-projects/#Edit-Workflows)</td>
 </tr>
 <tr>
     <td><a href="#get"><CopyableCode code="get" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a custom field option. For example, an option in a select list.&lt;br /&gt;&lt;br /&gt;Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** The custom field option is returned as follows:&lt;br /&gt;&lt;br /&gt; *  if the user has the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  if the user has the *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for at least one project the custom field is used in, and the field is visible in at least one layout the user has permission to view.</td>
+    <td>Returns a custom field option. For example, an option in a select list.<br /><br />Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** The custom field option is returned as follows:<br /><br /> *  if the user has the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  if the user has the *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for at least one project the custom field is used in, and the field is visible in at least one layout the user has permission to view.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Creates options and, where the custom select field is of the type Select List (cascading), cascading options for a custom select field. The options are added to a context of the field.&lt;br /&gt;&lt;br /&gt;The maximum number of options that can be created per request is 1000 and each field can have a maximum of 10000 options.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates options and, where the custom select field is of the type Select List (cascading), cascading options for a custom select field. The options are added to a context of the field.<br /><br />The maximum number of options that can be created per request is 1000 and each field can have a maximum of 10000 options.<br /><br />This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates the options of a custom field.&lt;br /&gt;&lt;br /&gt;If any of the options are not found, no options are updated. Options where the values in the request match the current values aren't updated and aren't reported in the response.&lt;br /&gt;&lt;br /&gt;Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates the options of a custom field.<br /><br />If any of the options are not found, no options are updated. Options where the values in the request match the current values aren't updated and aren't reported in the response.<br /><br />Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-option_id"><code>option_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a custom field option.&lt;br /&gt;&lt;br /&gt;Options with cascading options cannot be deleted without deleting the cascading options first.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes a custom field option.<br /><br />Options with cascading options cannot be deleted without deleting the cascading options first.<br /><br />This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#reorder"><CopyableCode code="reorder" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-customFieldOptionIds"><code>customFieldOptionIds</code></a></td>
     <td></td>
-    <td>Changes the order of custom field options or cascading options in a context.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Changes the order of custom field options or cascading options in a context.<br /><br />This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace_on_issues"><CopyableCode code="replace_on_issues" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-option_id"><code>option_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-replaceWith"><code>replaceWith</code></a>, <a href="#parameter-jql"><code>jql</code></a></td>
-    <td>Replaces the options of a custom field.&lt;br /&gt;&lt;br /&gt;Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect or Forge apps.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Replaces the options of a custom field.<br /><br />Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect or Forge apps.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -257,7 +257,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of all custom field option for a context. Options are returned first then cascading options, in the order they display in Jira.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). *Edit Workflow* &#91;edit workflow permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/permissions-for-company-managed-projects/#Edit-Workflows)
+Returns a &#91;paginated&#93;(#pagination) list of all custom field option for a context. Options are returned first then cascading options, in the order they display in Jira.<br /><br />This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). *Edit Workflow* &#91;edit workflow permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/permissions-for-company-managed-projects/#Edit-Workflows)
 
 ```sql
 SELECT
@@ -279,7 +279,7 @@ AND max_results = '{{ max_results }}'
 </TabItem>
 <TabItem value="get">
 
-Returns a custom field option. For example, an option in a select list.&lt;br /&gt;&lt;br /&gt;Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** The custom field option is returned as follows:&lt;br /&gt;&lt;br /&gt; *  if the user has the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  if the user has the *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for at least one project the custom field is used in, and the field is visible in at least one layout the user has permission to view.
+Returns a custom field option. For example, an option in a select list.<br /><br />Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** The custom field option is returned as follows:<br /><br /> *  if the user has the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  if the user has the *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for at least one project the custom field is used in, and the field is visible in at least one layout the user has permission to view.
 
 ```sql
 SELECT
@@ -305,7 +305,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="create">
 
-Creates options and, where the custom select field is of the type Select List (cascading), cascading options for a custom select field. The options are added to a context of the field.&lt;br /&gt;&lt;br /&gt;The maximum number of options that can be created per request is 1000 and each field can have a maximum of 10000 options.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates options and, where the custom select field is of the type Select List (cascading), cascading options for a custom select field. The options are added to a context of the field.<br /><br />The maximum number of options that can be created per request is 1000 and each field can have a maximum of 10000 options.<br /><br />This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.fields.custom_field_options (
@@ -361,7 +361,7 @@ options
 >
 <TabItem value="replace">
 
-Updates the options of a custom field.&lt;br /&gt;&lt;br /&gt;If any of the options are not found, no options are updated. Options where the values in the request match the current values aren't updated and aren't reported in the response.&lt;br /&gt;&lt;br /&gt;Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates the options of a custom field.<br /><br />If any of the options are not found, no options are updated. Options where the values in the request match the current values aren't updated and aren't reported in the response.<br /><br />Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 REPLACE jira.fields.custom_field_options
@@ -388,7 +388,7 @@ options;
 >
 <TabItem value="delete">
 
-Deletes a custom field option.&lt;br /&gt;&lt;br /&gt;Options with cascading options cannot be deleted without deleting the cascading options first.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes a custom field option.<br /><br />Options with cascading options cannot be deleted without deleting the cascading options first.<br /><br />This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.fields.custom_field_options
@@ -415,7 +415,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="reorder">
 
-Changes the order of custom field options or cascading options in a context.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Changes the order of custom field options or cascading options in a context.<br /><br />This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.custom_field_options.reorder 
@@ -433,7 +433,7 @@ EXEC jira.fields.custom_field_options.reorder
 </TabItem>
 <TabItem value="replace_on_issues">
 
-Replaces the options of a custom field.&lt;br /&gt;&lt;br /&gt;Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect or Forge apps.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Replaces the options of a custom field.<br /><br />Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect or Forge apps.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.custom_field_options.replace_on_issues 

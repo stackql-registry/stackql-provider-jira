@@ -151,7 +151,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns the visible favorite filters of the user.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** A favorite filter is only visible to the user where the filter is:&lt;br /&gt;&lt;br /&gt; *  owned by the user.&lt;br /&gt; *  shared with a group that the user is a member of.&lt;br /&gt; *  shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  shared with a public project.&lt;br /&gt; *  shared with the public.&lt;br /&gt;&lt;br /&gt;For example, if the user favorites a public filter that is subsequently made private that filter is not returned by this operation.</td>
+    <td>Returns the visible favorite filters of the user.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** A favorite filter is only visible to the user where the filter is:<br /><br /> *  owned by the user.<br /> *  shared with a group that the user is a member of.<br /> *  shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  shared with a public project.<br /> *  shared with the public.<br /><br />For example, if the user favorites a public filter that is subsequently made private that filter is not returned by this operation.</td>
 </tr>
 </tbody>
 </table>
@@ -192,7 +192,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns the visible favorite filters of the user.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** A favorite filter is only visible to the user where the filter is:&lt;br /&gt;&lt;br /&gt; *  owned by the user.&lt;br /&gt; *  shared with a group that the user is a member of.&lt;br /&gt; *  shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  shared with a public project.&lt;br /&gt; *  shared with the public.&lt;br /&gt;&lt;br /&gt;For example, if the user favorites a public filter that is subsequently made private that filter is not returned by this operation.
+Returns the visible favorite filters of the user.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** A favorite filter is only visible to the user where the filter is:<br /><br /> *  owned by the user.<br /> *  shared with a group that the user is a member of.<br /> *  shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  shared with a public project.<br /> *  shared with the public.<br /><br />For example, if the user favorites a public filter that is subsequently made private that filter is not returned by this operation.
 
 ```sql
 SELECT

@@ -55,14 +55,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-moduleId"><code>moduleId</code></a>, <a href="#parameter-projectList"><code>projectList</code></a></td>
     <td></td>
-    <td>Bulk pin or unpin an issue panel (added by a Forge app) to or from multiple projects.&lt;br /&gt;&lt;br /&gt;The operation runs asynchronously. The response includes a task ID - use the &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) endpoint to check progress.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Bulk pin or unpin an issue panel (added by a Forge app) to or from multiple projects.<br /><br />The operation runs asynchronously. The response includes a task ID - use the &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) endpoint to check progress.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#get_pin_status"><CopyableCode code="get_pin_status" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-moduleId"><code>moduleId</code></a>, <a href="#parameter-projectList"><code>projectList</code></a></td>
     <td></td>
-    <td>Get the pin status of an issue panel (added by a Forge app) for multiple projects.&lt;br /&gt;&lt;br /&gt;The operation is read-only and runs synchronously. Projects that do not exist, or that you do not have permission to access, are returned in the response with the panel reported as not pinned and the reason in the `error` field; the request itself still succeeds.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Get the pin status of an issue panel (added by a Forge app) for multiple projects.<br /><br />The operation is read-only and runs synchronously. Projects that do not exist, or that you do not have permission to access, are returned in the response with the panel reported as not pinned and the reason in the `error` field; the request itself still succeeds.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -101,7 +101,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="bulk_pin">
 
-Bulk pin or unpin an issue panel (added by a Forge app) to or from multiple projects.&lt;br /&gt;&lt;br /&gt;The operation runs asynchronously. The response includes a task ID - use the &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) endpoint to check progress.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Bulk pin or unpin an issue panel (added by a Forge app) to or from multiple projects.<br /><br />The operation runs asynchronously. The response includes a task ID - use the &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) endpoint to check progress.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.system.issue_panels.bulk_pin 
@@ -116,7 +116,7 @@ EXEC jira.system.issue_panels.bulk_pin
 </TabItem>
 <TabItem value="get_pin_status">
 
-Get the pin status of an issue panel (added by a Forge app) for multiple projects.&lt;br /&gt;&lt;br /&gt;The operation is read-only and runs synchronously. Projects that do not exist, or that you do not have permission to access, are returned in the response with the panel reported as not pinned and the reason in the `error` field; the request itself still succeeds.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Get the pin status of an issue panel (added by a Forge app) for multiple projects.<br /><br />The operation is read-only and runs synchronously. Projects that do not exist, or that you do not have permission to access, are returned in the response with the panel reported as not pinned and the reason in the `error` field; the request itself still succeeds.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.system.issue_panels.get_pin_status 

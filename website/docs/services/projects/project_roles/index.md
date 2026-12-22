@@ -198,35 +198,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-exclude_inactive_users"><code>exclude_inactive_users</code></a></td>
-    <td>Returns a project role's details and actors associated with the project. The list of actors is sorted by display name.&lt;br /&gt;&lt;br /&gt;To check whether a user belongs to a role based on their group memberships, use &#91;Get user&#93;(#api-rest-api-3-user-get) with the `groups` expand parameter selected. Then check whether the user keys and groups match with the actors returned for the project.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a project role's details and actors associated with the project. The list of actors is sorted by display name.<br /><br />To check whether a user belongs to a role based on their group memberships, use &#91;Get user&#93;(#api-rest-api-3-user-get) with the `groups` expand parameter selected. Then check whether the user keys and groups match with the actors returned for the project.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-current_member"><code>current_member</code></a>, <a href="#parameter-exclude_connect_addons"><code>exclude_connect_addons</code></a>, <a href="#parameter-exclude_other_service_roles"><code>exclude_other_service_roles</code></a></td>
-    <td>Returns all &#91;project roles&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/) and the details for each role. Note that the list of project roles is common to all projects.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
+    <td>Returns all &#91;project roles&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/) and the details for each role. Note that the list of project roles is common to all projects.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
 </tr>
 <tr>
     <td><a href="#delete_actor"><CopyableCode code="delete_actor" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-user"><code>user</code></a>, <a href="#parameter-group"><code>group</code></a>, <a href="#parameter-groupId"><code>groupId</code></a></td>
-    <td>Deletes actors from a project role for the project.&lt;br /&gt;&lt;br /&gt;To remove default actors from the project role, use &#91;Delete default actors from project role&#93;(#api-rest-api-3-role-id-actors-delete).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes actors from a project role for the project.<br /><br />To remove default actors from the project role, use &#91;Delete default actors from project role&#93;(#api-rest-api-3-role-id-actors-delete).<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#add_actors"><CopyableCode code="add_actors" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Adds actors to a project role for the project.&lt;br /&gt;&lt;br /&gt;To replace all actors for the project, use &#91;Set actors for project role&#93;(#api-rest-api-3-project-projectIdOrKey-role-id-put).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Adds actors to a project role for the project.<br /><br />To replace all actors for the project, use &#91;Set actors for project role&#93;(#api-rest-api-3-project-projectIdOrKey-role-id-put).<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#set_actors"><CopyableCode code="set_actors" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Sets the actors for a project role for a project, replacing all existing actors.&lt;br /&gt;&lt;br /&gt;To add actors to the project without overwriting the existing list, use &#91;Add actors to project role&#93;(#api-rest-api-3-project-projectIdOrKey-role-id-post).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Sets the actors for a project role for a project, replacing all existing actors.<br /><br />To add actors to the project without overwriting the existing list, use &#91;Add actors to project role&#93;(#api-rest-api-3-project-projectIdOrKey-role-id-post).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -308,7 +308,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a project role's details and actors associated with the project. The list of actors is sorted by display name.&lt;br /&gt;&lt;br /&gt;To check whether a user belongs to a role based on their group memberships, use &#91;Get user&#93;(#api-rest-api-3-user-get) with the `groups` expand parameter selected. Then check whether the user keys and groups match with the actors returned for the project.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a project role's details and actors associated with the project. The list of actors is sorted by display name.<br /><br />To check whether a user belongs to a role based on their group memberships, use &#91;Get user&#93;(#api-rest-api-3-user-get) with the `groups` expand parameter selected. Then check whether the user keys and groups match with the actors returned for the project.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -333,7 +333,7 @@ AND exclude_inactive_users = '{{ exclude_inactive_users }}'
 </TabItem>
 <TabItem value="list">
 
-Returns all &#91;project roles&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/) and the details for each role. Note that the list of project roles is common to all projects.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
+Returns all &#91;project roles&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/) and the details for each role. Note that the list of project roles is common to all projects.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
 
 ```sql
 SELECT
@@ -373,7 +373,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="delete_actor">
 
-Deletes actors from a project role for the project.&lt;br /&gt;&lt;br /&gt;To remove default actors from the project role, use &#91;Delete default actors from project role&#93;(#api-rest-api-3-role-id-actors-delete).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes actors from a project role for the project.<br /><br />To remove default actors from the project role, use &#91;Delete default actors from project role&#93;(#api-rest-api-3-role-id-actors-delete).<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.projects.project_roles.delete_actor 
@@ -388,7 +388,7 @@ EXEC jira.projects.project_roles.delete_actor
 </TabItem>
 <TabItem value="add_actors">
 
-Adds actors to a project role for the project.&lt;br /&gt;&lt;br /&gt;To replace all actors for the project, use &#91;Set actors for project role&#93;(#api-rest-api-3-project-projectIdOrKey-role-id-put).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Adds actors to a project role for the project.<br /><br />To replace all actors for the project, use &#91;Set actors for project role&#93;(#api-rest-api-3-project-projectIdOrKey-role-id-put).<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.projects.project_roles.add_actors 
@@ -406,7 +406,7 @@ EXEC jira.projects.project_roles.add_actors
 </TabItem>
 <TabItem value="set_actors">
 
-Sets the actors for a project role for a project, replacing all existing actors.&lt;br /&gt;&lt;br /&gt;To add actors to the project without overwriting the existing list, use &#91;Add actors to project role&#93;(#api-rest-api-3-project-projectIdOrKey-role-id-post).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Sets the actors for a project role for a project, replacing all existing actors.<br /><br />To add actors to the project without overwriting the existing list, use &#91;Add actors to project role&#93;(#api-rest-api-3-project-projectIdOrKey-role-id-post).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project or *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.projects.project_roles.set_actors 

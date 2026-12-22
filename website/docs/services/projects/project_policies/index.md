@@ -111,14 +111,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Sets the complete set of policies on a project (full replacement).&lt;br /&gt;&lt;br /&gt;A project may have at most one policy assigned. Jira Admin only.</td>
+    <td>Sets the complete set of policies on a project (full replacement).<br /><br />A project may have at most one policy assigned. Jira Admin only.</td>
 </tr>
 <tr>
     <td><a href="#validate"><CopyableCode code="validate" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Validates whether a set of policies can be applied to a project without actually applying them.&lt;br /&gt;&lt;br /&gt;Runs the compliance checks for each specified policy against the project's current configuration. This can be called before applying policies to preview potential issues. Jira Admin only.</td>
+    <td>Validates whether a set of policies can be applied to a project without actually applying them.<br /><br />Runs the compliance checks for each specified policy against the project's current configuration. This can be called before applying policies to preview potential issues. Jira Admin only.</td>
 </tr>
 </tbody>
 </table>
@@ -188,7 +188,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="replace">
 
-Sets the complete set of policies on a project (full replacement).&lt;br /&gt;&lt;br /&gt;A project may have at most one policy assigned. Jira Admin only.
+Sets the complete set of policies on a project (full replacement).<br /><br />A project may have at most one policy assigned. Jira Admin only.
 
 ```sql
 REPLACE jira.projects.project_policies
@@ -214,7 +214,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="validate">
 
-Validates whether a set of policies can be applied to a project without actually applying them.&lt;br /&gt;&lt;br /&gt;Runs the compliance checks for each specified policy against the project's current configuration. This can be called before applying policies to preview potential issues. Jira Admin only.
+Validates whether a set of policies can be applied to a project without actually applying them.<br /><br />Runs the compliance checks for each specified policy against the project's current configuration. This can be called before applying policies to preview potential issues. Jira Admin only.
 
 ```sql
 EXEC jira.projects.project_policies.validate 

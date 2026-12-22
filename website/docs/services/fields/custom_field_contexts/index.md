@@ -101,63 +101,63 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-is_any_issue_type"><code>is_any_issue_type</code></a>, <a href="#parameter-is_global_context"><code>is_global_context</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of &#91; contexts&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html) for a custom field. Contexts can be returned as follows:&lt;br /&gt;&lt;br /&gt; *  With no other parameters set, all contexts.&lt;br /&gt; *  By defining `id` only, all contexts from the list of IDs.&lt;br /&gt; *  By defining `isAnyIssueType`, limit the list of contexts returned to either those that apply to all issue types (true) or those that apply to only a subset of issue types (false)&lt;br /&gt; *  By defining `isGlobalContext`, limit the list of contexts return to either those that apply to all projects (global contexts) (true) or those that apply to only a subset of projects (false).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). *Edit Workflow* &#91;edit workflow permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/permissions-for-company-managed-projects/#Edit-Workflows)</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of &#91; contexts&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html) for a custom field. Contexts can be returned as follows:<br /><br /> *  With no other parameters set, all contexts.<br /> *  By defining `id` only, all contexts from the list of IDs.<br /> *  By defining `isAnyIssueType`, limit the list of contexts returned to either those that apply to all issue types (true) or those that apply to only a subset of issue types (false)<br /> *  By defining `isGlobalContext`, limit the list of contexts return to either those that apply to all projects (global contexts) (true) or those that apply to only a subset of projects (false).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). *Edit Workflow* &#91;edit workflow permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/permissions-for-company-managed-projects/#Edit-Workflows)</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td></td>
-    <td>Creates a custom field context.&lt;br /&gt;&lt;br /&gt;If `projectIds` is empty, a global context is created. A global context is one that applies to all project. If `issueTypeIds` is empty, the context applies to all issue types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates a custom field context.<br /><br />If `projectIds` is empty, a global context is created. A global context is one that applies to all project. If `issueTypeIds` is empty, the context applies to all issue types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates a &#91; custom field context&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates a &#91; custom field context&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a &#91; custom field context&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html).&lt;br /&gt;&lt;br /&gt;This API will not allow removing the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes a &#91; custom field context&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html).<br /><br />This API will not allow removing the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list_for_projects_and_issue_types"><CopyableCode code="list_for_projects_and_issue_types" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-mappings"><code>mappings</code></a></td>
     <td><a href="#parameter-startAt"><code>startAt</code></a>, <a href="#parameter-maxResults"><code>maxResults</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of project and issue type mappings and, for each mapping, the ID of a &#91;custom field context&#93;(https:​//confluence.atlassian.com/x/k44fOw) that applies to the project and issue type.&lt;br /&gt;&lt;br /&gt;If there is no custom field context assigned to the project then, if present, the custom field context that applies to all projects is returned if it also applies to the issue type or all issue types. If a custom field context is not found, the returned custom field context ID is `null`.&lt;br /&gt;&lt;br /&gt;Duplicate project and issue type mappings cannot be provided in the request.&lt;br /&gt;&lt;br /&gt;The order of the returned values is the same as provided in the request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of project and issue type mappings and, for each mapping, the ID of a &#91;custom field context&#93;(https:​//confluence.atlassian.com/x/k44fOw) that applies to the project and issue type.<br /><br />If there is no custom field context assigned to the project then, if present, the custom field context that applies to all projects is returned if it also applies to the issue type or all issue types. If a custom field context is not found, the returned custom field context ID is `null`.<br /><br />Duplicate project and issue type mappings cannot be provided in the request.<br /><br />The order of the returned values is the same as provided in the request.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#add_issue_types"><CopyableCode code="add_issue_types" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Adds issue types to a custom field context, appending the issue types to the issue types list.&lt;br /&gt;&lt;br /&gt;A custom field context without any issue types applies to all issue types. Adding issue types replaces the any-issue-type mapping unless `isAnyIssueType` is true. Specific IDs and `isAnyIssueType=true` are mutually exclusive.&lt;br /&gt;&lt;br /&gt;If any of the issue types exists in the custom field context, the operation fails and no issue types are added. Requesting `isAnyIssueType=true` when the context already applies to all issue types also returns HTTP 400.&lt;br /&gt;&lt;br /&gt;This API will not allow adding issue types to the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Adds issue types to a custom field context, appending the issue types to the issue types list.<br /><br />A custom field context without any issue types applies to all issue types. Adding issue types replaces the any-issue-type mapping unless `isAnyIssueType` is true. Specific IDs and `isAnyIssueType=true` are mutually exclusive.<br /><br />If any of the issue types exists in the custom field context, the operation fails and no issue types are added. Requesting `isAnyIssueType=true` when the context already applies to all issue types also returns HTTP 400.<br /><br />This API will not allow adding issue types to the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_issue_types"><CopyableCode code="remove_issue_types" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-issueTypeIds"><code>issueTypeIds</code></a></td>
     <td></td>
-    <td>Removes issue types from a custom field context.&lt;br /&gt;&lt;br /&gt;A custom field context without any issue types applies to all issue types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Removes issue types from a custom field context.<br /><br />A custom field context without any issue types applies to all issue types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#assign_projects"><CopyableCode code="assign_projects" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-projectIds"><code>projectIds</code></a></td>
     <td></td>
-    <td>Assigns a custom field context to projects.&lt;br /&gt;&lt;br /&gt;If any project in the request is assigned to any context of the custom field, the operation fails.&lt;br /&gt;&lt;br /&gt;This API will not allow adding projects to the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Assigns a custom field context to projects.<br /><br />If any project in the request is assigned to any context of the custom field, the operation fails.<br /><br />This API will not allow adding projects to the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_projects"><CopyableCode code="remove_projects" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-projectIds"><code>projectIds</code></a></td>
     <td></td>
-    <td>Removes a custom field context from projects.&lt;br /&gt;&lt;br /&gt;A custom field context without any projects applies to all projects. Removing all projects from a custom field context would result in it applying to all projects.&lt;br /&gt;&lt;br /&gt;If any project in the request is not assigned to the context, or the operation would result in two global contexts for the field, the operation fails.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Removes a custom field context from projects.<br /><br />A custom field context without any projects applies to all projects. Removing all projects from a custom field context would result in it applying to all projects.<br /><br />If any project in the request is not assigned to the context, or the operation would result in two global contexts for the field, the operation fails.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -238,7 +238,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of &#91; contexts&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html) for a custom field. Contexts can be returned as follows:&lt;br /&gt;&lt;br /&gt; *  With no other parameters set, all contexts.&lt;br /&gt; *  By defining `id` only, all contexts from the list of IDs.&lt;br /&gt; *  By defining `isAnyIssueType`, limit the list of contexts returned to either those that apply to all issue types (true) or those that apply to only a subset of issue types (false)&lt;br /&gt; *  By defining `isGlobalContext`, limit the list of contexts return to either those that apply to all projects (global contexts) (true) or those that apply to only a subset of projects (false).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). *Edit Workflow* &#91;edit workflow permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/permissions-for-company-managed-projects/#Edit-Workflows)
+Returns a &#91;paginated&#93;(#pagination) list of &#91; contexts&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html) for a custom field. Contexts can be returned as follows:<br /><br /> *  With no other parameters set, all contexts.<br /> *  By defining `id` only, all contexts from the list of IDs.<br /> *  By defining `isAnyIssueType`, limit the list of contexts returned to either those that apply to all issue types (true) or those that apply to only a subset of issue types (false)<br /> *  By defining `isGlobalContext`, limit the list of contexts return to either those that apply to all projects (global contexts) (true) or those that apply to only a subset of projects (false).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). *Edit Workflow* &#91;edit workflow permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/permissions-for-company-managed-projects/#Edit-Workflows)
 
 ```sql
 SELECT
@@ -272,7 +272,7 @@ AND max_results = '{{ max_results }}'
 >
 <TabItem value="create">
 
-Creates a custom field context.&lt;br /&gt;&lt;br /&gt;If `projectIds` is empty, a global context is created. A global context is one that applies to all project. If `issueTypeIds` is empty, the context applies to all issue types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates a custom field context.<br /><br />If `projectIds` is empty, a global context is created. A global context is one that applies to all project. If `issueTypeIds` is empty, the context applies to all issue types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.fields.custom_field_contexts (
@@ -344,7 +344,7 @@ project_ids
 >
 <TabItem value="replace">
 
-Updates a &#91; custom field context&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates a &#91; custom field context&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 REPLACE jira.fields.custom_field_contexts
@@ -370,7 +370,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Deletes a &#91; custom field context&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html).&lt;br /&gt;&lt;br /&gt;This API will not allow removing the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes a &#91; custom field context&#93;(https:​//confluence.atlassian.com/adminjiracloud/what-are-custom-field-contexts-991923859.html).<br /><br />This API will not allow removing the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.fields.custom_field_contexts
@@ -399,7 +399,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="list_for_projects_and_issue_types">
 
-Returns a &#91;paginated&#93;(#pagination) list of project and issue type mappings and, for each mapping, the ID of a &#91;custom field context&#93;(https:​//confluence.atlassian.com/x/k44fOw) that applies to the project and issue type.&lt;br /&gt;&lt;br /&gt;If there is no custom field context assigned to the project then, if present, the custom field context that applies to all projects is returned if it also applies to the issue type or all issue types. If a custom field context is not found, the returned custom field context ID is `null`.&lt;br /&gt;&lt;br /&gt;Duplicate project and issue type mappings cannot be provided in the request.&lt;br /&gt;&lt;br /&gt;The order of the returned values is the same as provided in the request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a &#91;paginated&#93;(#pagination) list of project and issue type mappings and, for each mapping, the ID of a &#91;custom field context&#93;(https:​//confluence.atlassian.com/x/k44fOw) that applies to the project and issue type.<br /><br />If there is no custom field context assigned to the project then, if present, the custom field context that applies to all projects is returned if it also applies to the issue type or all issue types. If a custom field context is not found, the returned custom field context ID is `null`.<br /><br />Duplicate project and issue type mappings cannot be provided in the request.<br /><br />The order of the returned values is the same as provided in the request.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.custom_field_contexts.list_for_projects_and_issue_types 
@@ -416,7 +416,7 @@ EXEC jira.fields.custom_field_contexts.list_for_projects_and_issue_types
 </TabItem>
 <TabItem value="add_issue_types">
 
-Adds issue types to a custom field context, appending the issue types to the issue types list.&lt;br /&gt;&lt;br /&gt;A custom field context without any issue types applies to all issue types. Adding issue types replaces the any-issue-type mapping unless `isAnyIssueType` is true. Specific IDs and `isAnyIssueType=true` are mutually exclusive.&lt;br /&gt;&lt;br /&gt;If any of the issue types exists in the custom field context, the operation fails and no issue types are added. Requesting `isAnyIssueType=true` when the context already applies to all issue types also returns HTTP 400.&lt;br /&gt;&lt;br /&gt;This API will not allow adding issue types to the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Adds issue types to a custom field context, appending the issue types to the issue types list.<br /><br />A custom field context without any issue types applies to all issue types. Adding issue types replaces the any-issue-type mapping unless `isAnyIssueType` is true. Specific IDs and `isAnyIssueType=true` are mutually exclusive.<br /><br />If any of the issue types exists in the custom field context, the operation fails and no issue types are added. Requesting `isAnyIssueType=true` when the context already applies to all issue types also returns HTTP 400.<br /><br />This API will not allow adding issue types to the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.custom_field_contexts.add_issue_types 
@@ -433,7 +433,7 @@ EXEC jira.fields.custom_field_contexts.add_issue_types
 </TabItem>
 <TabItem value="remove_issue_types">
 
-Removes issue types from a custom field context.&lt;br /&gt;&lt;br /&gt;A custom field context without any issue types applies to all issue types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Removes issue types from a custom field context.<br /><br />A custom field context without any issue types applies to all issue types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.custom_field_contexts.remove_issue_types 
@@ -449,7 +449,7 @@ EXEC jira.fields.custom_field_contexts.remove_issue_types
 </TabItem>
 <TabItem value="assign_projects">
 
-Assigns a custom field context to projects.&lt;br /&gt;&lt;br /&gt;If any project in the request is assigned to any context of the custom field, the operation fails.&lt;br /&gt;&lt;br /&gt;This API will not allow adding projects to the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Assigns a custom field context to projects.<br /><br />If any project in the request is assigned to any context of the custom field, the operation fails.<br /><br />This API will not allow adding projects to the global context from April 2026. Instead, an HTTP 400 response will be returned. See &#91;CHANGE-3019&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-3019)<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.custom_field_contexts.assign_projects 
@@ -465,7 +465,7 @@ EXEC jira.fields.custom_field_contexts.assign_projects
 </TabItem>
 <TabItem value="remove_projects">
 
-Removes a custom field context from projects.&lt;br /&gt;&lt;br /&gt;A custom field context without any projects applies to all projects. Removing all projects from a custom field context would result in it applying to all projects.&lt;br /&gt;&lt;br /&gt;If any project in the request is not assigned to the context, or the operation would result in two global contexts for the field, the operation fails.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Removes a custom field context from projects.<br /><br />A custom field context without any projects applies to all projects. Removing all projects from a custom field context would result in it applying to all projects.<br /><br />If any project in the request is not assigned to the context, or the operation would result in two global contexts for the field, the operation fails.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.custom_field_contexts.remove_projects 

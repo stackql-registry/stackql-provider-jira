@@ -200,84 +200,84 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns an issue security scheme along with its security levels.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project that uses the requested issue security scheme.</td>
+    <td>Returns an issue security scheme along with its security levels.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project that uses the requested issue security scheme.</td>
 </tr>
 <tr>
     <td><a href="#get_by_project"><CopyableCode code="get_by_project" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_key_or_id"><code>project_key_or_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns the &#91;issue security scheme&#93;(https:​//confluence.atlassian.com/x/J4lKLg) associated with the project.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or the *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg).</td>
+    <td>Returns the &#91;issue security scheme&#93;(https:​//confluence.atlassian.com/x/J4lKLg) associated with the project.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or the *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg).</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-project_id"><code>project_id</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of issue security schemes.  &lt;br /&gt;If you specify the project ID parameter, the result will contain issue security schemes and related project IDs you filter by. Use &#91;Get projects using issue security schemes&#93;(#api-rest-api-3-issuesecurityschemes-project-get) to obtain all projects related to scheme.&lt;br /&gt;&lt;br /&gt;Only issue security schemes in the context of classic projects are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of issue security schemes.  <br />If you specify the project ID parameter, the result will contain issue security schemes and related project IDs you filter by. Use &#91;Get projects using issue security schemes&#93;(#api-rest-api-3-issuesecurityschemes-project-get) to obtain all projects related to scheme.<br /><br />Only issue security schemes in the context of classic projects are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td></td>
-    <td>Creates a security scheme with security scheme levels and levels' members. You can create up to 100 security scheme levels and security scheme levels' members per request.&lt;br /&gt;&lt;br /&gt;For `groupCF` members, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates a security scheme with security scheme levels and levels' members. You can create up to 100 security scheme levels and security scheme levels' members per request.<br /><br />For `groupCF` members, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates the issue security scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates the issue security scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes an issue security scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes an issue security scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list_all"><CopyableCode code="list_all" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns all &#91;issue security schemes&#93;(https:​//confluence.atlassian.com/x/J4lKLg).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns all &#91;issue security schemes&#93;(https:​//confluence.atlassian.com/x/J4lKLg).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#add_levels"><CopyableCode code="add_levels" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Adds levels and levels' members to the issue security scheme. You can add up to 100 levels per request.&lt;br /&gt;&lt;br /&gt;For `groupCF` members, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Adds levels and levels' members to the issue security scheme. You can add up to 100 levels per request.<br /><br />For `groupCF` members, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_level"><CopyableCode code="remove_level" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-level_id"><code>level_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-replaceWith"><code>replaceWith</code></a></td>
-    <td>Deletes an issue security level.&lt;br /&gt;&lt;br /&gt;This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes an issue security level.<br /><br />This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#update_level"><CopyableCode code="update_level" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-level_id"><code>level_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates the issue security level.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates the issue security level.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#add_level_members"><CopyableCode code="add_level_members" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-level_id"><code>level_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-securitySchemeLevelMembers"><code>securitySchemeLevelMembers</code></a></td>
     <td></td>
-    <td>Adds members to the issue security level. You can add up to 100 members per request.&lt;br /&gt;&lt;br /&gt;For a `groupCF` member, use a Group Picker (single group) or Group Picker (multiple groups) custom field. Requests referencing a custom field type deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types. This validation does not remove existing members or prevent their retrieval or removal.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Adds members to the issue security level. You can add up to 100 members per request.<br /><br />For a `groupCF` member, use a Group Picker (single group) or Group Picker (multiple groups) custom field. Requests referencing a custom field type deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types. This validation does not remove existing members or prevent their retrieval or removal.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_level_member"><CopyableCode code="remove_level_member" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-level_id"><code>level_id</code></a>, <a href="#parameter-member_id"><code>member_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Removes an issue security level member from an issue security scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Removes an issue security level member from an issue security scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -365,7 +365,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns an issue security scheme along with its security levels.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project that uses the requested issue security scheme.
+Returns an issue security scheme along with its security levels.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for a project that uses the requested issue security scheme.
 
 ```sql
 SELECT
@@ -383,7 +383,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="get_by_project">
 
-Returns the &#91;issue security scheme&#93;(https:​//confluence.atlassian.com/x/J4lKLg) associated with the project.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or the *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg).
+Returns the &#91;issue security scheme&#93;(https:​//confluence.atlassian.com/x/J4lKLg) associated with the project.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or the *Administer Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg).
 
 ```sql
 SELECT
@@ -401,7 +401,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of issue security schemes.  &lt;br /&gt;If you specify the project ID parameter, the result will contain issue security schemes and related project IDs you filter by. Use &#91;Get projects using issue security schemes&#93;(#api-rest-api-3-issuesecurityschemes-project-get) to obtain all projects related to scheme.&lt;br /&gt;&lt;br /&gt;Only issue security schemes in the context of classic projects are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a &#91;paginated&#93;(#pagination) list of issue security schemes.  <br />If you specify the project ID parameter, the result will contain issue security schemes and related project IDs you filter by. Use &#91;Get projects using issue security schemes&#93;(#api-rest-api-3-issuesecurityschemes-project-get) to obtain all projects related to scheme.<br /><br />Only issue security schemes in the context of classic projects are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -434,7 +434,7 @@ AND project_id = '{{ project_id }}'
 >
 <TabItem value="create">
 
-Creates a security scheme with security scheme levels and levels' members. You can create up to 100 security scheme levels and security scheme levels' members per request.&lt;br /&gt;&lt;br /&gt;For `groupCF` members, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates a security scheme with security scheme levels and levels' members. You can create up to 100 security scheme levels and security scheme levels' members per request.<br /><br />For `groupCF` members, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.permissions.issue_security_schemes (
@@ -493,7 +493,7 @@ id
 >
 <TabItem value="replace">
 
-Updates the issue security scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates the issue security scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 REPLACE jira.permissions.issue_security_schemes
@@ -518,7 +518,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Deletes an issue security scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes an issue security scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.permissions.issue_security_schemes
@@ -547,7 +547,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="list_all">
 
-Returns all &#91;issue security schemes&#93;(https:​//confluence.atlassian.com/x/J4lKLg).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns all &#91;issue security schemes&#93;(https:​//confluence.atlassian.com/x/J4lKLg).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.permissions.issue_security_schemes.list_all 
@@ -557,7 +557,7 @@ EXEC jira.permissions.issue_security_schemes.list_all
 </TabItem>
 <TabItem value="add_levels">
 
-Adds levels and levels' members to the issue security scheme. You can add up to 100 levels per request.&lt;br /&gt;&lt;br /&gt;For `groupCF` members, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Adds levels and levels' members to the issue security scheme. You can add up to 100 levels per request.<br /><br />For `groupCF` members, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.permissions.issue_security_schemes.add_levels 
@@ -572,7 +572,7 @@ EXEC jira.permissions.issue_security_schemes.add_levels
 </TabItem>
 <TabItem value="remove_level">
 
-Deletes an issue security level.&lt;br /&gt;&lt;br /&gt;This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes an issue security level.<br /><br />This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.permissions.issue_security_schemes.remove_level 
@@ -585,7 +585,7 @@ EXEC jira.permissions.issue_security_schemes.remove_level
 </TabItem>
 <TabItem value="update_level">
 
-Updates the issue security level.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates the issue security level.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.permissions.issue_security_schemes.update_level 
@@ -602,7 +602,7 @@ EXEC jira.permissions.issue_security_schemes.update_level
 </TabItem>
 <TabItem value="add_level_members">
 
-Adds members to the issue security level. You can add up to 100 members per request.&lt;br /&gt;&lt;br /&gt;For a `groupCF` member, use a Group Picker (single group) or Group Picker (multiple groups) custom field. Requests referencing a custom field type deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types. This validation does not remove existing members or prevent their retrieval or removal.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Adds members to the issue security level. You can add up to 100 members per request.<br /><br />For a `groupCF` member, use a Group Picker (single group) or Group Picker (multiple groups) custom field. Requests referencing a custom field type deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(../api-group-permission-schemes/#group-custom-field-grants) for the deprecated field types. This validation does not remove existing members or prevent their retrieval or removal.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.permissions.issue_security_schemes.add_level_members 
@@ -618,7 +618,7 @@ EXEC jira.permissions.issue_security_schemes.add_level_members
 </TabItem>
 <TabItem value="remove_level_member">
 
-Removes an issue security level member from an issue security scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Removes an issue security level member from an issue security scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.permissions.issue_security_schemes.remove_level_member 

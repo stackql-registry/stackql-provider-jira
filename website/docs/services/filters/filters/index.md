@@ -238,56 +238,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-override_share_permissions"><code>override_share_permissions</code></a></td>
-    <td>Returns a filter.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None, however, the filter is only returned where it is:&lt;br /&gt;&lt;br /&gt; *  owned by the user.&lt;br /&gt; *  shared with a group that the user is a member of.&lt;br /&gt; *  shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  shared with a public project.&lt;br /&gt; *  shared with the public.</td>
+    <td>Returns a filter.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None, however, the filter is only returned where it is:<br /><br /> *  owned by the user.<br /> *  shared with a group that the user is a member of.<br /> *  shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  shared with a public project.<br /> *  shared with the public.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-filter_name"><code>filter_name</code></a>, <a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-owner"><code>owner</code></a>, <a href="#parameter-groupname"><code>groupname</code></a>, <a href="#parameter-group_id"><code>group_id</code></a>, <a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-order_by"><code>order_by</code></a>, <a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-override_share_permissions"><code>override_share_permissions</code></a>, <a href="#parameter-is_substring_match"><code>is_substring_match</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of filters. Use this operation to get:&lt;br /&gt;&lt;br /&gt; *  specific filters, by defining `id` only.&lt;br /&gt; *  filters that match all of the specified attributes. For example, all filters for a user with a particular word in their name. When multiple attributes are specified only filters matching all attributes are returned.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None, however, only the following filters that match the query parameters are returned:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of filters. Use this operation to get:<br /><br /> *  specific filters, by defining `id` only.<br /> *  filters that match all of the specified attributes. For example, all filters for a user with a particular word in their name. When multiple attributes are specified only filters matching all attributes are returned.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None, however, only the following filters that match the query parameters are returned:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-override_share_permissions"><code>override_share_permissions</code></a></td>
-    <td>Creates a filter. The filter is shared according to the &#91;default share scope&#93;(#api-rest-api-3-filter-post). The filter is not selected as a favorite.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Creates a filter. The filter is shared according to the &#91;default share scope&#93;(#api-rest-api-3-filter-post). The filter is not selected as a favorite.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-override_share_permissions"><code>override_share_permissions</code></a></td>
-    <td>Updates a filter. Use this operation to update a filter's name, description, JQL, or sharing.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however the user must own the filter.</td>
+    <td>Updates a filter. Use this operation to update a filter's name, description, JQL, or sharing.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however the user must own the filter.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Delete a filter.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however filters can only be deleted by the creator of the filter or a user with *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Delete a filter.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however filters can only be deleted by the creator of the filter or a user with *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_favourite"><CopyableCode code="remove_favourite" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Removes a filter as a favorite for the user. Note that this operation only removes filters visible to the user from the user's favorites list. For example, if the user favorites a public filter that is subsequently made private (and is therefore no longer visible on their favorites list) they cannot remove it from their favorites list.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Removes a filter as a favorite for the user. Note that this operation only removes filters visible to the user from the user's favorites list. For example, if the user favorites a public filter that is subsequently made private (and is therefore no longer visible on their favorites list) they cannot remove it from their favorites list.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#add_favourite"><CopyableCode code="add_favourite" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Add a filter as a favorite for the user.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user can only favorite:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.</td>
+    <td>Add a filter as a favorite for the user.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user can only favorite:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.</td>
 </tr>
 <tr>
     <td><a href="#change_owner"><CopyableCode code="change_owner" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-accountId"><code>accountId</code></a></td>
     <td></td>
-    <td>Changes the owner of the filter.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira. However, the user must own the filter or have the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Changes the owner of the filter.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira. However, the user must own the filter or have the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -394,7 +394,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a filter.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None, however, the filter is only returned where it is:&lt;br /&gt;&lt;br /&gt; *  owned by the user.&lt;br /&gt; *  shared with a group that the user is a member of.&lt;br /&gt; *  shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  shared with a public project.&lt;br /&gt; *  shared with the public.
+Returns a filter.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None, however, the filter is only returned where it is:<br /><br /> *  owned by the user.<br /> *  shared with a group that the user is a member of.<br /> *  shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  shared with a public project.<br /> *  shared with the public.
 
 ```sql
 SELECT
@@ -423,7 +423,7 @@ AND override_share_permissions = '{{ override_share_permissions }}'
 </TabItem>
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of filters. Use this operation to get:&lt;br /&gt;&lt;br /&gt; *  specific filters, by defining `id` only.&lt;br /&gt; *  filters that match all of the specified attributes. For example, all filters for a user with a particular word in their name. When multiple attributes are specified only filters matching all attributes are returned.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None, however, only the following filters that match the query parameters are returned:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.
+Returns a &#91;paginated&#93;(#pagination) list of filters. Use this operation to get:<br /><br /> *  specific filters, by defining `id` only.<br /> *  filters that match all of the specified attributes. For example, all filters for a user with a particular word in their name. When multiple attributes are specified only filters matching all attributes are returned.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None, however, only the following filters that match the query parameters are returned:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.
 
 ```sql
 SELECT
@@ -473,7 +473,7 @@ AND is_substring_match = '{{ is_substring_match }}'
 >
 <TabItem value="create">
 
-Creates a filter. The filter is shared according to the &#91;default share scope&#93;(#api-rest-api-3-filter-post). The filter is not selected as a favorite.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Creates a filter. The filter is shared according to the &#91;default share scope&#93;(#api-rest-api-3-filter-post). The filter is not selected as a favorite.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 INSERT INTO jira.filters.filters (
@@ -1390,7 +1390,7 @@ view_url
 >
 <TabItem value="replace">
 
-Updates a filter. Use this operation to update a filter's name, description, JQL, or sharing.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however the user must own the filter.
+Updates a filter. Use this operation to update a filter's name, description, JQL, or sharing.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however the user must own the filter.
 
 ```sql
 REPLACE jira.filters.filters
@@ -1438,7 +1438,7 @@ view_url;
 >
 <TabItem value="delete">
 
-Delete a filter.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however filters can only be deleted by the creator of the filter or a user with *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Delete a filter.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however filters can only be deleted by the creator of the filter or a user with *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.filters.filters
@@ -1464,7 +1464,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="remove_favourite">
 
-Removes a filter as a favorite for the user. Note that this operation only removes filters visible to the user from the user's favorites list. For example, if the user favorites a public filter that is subsequently made private (and is therefore no longer visible on their favorites list) they cannot remove it from their favorites list.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Removes a filter as a favorite for the user. Note that this operation only removes filters visible to the user from the user's favorites list. For example, if the user favorites a public filter that is subsequently made private (and is therefore no longer visible on their favorites list) they cannot remove it from their favorites list.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 EXEC jira.filters.filters.remove_favourite 
@@ -1476,7 +1476,7 @@ EXEC jira.filters.filters.remove_favourite
 </TabItem>
 <TabItem value="add_favourite">
 
-Add a filter as a favorite for the user.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user can only favorite:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.
+Add a filter as a favorite for the user.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, the user can only favorite:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.
 
 ```sql
 EXEC jira.filters.filters.add_favourite 
@@ -1488,7 +1488,7 @@ EXEC jira.filters.filters.add_favourite
 </TabItem>
 <TabItem value="change_owner">
 
-Changes the owner of the filter.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira. However, the user must own the filter or have the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Changes the owner of the filter.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira. However, the user must own the filter or have the *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.filters.filters.change_owner 

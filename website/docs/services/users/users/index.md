@@ -132,7 +132,7 @@ Returned if the request is successful.
 </TabItem>
 <TabItem value="list">
 
-A user with details as permitted by the user's Atlassian Account privacy settings. However, be aware of these exceptions:&lt;br /&gt;&lt;br /&gt; *  User record deleted from Atlassian: This occurs as the result of a right to be forgotten request. In this case, `displayName` provides an indication and other parameters have default values or are blank (for example, email is blank).&lt;br /&gt; *  User record corrupted: This occurs as a results of events such as a server import and can only happen to deleted users. In this case, `accountId` returns *unknown* and all other parameters have fallback values.&lt;br /&gt; *  User record unavailable: This usually occurs due to an internal service outage. In this case, all parameters have fallback values.
+A user with details as permitted by the user's Atlassian Account privacy settings. However, be aware of these exceptions:<br /><br /> *  User record deleted from Atlassian: This occurs as the result of a right to be forgotten request. In this case, `displayName` provides an indication and other parameters have default values or are blank (for example, email is blank).<br /> *  User record corrupted: This occurs as a results of events such as a server import and can only happen to deleted users. In this case, `accountId` returns *unknown* and all other parameters have fallback values.<br /> *  User record unavailable: This usually occurs due to an internal service outage. In this case, all parameters have fallback values.
 
 <table>
 <thead>
@@ -243,35 +243,35 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-username"><code>username</code></a>, <a href="#parameter-key"><code>key</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a user.&lt;br /&gt;&lt;br /&gt;Privacy controls are applied to the response based on the user's preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a user.<br /><br />Privacy controls are applied to the response based on the user's preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a list of all users, including active users, inactive users and previously deleted users that have an Atlassian account.&lt;br /&gt;&lt;br /&gt;Privacy controls are applied to the response based on the users' preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a list of all users, including active users, inactive users and previously deleted users that have an Atlassian account.<br /><br />Privacy controls are applied to the response based on the users' preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-email_address"><code>email_address</code></a>, <a href="#parameter-products"><code>products</code></a></td>
     <td></td>
-    <td>Creates a user. This resource is retained for legacy compatibility. As soon as a more suitable alternative is available this resource will be deprecated.&lt;br /&gt;&lt;br /&gt;**Note:** This API does not support Forge apps.&lt;br /&gt;&lt;br /&gt;If the user exists and has access to Jira, the operation returns a 201 status. If the user exists but does not have access to Jira & no new jira-products are requested, the operation returns a 400 status.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). The caller has to be an **organization admin**.</td>
+    <td>Creates a user. This resource is retained for legacy compatibility. As soon as a more suitable alternative is available this resource will be deprecated.<br /><br />**Note:** This API does not support Forge apps.<br /><br />If the user exists and has access to Jira, the operation returns a 201 status. If the user exists but does not have access to Jira & no new jira-products are requested, the operation returns a 400 status.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). The caller has to be an **organization admin**.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-username"><code>username</code></a>, <a href="#parameter-key"><code>key</code></a></td>
-    <td>Deletes a user. If the operation completes successfully then the user is removed from Jira's user base. This operation does not delete the user's Atlassian account.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, membership of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
+    <td>Deletes a user. If the operation completes successfully then the user is removed from Jira's user base. This operation does not delete the user's Atlassian account.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, membership of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
 </tr>
 <tr>
     <td><a href="#list_all"><CopyableCode code="list_all" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-startAt"><code>startAt</code></a>, <a href="#parameter-maxResults"><code>maxResults</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a list of all users, including active users, inactive users and previously deleted users that have an Atlassian account.&lt;br /&gt;&lt;br /&gt;Privacy controls are applied to the response based on the users' preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a list of all users, including active users, inactive users and previously deleted users that have an Atlassian account.<br /><br />Privacy controls are applied to the response based on the users' preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -348,7 +348,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a user.&lt;br /&gt;&lt;br /&gt;Privacy controls are applied to the response based on the user's preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a user.<br /><br />Privacy controls are applied to the response based on the user's preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -378,7 +378,7 @@ AND expand = '{{ expand }}'
 </TabItem>
 <TabItem value="list">
 
-Returns a list of all users, including active users, inactive users and previously deleted users that have an Atlassian account.&lt;br /&gt;&lt;br /&gt;Privacy controls are applied to the response based on the users' preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a list of all users, including active users, inactive users and previously deleted users that have an Atlassian account.<br /><br />Privacy controls are applied to the response based on the users' preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -419,7 +419,7 @@ AND expand = '{{ expand }}'
 >
 <TabItem value="create">
 
-Creates a user. This resource is retained for legacy compatibility. As soon as a more suitable alternative is available this resource will be deprecated.&lt;br /&gt;&lt;br /&gt;**Note:** This API does not support Forge apps.&lt;br /&gt;&lt;br /&gt;If the user exists and has access to Jira, the operation returns a 201 status. If the user exists but does not have access to Jira & no new jira-products are requested, the operation returns a 400 status.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). The caller has to be an **organization admin**.
+Creates a user. This resource is retained for legacy compatibility. As soon as a more suitable alternative is available this resource will be deprecated.<br /><br />**Note:** This API does not support Forge apps.<br /><br />If the user exists and has access to Jira, the operation returns a 201 status. If the user exists but does not have access to Jira & no new jira-products are requested, the operation returns a 400 status.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg). The caller has to be an **organization admin**.
 
 ```sql
 INSERT INTO jira.users.users (
@@ -514,7 +514,7 @@ time_zone
 >
 <TabItem value="delete">
 
-Deletes a user. If the operation completes successfully then the user is removed from Jira's user base. This operation does not delete the user's Atlassian account.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, membership of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
+Deletes a user. If the operation completes successfully then the user is removed from Jira's user base. This operation does not delete the user's Atlassian account.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, membership of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
 
 ```sql
 DELETE FROM jira.users.users
@@ -540,7 +540,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="list_all">
 
-Returns a list of all users, including active users, inactive users and previously deleted users that have an Atlassian account.&lt;br /&gt;&lt;br /&gt;Privacy controls are applied to the response based on the users' preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a list of all users, including active users, inactive users and previously deleted users that have an Atlassian account.<br /><br />Privacy controls are applied to the response based on the users' preferences. This could mean, for example, that the user's email address is hidden. See the &#91;Profile visibility overview&#93;(https:​//developer.atlassian.com/cloud/jira/platform/profile-visibility/) for more details.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.users.users.list_all 

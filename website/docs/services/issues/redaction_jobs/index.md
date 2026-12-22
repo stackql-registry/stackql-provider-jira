@@ -86,7 +86,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-job_id"><code>job_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Retrieves the current status of a redaction job ID.&lt;br /&gt;&lt;br /&gt;The jobStatus will be one of the following:&lt;br /&gt;&lt;br /&gt; *  IN\_PROGRESS - The redaction job is currently in progress&lt;br /&gt; *  COMPLETED - The redaction job has completed successfully.&lt;br /&gt; *  PENDING - The redaction job has not started yet</td>
+    <td>Retrieves the current status of a redaction job ID.<br /><br />The jobStatus will be one of the following:<br /><br /> *  IN\_PROGRESS - The redaction job is currently in progress<br /> *  COMPLETED - The redaction job has completed successfully.<br /> *  PENDING - The redaction job has not started yet</td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +127,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Retrieves the current status of a redaction job ID.&lt;br /&gt;&lt;br /&gt;The jobStatus will be one of the following:&lt;br /&gt;&lt;br /&gt; *  IN\_PROGRESS - The redaction job is currently in progress&lt;br /&gt; *  COMPLETED - The redaction job has completed successfully.&lt;br /&gt; *  PENDING - The redaction job has not started yet
+Retrieves the current status of a redaction job ID.<br /><br />The jobStatus will be one of the following:<br /><br /> *  IN\_PROGRESS - The redaction job is currently in progress<br /> *  COMPLETED - The redaction job has completed successfully.<br /> *  PENDING - The redaction job has not started yet
 
 ```sql
 SELECT

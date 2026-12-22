@@ -99,7 +99,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-rule_type_ids"><code>rule_type_ids</code></a></td>
-    <td>Returns the configuration of the queried rule type IDs for a given project.&lt;br /&gt;&lt;br /&gt;Use this to check whether specific rules are active on a project, and if so, how they are configured.&lt;br /&gt;&lt;br /&gt;Only rules that are actually active on the project are returned. Rules that are not active are omitted from the response.</td>
+    <td>Returns the configuration of the queried rule type IDs for a given project.<br /><br />Use this to check whether specific rules are active on a project, and if so, how they are configured.<br /><br />Only rules that are actually active on the project are returned. Rules that are not active are omitted from the response.</td>
 </tr>
 </tbody>
 </table>
@@ -145,7 +145,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns the configuration of the queried rule type IDs for a given project.&lt;br /&gt;&lt;br /&gt;Use this to check whether specific rules are active on a project, and if so, how they are configured.&lt;br /&gt;&lt;br /&gt;Only rules that are actually active on the project are returned. Rules that are not active are omitted from the response.
+Returns the configuration of the queried rule type IDs for a given project.<br /><br />Use this to check whether specific rules are active on a project, and if so, how they are configured.<br /><br />Only rules that are actually active on the project are returned. Rules that are not active are omitted from the response.
 
 ```sql
 SELECT

@@ -106,14 +106,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_key_or_id"><code>project_key_or_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Gets the &#91;permission scheme&#93;(https:​//confluence.atlassian.com/x/yodKLg) associated with the project.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg).</td>
+    <td>Gets the &#91;permission scheme&#93;(https:​//confluence.atlassian.com/x/yodKLg) associated with the project.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg).</td>
 </tr>
 <tr>
     <td><a href="#assign"><CopyableCode code="assign" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-project_key_or_id"><code>project_key_or_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-id"><code>id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Assigns a permission scheme with a project. See &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/x/yodKLg) for more information about permission schemes.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg)</td>
+    <td>Assigns a permission scheme with a project. See &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/x/yodKLg) for more information about permission schemes.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg)</td>
 </tr>
 </tbody>
 </table>
@@ -159,7 +159,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the &#91;permission scheme&#93;(https:​//confluence.atlassian.com/x/yodKLg) associated with the project.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg).
+Gets the &#91;permission scheme&#93;(https:​//confluence.atlassian.com/x/yodKLg) associated with the project.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg).
 
 ```sql
 SELECT
@@ -191,7 +191,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="assign">
 
-Assigns a permission scheme with a project. See &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/x/yodKLg) for more information about permission schemes.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg)
+Assigns a permission scheme with a project. See &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/x/yodKLg) for more information about permission schemes.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg)
 
 ```sql
 EXEC jira.permissions.project_permission_schemes.assign 

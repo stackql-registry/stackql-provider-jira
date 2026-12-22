@@ -86,14 +86,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns the &#91;project's sender email address&#93;(https:​//confluence.atlassian.com/x/dolKLg).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
+    <td>Returns the &#91;project's sender email address&#93;(https:​//confluence.atlassian.com/x/dolKLg).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.</td>
 </tr>
 <tr>
     <td><a href="#replace"><CopyableCode code="replace" /></a></td>
     <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Sets the &#91;project's sender email address&#93;(https:​//confluence.atlassian.com/x/dolKLg).&lt;br /&gt;&lt;br /&gt;If `emailAddress` is an empty string, the default email address is restored.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer Projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
+    <td>Sets the &#91;project's sender email address&#93;(https:​//confluence.atlassian.com/x/dolKLg).<br /><br />If `emailAddress` is an empty string, the default email address is restored.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer Projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
 </tr>
 </tbody>
 </table>
@@ -134,7 +134,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the &#91;project's sender email address&#93;(https:​//confluence.atlassian.com/x/dolKLg).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
+Returns the &#91;project's sender email address&#93;(https:​//confluence.atlassian.com/x/dolKLg).<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.
 
 ```sql
 SELECT
@@ -159,7 +159,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="replace">
 
-Sets the &#91;project's sender email address&#93;(https:​//confluence.atlassian.com/x/dolKLg).&lt;br /&gt;&lt;br /&gt;If `emailAddress` is an empty string, the default email address is restored.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer Projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
+Sets the &#91;project's sender email address&#93;(https:​//confluence.atlassian.com/x/dolKLg).<br /><br />If `emailAddress` is an empty string, the default email address is restored.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) or *Administer Projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
 
 ```sql
 REPLACE jira.projects.emails

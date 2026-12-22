@@ -126,14 +126,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns the metadata for an attachment. Note that the attachment itself is not returned.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If attachments are added in private comments, the comment-level restriction will be applied.</td>
+    <td>Returns the metadata for an attachment. Note that the attachment itself is not returned.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If attachments are added in private comments, the comment-level restriction will be applied.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes an attachment from an issue.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** For the project holding the issue containing the attachment:&lt;br /&gt;&lt;br /&gt; *  *Delete own attachments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete an attachment created by the calling user.&lt;br /&gt; *  *Delete all attachments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete an attachment created by any user.</td>
+    <td>Deletes an attachment from an issue.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** For the project holding the issue containing the attachment:<br /><br /> *  *Delete own attachments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete an attachment created by the calling user.<br /> *  *Delete all attachments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete an attachment created by any user.</td>
 </tr>
 </tbody>
 </table>
@@ -174,7 +174,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the metadata for an attachment. Note that the attachment itself is not returned.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If attachments are added in private comments, the comment-level restriction will be applied.
+Returns the metadata for an attachment. Note that the attachment itself is not returned.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If attachments are added in private comments, the comment-level restriction will be applied.
 
 ```sql
 SELECT
@@ -207,7 +207,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="delete">
 
-Deletes an attachment from an issue.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** For the project holding the issue containing the attachment:&lt;br /&gt;&lt;br /&gt; *  *Delete own attachments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete an attachment created by the calling user.&lt;br /&gt; *  *Delete all attachments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete an attachment created by any user.
+Deletes an attachment from an issue.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** For the project holding the issue containing the attachment:<br /><br /> *  *Delete own attachments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete an attachment created by the calling user.<br /> *  *Delete all attachments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to delete an attachment created by any user.
 
 ```sql
 DELETE FROM jira.issues.attachments
