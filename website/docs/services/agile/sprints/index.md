@@ -207,18 +207,18 @@ The following methods are available for this resource:
     <td>Performs a partial update of a sprint. A partial update means that fields not present in the request JSON will not be updated.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.</td>
 </tr>
 <tr>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
+    <td><a href="#parameter-sprint_id"><code>sprint_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
+    <td></td>
+    <td>Performs a full update of a sprint. A full update means that the result will be exactly the same as the request body. Any fields not present in the request JSON will be set to null.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.</td>
+</tr>
+<tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-sprint_id"><code>sprint_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
     <td>Deletes a sprint. Once a sprint is deleted, all open issues in the sprint will be moved to the backlog.</td>
-</tr>
-<tr>
-    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
-    <td><CopyableCode code="exec" /></td>
-    <td><a href="#parameter-sprint_id"><code>sprint_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
-    <td></td>
-    <td>Performs a full update of a sprint. A full update means that the result will be exactly the same as the request body. Any fields not present in the request JSON will be set to null.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.</td>
 </tr>
 <tr>
     <td><a href="#move_issues"><CopyableCode code="move_issues" /></a></td>
@@ -448,6 +448,49 @@ state;
 </Tabs>
 
 
+## `REPLACE` examples
+
+<Tabs
+    defaultValue="replace"
+    values={[
+        { label: 'replace', value: 'replace' }
+    ]}
+>
+<TabItem value="replace">
+
+Performs a full update of a sprint. A full update means that the result will be exactly the same as the request body. Any fields not present in the request JSON will be set to null.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.
+
+```sql
+REPLACE jira.agile.sprints
+SET 
+complete_date = '{{ complete_date }}',
+created_date = '{{ created_date }}',
+end_date = '{{ end_date }}',
+goal = '{{ goal }}',
+id = {{ id }},
+name = '{{ name }}',
+origin_board_id = {{ origin_board_id }},
+self = '{{ self }}',
+start_date = '{{ start_date }}',
+state = '{{ state }}'
+WHERE 
+sprint_id = '{{ sprint_id }}' --required
+AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set
+RETURNING
+id,
+name,
+origin_board_id,
+complete_date,
+end_date,
+goal,
+self,
+start_date,
+state;
+```
+</TabItem>
+</Tabs>
+
+
 ## `DELETE` examples
 
 <Tabs
@@ -475,37 +518,12 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set
 EXEC variables use wire (API) names.
 
 <Tabs
-    defaultValue="replace"
+    defaultValue="move_issues"
     values={[
-        { label: 'replace', value: 'replace' },
         { label: 'move_issues', value: 'move_issues' },
         { label: 'swap', value: 'swap' }
     ]}
 >
-<TabItem value="replace">
-
-Performs a full update of a sprint. A full update means that the result will be exactly the same as the request body. Any fields not present in the request JSON will be set to null.&lt;br /&gt;&lt;br /&gt;Notes:&lt;br /&gt;&lt;br /&gt; *  For closed sprints, only the name and goal can be updated; changes to other fields will be ignored.&lt;br /&gt; *  A sprint can be started by updating the state to 'active'. This requires the sprint to be in the 'future' state and have a startDate and endDate set.&lt;br /&gt; *  A sprint can be completed by updating the state to 'closed'. This action requires the sprint to be in the 'active' state. This sets the completeDate to the time of the request.&lt;br /&gt; *  Other changes to state are not allowed.&lt;br /&gt; *  The completeDate field cannot be updated manually.
-
-```sql
-EXEC jira.agile.sprints.replace 
-@sprint_id='{{ sprint_id }}' --required, 
-@cloud_id='{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set 
-@@json=
-'{
-"completeDate": "{{ completeDate }}", 
-"createdDate": "{{ createdDate }}", 
-"endDate": "{{ endDate }}", 
-"goal": "{{ goal }}", 
-"id": {{ id }}, 
-"name": "{{ name }}", 
-"originBoardId": {{ originBoardId }}, 
-"self": "{{ self }}", 
-"startDate": "{{ startDate }}", 
-"state": "{{ state }}"
-}'
-;
-```
-</TabItem>
 <TabItem value="move_issues">
 
 Moves issues to a sprint, for a given sprint ID. Issues can only be moved to open or active sprints. The maximum number of issues that can be moved in one operation is 50.

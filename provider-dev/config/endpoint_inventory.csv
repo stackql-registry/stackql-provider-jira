@@ -42,7 +42,7 @@ software,agile,,Sprint,createSprint,POST,/rest/agile/1.0/sprint,gateway (cloud_i
 software,agile,,Sprint,deleteSprint,DELETE,/rest/agile/1.0/sprint/{sprintId},gateway (cloud_id),sprintId,,,,,,,none,,sprints,delete,delete,,
 software,agile,,Sprint,getSprint,GET,/rest/agile/1.0/sprint/{sprintId},gateway (cloud_id),sprintId,,none,,,,,object,,sprints,get,select,,
 software,agile,,Sprint,partiallyUpdateSprint,POST,/rest/agile/1.0/sprint/{sprintId},gateway (cloud_id),sprintId,,,application/json,,,,object,,sprints,update,update,,
-software,agile,,Sprint,updateSprint,PUT,/rest/agile/1.0/sprint/{sprintId},gateway (cloud_id),sprintId,,,application/json,,put-partial-presumed,,object,,sprints,replace,exec,,
+software,agile,,Sprint,updateSprint,PUT,/rest/agile/1.0/sprint/{sprintId},gateway (cloud_id),sprintId,,,application/json,,put-partial-presumed,,object,,sprints,replace,replace,,
 software,agile,,Sprint,getIssuesForSprint,GET,/rest/agile/1.0/sprint/{sprintId}/issue,gateway (cloud_id),sprintId,startAt maxResults,offset,,,,deprecated,object,,,,,,deprecated_superseded
 software,agile,,Sprint,moveIssuesToSprintAndRank,POST,/rest/agile/1.0/sprint/{sprintId}/issue,gateway (cloud_id),sprintId,,,application/json,,,,none,,sprints,move_issues,exec,,
 software,agile,,Sprint,getPropertiesKeys,GET,/rest/agile/1.0/sprint/{sprintId}/properties,gateway (cloud_id),sprintId,,none,,,,,object,keys,sprint_properties,list,select,$.keys,
@@ -553,7 +553,7 @@ platform,projects,,Project roles,createProjectRole,POST,/rest/api/3/role,gateway
 platform,projects,,Project roles,deleteProjectRole,DELETE,/rest/api/3/role/{id},gateway (cloud_id),id,,,,,,,none,,roles,delete,delete,,
 platform,projects,,Project roles,getProjectRoleById,GET,/rest/api/3/role/{id},gateway (cloud_id),id,,none,,,,,object,actors,roles,get,select,,
 platform,projects,,Project roles,partialUpdateProjectRole,POST,/rest/api/3/role/{id},gateway (cloud_id),id,,,application/json,,,,object,actors,roles,update,update,,
-platform,projects,,Project roles,fullyUpdateProjectRole,PUT,/rest/api/3/role/{id},gateway (cloud_id),id,,,application/json,,put-partial-presumed,,object,actors,roles,replace,exec,,
+platform,projects,,Project roles,fullyUpdateProjectRole,PUT,/rest/api/3/role/{id},gateway (cloud_id),id,,,application/json,,put-partial-presumed,,object,actors,roles,replace,replace,,
 platform,projects,,Project role actors,deleteProjectRoleActorsFromRole,DELETE,/rest/api/3/role/{id}/actors,gateway (cloud_id),id,,,,,,,object,actors,default_role_actors,delete,delete,,
 platform,projects,,Project role actors,getProjectRoleActorsForRole,GET,/rest/api/3/role/{id}/actors,gateway (cloud_id),id,,none,,,,,object,actors,default_role_actors,list,select,$.actors,
 platform,projects,,Project role actors,addProjectRoleActorsToRole,POST,/rest/api/3/role/{id}/actors,gateway (cloud_id),id,,,application/json,,,,object,actors,default_role_actors,create,insert,,

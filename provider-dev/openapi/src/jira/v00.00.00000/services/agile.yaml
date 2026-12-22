@@ -8938,7 +8938,8 @@ components:
           - $ref: '#/components/x-stackQL-resources/sprints/methods/update'
         delete:
           - $ref: '#/components/x-stackQL-resources/sprints/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/sprints/methods/replace'
     board_versions:
       id: jira.agile.board_versions
       name: board_versions

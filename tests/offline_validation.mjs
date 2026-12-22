@@ -193,7 +193,7 @@ check('atlassian_tenant.info: cloud_id column', JSON.stringify(names(r.rows)) ==
 // --- agile
 r = await runSql(`SHOW METHODS IN ${P}.agile.sprints`, { [CLOUD_ID_ENV_VAR]: 'x' });
 const sm = methodsByName(r.rows);
-check('agile.sprints: UPDATE is the partial update, replace / move_issues / swap are EXEC', sm.update?.SQLVerb === 'UPDATE' && sm.create?.SQLVerb === 'INSERT' && sm.delete?.SQLVerb === 'DELETE' && ['replace', 'move_issues', 'swap'].every((m) => sm[m]?.SQLVerb === 'EXEC'), JSON.stringify(Object.keys(sm)));
+check('agile.sprints: UPDATE is the partial update, REPLACE the full update, move_issues / swap are EXEC', sm.update?.SQLVerb === 'UPDATE' && sm.replace?.SQLVerb === 'REPLACE' && sm.create?.SQLVerb === 'INSERT' && sm.delete?.SQLVerb === 'DELETE' && ['move_issues', 'swap'].every((m) => sm[m]?.SQLVerb === 'EXEC'), JSON.stringify(Object.keys(sm)));
 r = await runSql(`DESCRIBE EXTENDED ${P}.agile.boards`);
 cols = names(r.rows);
 check('agile.boards columns', ['id', 'name', 'type', 'location'].every((c) => cols.includes(c)), JSON.stringify(cols));

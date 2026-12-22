@@ -51,7 +51,7 @@ agile.yaml,/rest/agile/1.0/sprint,createSprint,create_sprint,post,,Sprint,sprint
 agile.yaml,/rest/agile/1.0/sprint/{sprintId},deleteSprint,delete_sprint,delete,,Sprint,sprint,sprints,delete,delete,,Delete sprint
 agile.yaml,/rest/agile/1.0/sprint/{sprintId},getSprint,get_sprint,get,,Sprint,sprint,sprints,get,select,,Get sprint
 agile.yaml,/rest/agile/1.0/sprint/{sprintId},partiallyUpdateSprint,partially_update_sprint,post,,Sprint,sprint,sprints,update,update,,Partially update sprint
-agile.yaml,/rest/agile/1.0/sprint/{sprintId},updateSprint,update_sprint,put,,Sprint,sprint,sprints,replace,exec,,Update sprint
+agile.yaml,/rest/agile/1.0/sprint/{sprintId},updateSprint,update_sprint,put,,Sprint,sprint,sprints,replace,replace,,Update sprint
 agile.yaml,/rest/agile/1.0/sprint/{sprintId}/issue,getIssuesForSprint,get_issues_for_sprint,get,,Sprint,sprint,skip_this_resource,,,,Get issues for sprint
 agile.yaml,/rest/agile/1.0/sprint/{sprintId}/issue,moveIssuesToSprintAndRank,move_issues_to_sprint_and_rank,post,,Sprint,sprint,sprints,move_issues,exec,,Move issues to sprint and rank
 agile.yaml,/rest/software/1.0/sprint/{sprintId}/issue,getIssuesForSprintJSIS,get_issues_for_sprint_jsis,get,SoftwareIssueResults,Sprint,sprint,issues,list_by_sprint,select,$.issues,Get issues for sprint (enhanced)
@@ -463,7 +463,7 @@ projects.yaml,/rest/api/3/role,createProjectRole,create_project_role,post,Projec
 projects.yaml,/rest/api/3/role/{id},deleteProjectRole,delete_project_role,delete,,Project roles,project roles,roles,delete,delete,,Delete project role
 projects.yaml,/rest/api/3/role/{id},getProjectRoleById,get_project_role_by_id,get,ProjectRole,Project roles,project roles,roles,get,select,,Get project role by ID
 projects.yaml,/rest/api/3/role/{id},partialUpdateProjectRole,partial_update_project_role,post,ProjectRole,Project roles,project roles,roles,update,update,,Partial update project role
-projects.yaml,/rest/api/3/role/{id},fullyUpdateProjectRole,fully_update_project_role,put,ProjectRole,Project roles,project roles,roles,replace,exec,,Fully update project role
+projects.yaml,/rest/api/3/role/{id},fullyUpdateProjectRole,fully_update_project_role,put,ProjectRole,Project roles,project roles,roles,replace,replace,,Fully update project role
 projects.yaml,/rest/api/3/role/{id}/actors,deleteProjectRoleActorsFromRole,delete_project_role_actors_from_role,delete,ProjectRole,Project role actors,project role actors,default_role_actors,delete,delete,,Delete default actors from project role
 projects.yaml,/rest/api/3/role/{id}/actors,getProjectRoleActorsForRole,get_project_role_actors_for_role,get,ProjectRole,Project role actors,project role actors,default_role_actors,list,select,$.actors,Get default actors for project role
 projects.yaml,/rest/api/3/role/{id}/actors,addProjectRoleActorsToRole,add_project_role_actors_to_role,post,ProjectRole,Project role actors,project role actors,default_role_actors,create,insert,,Add default actors to project role

@@ -13983,7 +13983,8 @@ components:
           - $ref: '#/components/x-stackQL-resources/roles/methods/update'
         delete:
           - $ref: '#/components/x-stackQL-resources/roles/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/roles/methods/replace'
     default_role_actors:
       id: jira.projects.default_role_actors
       name: default_role_actors

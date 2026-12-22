@@ -20,7 +20,7 @@
 //   - bare arrays, a page of strings (labels), a bare-text scalar (value)
 //   - INSERT / REPLACE / UPDATE / DELETE lifecycles with their exact wire bodies (the
 //     fields object, the ADF comment body as an object), EXEC actions
-//     (transition), POST partial update (sprints), a 303 redirect followed
+//     (transition), POST partial update and PUT REPLACE (sprints), a 303 redirect followed
 //   - the vendor's 404 error body surfaced
 //
 // The vendor server templates are https-only and cannot address the mock,
@@ -259,6 +259,10 @@ try {
   mark = log.length;
   r = await runSql(`UPDATE ${P}.agile.sprints SET goal = 'changed' WHERE sprint_id = '${sprintId}'`);
   check('sprint UPDATE is the POST partial update', !r.err && apiCalls(mark, 'POST', `/rest/agile/1.0/sprint/${sprintId}`)[0]?.body?.goal === 'changed', r.err || wire(mark));
+  mark = log.length;
+  r = await runSql(`REPLACE ${P}.agile.sprints SET name = 'stackql-smoke sprint', state = 'future', goal = 'replaced' WHERE sprint_id = '${sprintId}'`);
+  const sprintPut = apiCalls(mark, 'PUT', `/rest/agile/1.0/sprint/${sprintId}`);
+  check('sprint REPLACE is the PUT full update', !r.err && sprintPut.length === 1 && sprintPut[0]?.body?.goal === 'replaced' && sprintPut[0]?.body?.name === 'stackql-smoke sprint', r.err || wire(mark));
   r = await runSql(`DELETE FROM ${P}.agile.sprints WHERE sprint_id = '${sprintId}'`);
   check('sprint DELETE', !r.err && !state.sprints.has(String(sprintId)), r.err);
 } finally {

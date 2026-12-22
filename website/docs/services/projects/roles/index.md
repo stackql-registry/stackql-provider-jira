@@ -227,18 +227,18 @@ The following methods are available for this resource:
     <td>Updates either the project role's name or its description.&lt;br /&gt;&lt;br /&gt;You cannot update both the name and description at the same time using this operation. If you send a request with a name and a description only the name is updated.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
+    <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
+    <td></td>
+    <td>Updates the project role's name and description. You must include both a name and a description in the request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+</tr>
+<tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-swap"><code>swap</code></a></td>
     <td>Deletes a project role. You must specify a replacement project role if you wish to delete a project role that is in use.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
-</tr>
-<tr>
-    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
-    <td><CopyableCode code="exec" /></td>
-    <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
-    <td></td>
-    <td>Updates the project role's name and description. You must include both a name and a description in the request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -264,7 +264,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 <tr id="parameter-id">
     <td><CopyableCode code="id" /></td>
     <td><code>integer (int64)</code></td>
-    <td>The ID of the project role. Use &#91;Get all project roles&#93;(#api-rest-api-3-role-get) to get a list of project role IDs.</td>
+    <td>The ID of the project role to delete. Use &#91;Get all project roles&#93;(#api-rest-api-3-role-get) to get a list of project role IDs.</td>
 </tr>
 <tr id="parameter-swap">
     <td><CopyableCode code="swap" /></td>
@@ -428,6 +428,43 @@ self;
 </Tabs>
 
 
+## `REPLACE` examples
+
+<Tabs
+    defaultValue="replace"
+    values={[
+        { label: 'replace', value: 'replace' }
+    ]}
+>
+<TabItem value="replace">
+
+Updates the project role's name and description. You must include both a name and a description in the request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+
+```sql
+REPLACE jira.projects.roles
+SET 
+description = '{{ description }}',
+name = '{{ name }}'
+WHERE 
+id = '{{ id }}' --required
+AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set
+RETURNING
+id,
+name,
+translated_name,
+actors,
+admin,
+current_user_role,
+default,
+description,
+role_configurable,
+scope,
+self;
+```
+</TabItem>
+</Tabs>
+
+
 ## `DELETE` examples
 
 <Tabs
@@ -445,35 +482,6 @@ DELETE FROM jira.projects.roles
 WHERE id = '{{ id }}' --required
 AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set
 AND swap = '{{ swap }}'
-;
-```
-</TabItem>
-</Tabs>
-
-
-## Lifecycle Methods
-
-EXEC variables use wire (API) names.
-
-<Tabs
-    defaultValue="replace"
-    values={[
-        { label: 'replace', value: 'replace' }
-    ]}
->
-<TabItem value="replace">
-
-Updates the project role's name and description. You must include both a name and a description in the request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
-
-```sql
-EXEC jira.projects.roles.replace 
-@id='{{ id }}' --required, 
-@cloud_id='{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set 
-@@json=
-'{
-"description": "{{ description }}", 
-"name": "{{ name }}"
-}'
 ;
 ```
 </TabItem>
