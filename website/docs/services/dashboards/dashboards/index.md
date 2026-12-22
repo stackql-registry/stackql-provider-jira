@@ -250,8 +250,8 @@ The following methods are available for this resource:
     <td>Creates a dashboard.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-edit_permissions"><code>edit_permissions</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-share_permissions"><code>share_permissions</code></a></td>
     <td><a href="#parameter-extend_admin_permissions"><code>extend_admin_permissions</code></a></td>
     <td>Updates a dashboard, replacing all the dashboard details with those provided.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboard to be updated must be owned by the user.</td>
@@ -1366,20 +1366,20 @@ view
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a dashboard, replacing all the dashboard details with those provided.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None&lt;br /&gt;&lt;br /&gt;The dashboard to be updated must be owned by the user.
 
 ```sql
-UPDATE jira.dashboards.dashboards
+REPLACE jira.dashboards.dashboards
 SET 
 description = '{{ description }}',
 edit_permissions = '{{ edit_permissions }}',

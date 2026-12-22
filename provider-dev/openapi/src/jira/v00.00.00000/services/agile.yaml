@@ -8491,7 +8491,7 @@ components:
             objectKey: $.features
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -8506,10 +8506,10 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/board_features/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/board_features/methods/update'
+        update: []
         delete: []
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/board_features/methods/replace'
     board_issue_counts:
       id: jira.agile.board_issue_counts
       name: board_issue_counts
@@ -8653,7 +8653,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -8672,11 +8672,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/board_properties/methods/get'
           - $ref: '#/components/x-stackQL-resources/board_properties/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/board_properties/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/board_properties/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/board_properties/methods/replace'
     board_quick_filters:
       id: jira.agile.board_quick_filters
       name: board_quick_filters
@@ -9031,7 +9031,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9046,10 +9046,10 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/issue_estimations/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/issue_estimations/methods/update'
+        update: []
         delete: []
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/issue_estimations/methods/replace'
     sprint_properties:
       id: jira.agile.sprint_properties
       name: sprint_properties
@@ -9080,7 +9080,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9099,11 +9099,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/sprint_properties/methods/get'
           - $ref: '#/components/x-stackQL-resources/sprint_properties/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/sprint_properties/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/sprint_properties/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/sprint_properties/methods/replace'
 servers:
   - url: https://api.atlassian.com/ex/jira/{cloud_id}
     description: The Atlassian API gateway for one Jira Cloud site.

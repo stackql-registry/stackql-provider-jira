@@ -99,8 +99,8 @@ The following methods are available for this resource:
     <td>Returns the time tracking settings. This includes settings such as the time format, default time unit, and others. For more information, see &#91;Configuring time tracking&#93;(https:​//confluence.atlassian.com/x/qoXKM).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-default_unit"><code>default_unit</code></a>, <a href="#parameter-time_format"><code>time_format</code></a>, <a href="#parameter-working_days_per_week"><code>working_days_per_week</code></a>, <a href="#parameter-working_hours_per_day"><code>working_hours_per_day</code></a></td>
     <td></td>
     <td>Sets the time tracking settings.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
@@ -155,20 +155,20 @@ WHERE cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Sets the time tracking settings.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
-UPDATE jira.system.time_tracking_settings
+REPLACE jira.system.time_tracking_settings
 SET 
 default_unit = '{{ default_unit }}',
 time_format = '{{ time_format }}',

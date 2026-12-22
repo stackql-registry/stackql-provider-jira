@@ -151,7 +151,7 @@ const im = methodsByName(r.rows);
 check(`cloud_id is optional when ${CLOUD_ID_ENV_VAR} is set`, r.rows.length > 0 && !Object.values(im).some((m) => required(m).includes('cloud_id')), r.stderr || JSON.stringify(im));
 
 // --- the issues resource: search, keyed read, lifecycle, actions
-check('issues.issues verbs', im.search?.SQLVerb === 'SELECT' && im.get?.SQLVerb === 'SELECT' && im.create?.SQLVerb === 'INSERT' && im.update?.SQLVerb === 'UPDATE' && im.delete?.SQLVerb === 'DELETE', JSON.stringify(Object.keys(im)));
+check('issues.issues verbs', im.search?.SQLVerb === 'SELECT' && im.get?.SQLVerb === 'SELECT' && im.create?.SQLVerb === 'INSERT' && im.replace?.SQLVerb === 'REPLACE' && !im.update && im.delete?.SQLVerb === 'DELETE', JSON.stringify(Object.keys(im)));
 check('issues.issues.get requires issue_id_or_key; search requires nothing', required(im.get).includes('issue_id_or_key') && required(im.search).length === 0, JSON.stringify({ get: im.get, search: im.search }));
 check('issue actions are EXEC on issues', ['transition', 'assign', 'notify', 'archive', 'unarchive', 'bulk_create', 'bulk_transition', 'bulk_delete'].every((m) => im[m]?.SQLVerb === 'EXEC'), JSON.stringify(Object.keys(im)));
 r = await runSql(`DESCRIBE EXTENDED ${P}.issues.issues`);
@@ -167,7 +167,7 @@ check('issues.comments: body is a JSON object column', !!body && /object|json/i.
 // --- projects
 r = await runSql(`SHOW METHODS IN ${P}.projects.projects`, { [CLOUD_ID_ENV_VAR]: 'x' });
 const pm = methodsByName(r.rows);
-check('projects.projects lifecycle + EXEC actions', pm.list?.SQLVerb === 'SELECT' && pm.get?.SQLVerb === 'SELECT' && pm.create?.SQLVerb === 'INSERT' && pm.update?.SQLVerb === 'UPDATE' && pm.delete?.SQLVerb === 'DELETE' && ['archive', 'restore', 'delete_async'].every((m) => pm[m]?.SQLVerb === 'EXEC'), JSON.stringify(Object.keys(pm)));
+check('projects.projects lifecycle + EXEC actions', pm.list?.SQLVerb === 'SELECT' && pm.get?.SQLVerb === 'SELECT' && pm.create?.SQLVerb === 'INSERT' && pm.replace?.SQLVerb === 'REPLACE' && !pm.update && pm.delete?.SQLVerb === 'DELETE' && ['archive', 'restore', 'delete_async'].every((m) => pm[m]?.SQLVerb === 'EXEC'), JSON.stringify(Object.keys(pm)));
 r = await runSql(`DESCRIBE EXTENDED ${P}.projects.projects`);
 cols = names(r.rows);
 check('projects.projects columns: snake_case, no expand metadata', ['id', 'key', 'name', 'project_type_key', 'lead', 'is_private'].every((c) => cols.includes(c)) && !cols.includes('projectTypeKey') && !cols.includes('expand'), JSON.stringify(cols));

@@ -230,8 +230,8 @@ The following methods are available for this resource:
     <td>Adds a comment to an issue.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Add comments* &#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-notify_users"><code>notify_users</code></a>, <a href="#parameter-override_editable_flag"><code>override_editable_flag</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
     <td>Updates a comment.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Edit all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any comment or *Edit own comments* to update comment created by the user.&lt;br /&gt; *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.&lt;br /&gt;&lt;br /&gt;**WARNING:** Child comments inherit visibility from their parent comment. Attempting to update a child comment's visibility will result in a 400 (Bad Request) error.</td>
@@ -463,20 +463,20 @@ visibility
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a comment.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue containing the comment is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Edit all comments*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any comment or *Edit own comments* to update comment created by the user.&lt;br /&gt; *  If the comment has visibility restrictions, the user belongs to the group or has the role visibility is restricted to.&lt;br /&gt;&lt;br /&gt;**WARNING:** Child comments inherit visibility from their parent comment. Attempting to update a child comment's visibility will result in a 400 (Bad Request) error.
 
 ```sql
-UPDATE jira.issues.comments
+REPLACE jira.issues.comments
 SET 
 body = '{{ body }}',
 properties = '{{ properties }}',

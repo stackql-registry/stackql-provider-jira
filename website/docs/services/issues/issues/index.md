@@ -250,8 +250,8 @@ The following methods are available for this resource:
     <td>Creates an issue or, where the option to create subtasks is enabled in Jira, a subtask. A transition may be applied, to move the issue or subtask to a workflow step other than the default start step, and issue properties set.&lt;br /&gt;&lt;br /&gt;The content of the issue or subtask is defined using `update` and `fields`. The fields that can be set in the issue or subtask are determined using the &#91; Get create issue metadata&#93;(#api-rest-api-3-issue-createmeta-get). These are the same fields that appear on the issue's create screen. Note that the `description`, `environment`, and any `textarea` type custom fields (multi-line text fields) take Atlassian Document Format content. Single line custom fields (`textfield`) accept a string and don't handle Atlassian Document Format content.&lt;br /&gt;&lt;br /&gt;Creating a subtask differs from creating an issue as follows:&lt;br /&gt;&lt;br /&gt; *  `issueType` must be set to a subtask issue type (use &#91; Get create issue metadata&#93;(#api-rest-api-3-issue-createmeta-get) to find subtask issue types).&lt;br /&gt; *  `parent` must contain the ID or key of the parent issue.&lt;br /&gt;&lt;br /&gt;In a next-gen project any issue may be made a child providing that the parent and child are members of the same project.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* and *Create issues* &#91;project permissions&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project in which the issue or subtask is created.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-notify_users"><code>notify_users</code></a>, <a href="#parameter-override_screen_security"><code>override_screen_security</code></a>, <a href="#parameter-override_editable_flag"><code>override_editable_flag</code></a>, <a href="#parameter-return_issue"><code>return_issue</code></a>, <a href="#parameter-expand"><code>expand</code></a></td>
     <td>Edits an issue. Issue properties may be updated as part of the edit. Please note that issue transition is not supported and is ignored here. To transition an issue, please use &#91;Transition issue&#93;(#api-rest-api-3-issue-issueIdOrKey-transitions-post).&lt;br /&gt;&lt;br /&gt;The edits to the issue's fields are defined using `update` and `fields`. The fields that can be edited are determined using &#91; Get edit issue metadata&#93;(#api-rest-api-3-issue-issueIdOrKey-editmeta-get).&lt;br /&gt;&lt;br /&gt;**Note:** This endpoint doesn't check screen configurations to determine if a field is editable. For more context, see the &#91;Deprecation of override screen security&#93;(https:​//community.developer.atlassian.com/t/deprecation-of-override-screen-security/97153) announcement.&lt;br /&gt;&lt;br /&gt;The parent field may be set by key or ID. For standard issue types, the parent may be removed by setting `update.parent.set.none` to *true*. Note that the `description`, `environment`, and any `textarea` type custom fields (multi-line text fields) take Atlassian Document Format content. Single line custom fields (`textfield`) accept a string and don't handle Atlassian Document Format content.&lt;br /&gt;&lt;br /&gt;Connect apps having an app user with *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), and Forge apps acting on behalf of users with *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), can override the screen security configuration using `overrideScreenSecurity` and `overrideEditableFlag`.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Edit issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.</td>
@@ -789,20 +789,20 @@ watchers
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Edits an issue. Issue properties may be updated as part of the edit. Please note that issue transition is not supported and is ignored here. To transition an issue, please use &#91;Transition issue&#93;(#api-rest-api-3-issue-issueIdOrKey-transitions-post).&lt;br /&gt;&lt;br /&gt;The edits to the issue's fields are defined using `update` and `fields`. The fields that can be edited are determined using &#91; Get edit issue metadata&#93;(#api-rest-api-3-issue-issueIdOrKey-editmeta-get).&lt;br /&gt;&lt;br /&gt;**Note:** This endpoint doesn't check screen configurations to determine if a field is editable. For more context, see the &#91;Deprecation of override screen security&#93;(https:​//community.developer.atlassian.com/t/deprecation-of-override-screen-security/97153) announcement.&lt;br /&gt;&lt;br /&gt;The parent field may be set by key or ID. For standard issue types, the parent may be removed by setting `update.parent.set.none` to *true*. Note that the `description`, `environment`, and any `textarea` type custom fields (multi-line text fields) take Atlassian Document Format content. Single line custom fields (`textfield`) accept a string and don't handle Atlassian Document Format content.&lt;br /&gt;&lt;br /&gt;Connect apps having an app user with *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), and Forge apps acting on behalf of users with *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), can override the screen security configuration using `overrideScreenSecurity` and `overrideEditableFlag`.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Edit issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.
 
 ```sql
-UPDATE jira.issues.issues
+REPLACE jira.issues.issues
 SET 
 fields = '{{ fields }}',
 history_metadata = '{{ history_metadata }}',

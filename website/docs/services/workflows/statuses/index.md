@@ -268,8 +268,8 @@ The following methods are available for this resource:
     <td>Creates statuses for a global or project scope.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-statuses"><code>statuses</code></a></td>
     <td></td>
     <td>Updates statuses by ID.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
@@ -507,20 +507,20 @@ status_category
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates statuses by ID.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
 
 ```sql
-UPDATE jira.workflows.statuses
+REPLACE jira.workflows.statuses
 SET 
 statuses = '{{ statuses }}'
 WHERE 

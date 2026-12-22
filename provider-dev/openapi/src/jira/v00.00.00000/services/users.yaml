@@ -4220,7 +4220,7 @@ components:
               body: '{"value": {{ toJson . }}}'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -4235,11 +4235,11 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/my_preferences/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/my_preferences/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/my_preferences/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/my_preferences/methods/replace'
     my_locales:
       id: jira.users.my_locales
       name: my_locales
@@ -4253,7 +4253,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -4268,10 +4268,10 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/my_locales/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/my_locales/methods/update'
+        update: []
         delete: []
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/my_locales/methods/replace'
     myself:
       id: jira.users.myself
       name: myself
@@ -4721,7 +4721,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -4737,11 +4737,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/properties/methods/get'
           - $ref: '#/components/x-stackQL-resources/properties/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/properties/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/properties/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/properties/methods/replace'
     search_results:
       id: jira.users.search_results
       name: search_results

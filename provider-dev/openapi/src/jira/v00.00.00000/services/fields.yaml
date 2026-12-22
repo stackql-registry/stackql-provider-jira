@@ -9579,7 +9579,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9607,11 +9607,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/schemes/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/schemes/methods/replace'
     scheme_project_associations:
       id: jira.fields.scheme_project_associations
       name: scheme_project_associations
@@ -9828,7 +9828,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9872,11 +9872,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/custom_field_options/methods/get'
         insert:
           - $ref: '#/components/x-stackQL-resources/custom_field_options/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/custom_field_options/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/custom_field_options/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/custom_field_options/methods/replace'
     fields:
       id: jira.fields.fields
       name: fields
@@ -9974,7 +9974,7 @@ components:
               skip:
                 dialect: custom
                 paramName: startAt
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -10014,11 +10014,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/fields/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/fields/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/fields/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/fields/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/fields/methods/replace'
     trashed_fields:
       id: jira.fields.trashed_fields
       name: trashed_fields
@@ -10178,7 +10178,7 @@ components:
             openAPIDocKey: '204'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -10238,11 +10238,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/custom_field_contexts/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/custom_field_contexts/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/custom_field_contexts/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/custom_field_contexts/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/custom_field_contexts/methods/replace'
     custom_field_context_default_values:
       id: jira.fields.custom_field_context_default_values
       name: custom_field_context_default_values
@@ -10279,7 +10279,7 @@ components:
               skip:
                 dialect: custom
                 paramName: startAt
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -10294,10 +10294,10 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/custom_field_context_default_values/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/custom_field_context_default_values/methods/update'
+        update: []
         delete: []
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/custom_field_context_default_values/methods/replace'
     custom_field_context_issue_type_mappings:
       id: jira.fields.custom_field_context_issue_type_mappings
       name: custom_field_context_issue_type_mappings
@@ -10439,7 +10439,7 @@ components:
             openAPIDocKey: '204'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -10455,11 +10455,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/configurations/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/configurations/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/configurations/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/configurations/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/configurations/methods/replace'
     configuration_items:
       id: jira.fields.configuration_items
       name: configuration_items
@@ -10496,7 +10496,7 @@ components:
               skip:
                 dialect: custom
                 paramName: startAt
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -10511,10 +10511,10 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/configuration_items/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/configuration_items/methods/update'
+        update: []
         delete: []
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/configuration_items/methods/replace'
     configuration_schemes:
       id: jira.fields.configuration_schemes
       name: configuration_schemes
@@ -10570,7 +10570,7 @@ components:
             openAPIDocKey: '204'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -10608,11 +10608,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/configuration_schemes/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/configuration_schemes/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/configuration_schemes/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/configuration_schemes/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/configuration_schemes/methods/replace'
     configuration_scheme_mappings:
       id: jira.fields.configuration_scheme_mappings
       name: configuration_scheme_mappings

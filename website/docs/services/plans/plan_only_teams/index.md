@@ -121,8 +121,8 @@ The following methods are available for this resource:
     <td>Creates a plan-only team and configures their planning settings.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-plan_only_team_id"><code>plan_only_team_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
     <td>Updates any of the following planning settings of a plan-only team using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).&lt;br /&gt;&lt;br /&gt; *  name&lt;br /&gt; *  planningStyle&lt;br /&gt; *  issueSourceId&lt;br /&gt; *  sprintLength&lt;br /&gt; *  capacity&lt;br /&gt; *  memberAccountIds&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt;&lt;br /&gt;*Note that "add" operations do not respect array indexes in target locations. Call the "Get plan-only team" endpoint to find out the order of array elements.*</td>
@@ -278,20 +278,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates any of the following planning settings of a plan-only team using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).&lt;br /&gt;&lt;br /&gt; *  name&lt;br /&gt; *  planningStyle&lt;br /&gt; *  issueSourceId&lt;br /&gt; *  sprintLength&lt;br /&gt; *  capacity&lt;br /&gt; *  memberAccountIds&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt;&lt;br /&gt;*Note that "add" operations do not respect array indexes in target locations. Call the "Get plan-only team" endpoint to find out the order of array elements.*
 
 ```sql
-UPDATE jira.plans.plan_only_teams
+REPLACE jira.plans.plan_only_teams
 SET 
 -- No updatable properties
 WHERE 

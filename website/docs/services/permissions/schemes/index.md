@@ -170,8 +170,8 @@ The following methods are available for this resource:
     <td>Creates a new permission scheme. You can create a permission scheme with or without defining a set of permission grants.&lt;br /&gt;&lt;br /&gt;For group custom field grants, use Group Picker (single group) or Group Picker (multiple groups) custom fields. Requests referencing custom field types deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(#group-custom-field-grants) for the deprecated field types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
     <td>Updates a permission scheme. Below are some important things to note when using this resource:&lt;br /&gt;&lt;br /&gt; *  If a permissions list is present in the request, then it is set in the permission scheme, overwriting *all existing* grants.&lt;br /&gt; *  If you want to update only the name and description, then do not send a permissions list in the request.&lt;br /&gt; *  Sending an empty list will remove all permission grants from the permission scheme.&lt;br /&gt; *  New group custom field grants referencing deprecated field types return `400 Bad Request`. Use Group Picker (single group) or Group Picker (multiple groups) custom fields. See &#91;Group custom field grants&#93;(#group-custom-field-grants) for the deprecated field types. Existing grants that are unchanged in the request are not rejected by this validation.&lt;br /&gt;&lt;br /&gt;If you want to add or delete a permission grant instead of updating the whole list, see &#91;Create permission grant&#93;(#api-rest-api-3-permissionscheme-schemeId-permission-post) or &#91;Delete permission scheme entity&#93;(#api-rest-api-3-permissionscheme-schemeId-permission-permissionId-delete).&lt;br /&gt;&lt;br /&gt;See &#91;About permission schemes and grants&#93;(../api-group-permission-schemes/#about-permission-schemes-and-grants) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
@@ -364,20 +364,20 @@ self
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a permission scheme. Below are some important things to note when using this resource:&lt;br /&gt;&lt;br /&gt; *  If a permissions list is present in the request, then it is set in the permission scheme, overwriting *all existing* grants.&lt;br /&gt; *  If you want to update only the name and description, then do not send a permissions list in the request.&lt;br /&gt; *  Sending an empty list will remove all permission grants from the permission scheme.&lt;br /&gt; *  New group custom field grants referencing deprecated field types return `400 Bad Request`. Use Group Picker (single group) or Group Picker (multiple groups) custom fields. See &#91;Group custom field grants&#93;(#group-custom-field-grants) for the deprecated field types. Existing grants that are unchanged in the request are not rejected by this validation.&lt;br /&gt;&lt;br /&gt;If you want to add or delete a permission grant instead of updating the whole list, see &#91;Create permission grant&#93;(#api-rest-api-3-permissionscheme-schemeId-permission-post) or &#91;Delete permission scheme entity&#93;(#api-rest-api-3-permissionscheme-schemeId-permission-permissionId-delete).&lt;br /&gt;&lt;br /&gt;See &#91;About permission schemes and grants&#93;(../api-group-permission-schemes/#about-permission-schemes-and-grants) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
-UPDATE jira.permissions.schemes
+REPLACE jira.permissions.schemes
 SET 
 description = '{{ description }}',
 name = '{{ name }}',

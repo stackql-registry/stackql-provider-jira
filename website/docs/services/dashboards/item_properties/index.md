@@ -123,8 +123,8 @@ The following methods are available for this resource:
     <td>Returns the keys of all properties for a dashboard item.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** The user must have read permission of the dashboard or have the dashboard shared with them.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-dashboard_id"><code>dashboard_id</code></a>, <a href="#parameter-item_id"><code>item_id</code></a>, <a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td></td>
     <td>Sets the value of a dashboard item property. Use this resource in apps to store custom data against a dashboard item.&lt;br /&gt;&lt;br /&gt;A dashboard item enables an app to add user-specific information to a user dashboard. Dashboard items are exposed to users as gadgets that users can add to their dashboards. For more information on how users do this, see &#91;Adding and customizing gadgets&#93;(https:​//confluence.atlassian.com/x/7AeiLQ).&lt;br /&gt;&lt;br /&gt;When an app creates a dashboard item it registers a callback to receive the dashboard item ID. The callback fires whenever the item is rendered or, where the item is configurable, the user edits the item. The app then uses this resource to store the item's content or configuration details. For more information on working with dashboard items, see &#91; Building a dashboard item for a JIRA Connect add-on&#93;(https:​//developer.atlassian.com/server/jira/platform/guide-building-a-dashboard-item-for-a-jira-connect-add-on-33746254/) and the &#91;Dashboard Item&#93;(https:​//developer.atlassian.com/cloud/jira/platform/modules/dashboard-item/) documentation.&lt;br /&gt;&lt;br /&gt;There is no resource to set or get dashboard items.&lt;br /&gt;&lt;br /&gt;The value of the request body must be a &#91;valid&#93;(http:​//tools.ietf.org/html/rfc4627), non-empty JSON blob. The maximum length is 32768 characters.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** The user must have edit permisson of the dashboard.</td>
@@ -218,20 +218,20 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Sets the value of a dashboard item property. Use this resource in apps to store custom data against a dashboard item.&lt;br /&gt;&lt;br /&gt;A dashboard item enables an app to add user-specific information to a user dashboard. Dashboard items are exposed to users as gadgets that users can add to their dashboards. For more information on how users do this, see &#91;Adding and customizing gadgets&#93;(https:​//confluence.atlassian.com/x/7AeiLQ).&lt;br /&gt;&lt;br /&gt;When an app creates a dashboard item it registers a callback to receive the dashboard item ID. The callback fires whenever the item is rendered or, where the item is configurable, the user edits the item. The app then uses this resource to store the item's content or configuration details. For more information on working with dashboard items, see &#91; Building a dashboard item for a JIRA Connect add-on&#93;(https:​//developer.atlassian.com/server/jira/platform/guide-building-a-dashboard-item-for-a-jira-connect-add-on-33746254/) and the &#91;Dashboard Item&#93;(https:​//developer.atlassian.com/cloud/jira/platform/modules/dashboard-item/) documentation.&lt;br /&gt;&lt;br /&gt;There is no resource to set or get dashboard items.&lt;br /&gt;&lt;br /&gt;The value of the request body must be a &#91;valid&#93;(http:​//tools.ietf.org/html/rfc4627), non-empty JSON blob. The maximum length is 32768 characters.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** The user must have edit permisson of the dashboard.
 
 ```sql
-UPDATE jira.dashboards.item_properties
+REPLACE jira.dashboards.item_properties
 SET 
 value = '{{ value }}'
 WHERE 

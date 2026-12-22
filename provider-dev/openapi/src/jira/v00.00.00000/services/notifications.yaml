@@ -2132,7 +2132,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -2176,11 +2176,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/schemes/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/schemes/methods/replace'
     scheme_project_associations:
       id: jira.notifications.scheme_project_associations
       name: scheme_project_associations

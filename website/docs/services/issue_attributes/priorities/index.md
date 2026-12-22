@@ -200,8 +200,8 @@ The following methods are available for this resource:
     <td>Creates an issue priority.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
     <td>Updates an issue priority.&lt;br /&gt;&lt;br /&gt;At least one request body parameter must be defined.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
@@ -420,20 +420,20 @@ id
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates an issue priority.&lt;br /&gt;&lt;br /&gt;At least one request body parameter must be defined.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The `iconUrl` parameter was sunset on 16th Mar 2025, and replaced with `avatarId`. See &#91;CHANGE-1525&#93;(https:​//developer.atlassian.com/changelog/#CHANGE-1525).&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
-UPDATE jira.issue_attributes.priorities
+REPLACE jira.issue_attributes.priorities
 SET 
 avatar_id = {{ avatar_id }},
 description = '{{ description }}',

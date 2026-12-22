@@ -123,8 +123,8 @@ The following methods are available for this resource:
     <td>Returns the keys of all the properties of a comment.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the comment has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-comment_id"><code>comment_id</code></a>, <a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td></td>
     <td>Creates or updates the value of a property for a comment. Use this resource to store custom data against a comment.&lt;br /&gt;&lt;br /&gt;The value of the request body must be a &#91;valid&#93;(http:​//tools.ietf.org/html/rfc4627), non-empty JSON blob. The maximum length is 32768 characters.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** either of:&lt;br /&gt;&lt;br /&gt; *  *Edit All Comments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to create or update the value of a property on any comment.&lt;br /&gt; *  *Edit Own Comments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to create or update the value of a property on a comment created by the user.</td>
@@ -211,20 +211,20 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Creates or updates the value of a property for a comment. Use this resource to store custom data against a comment.&lt;br /&gt;&lt;br /&gt;The value of the request body must be a &#91;valid&#93;(http:​//tools.ietf.org/html/rfc4627), non-empty JSON blob. The maximum length is 32768 characters.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** either of:&lt;br /&gt;&lt;br /&gt; *  *Edit All Comments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to create or update the value of a property on any comment.&lt;br /&gt; *  *Edit Own Comments* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to create or update the value of a property on a comment created by the user.
 
 ```sql
-UPDATE jira.issues.comment_properties
+REPLACE jira.issues.comment_properties
 SET 
 value = '{{ value }}'
 WHERE 

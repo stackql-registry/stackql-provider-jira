@@ -123,8 +123,8 @@ The following methods are available for this resource:
     <td>Returns the keys of all properties for the board identified by the id. The user who retrieves the property keys is required to have permissions to view the board.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-board_id"><code>board_id</code></a>, <a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td></td>
     <td>Sets the value of the specified board's property.&lt;br /&gt;&lt;br /&gt;You can use this resource to store a custom data against the board identified by the id. The user who stores the data is required to have permissions to modify the board.</td>
@@ -211,20 +211,20 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Sets the value of the specified board's property.&lt;br /&gt;&lt;br /&gt;You can use this resource to store a custom data against the board identified by the id. The user who stores the data is required to have permissions to modify the board.
 
 ```sql
-UPDATE jira.agile.board_properties
+REPLACE jira.agile.board_properties
 SET 
 value = '{{ value }}'
 WHERE 

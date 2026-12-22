@@ -18,7 +18,7 @@
 //   - expand as a request parameter (the expand metadata column removed),
 //     the permission map as rows with the required permissions parameter
 //   - bare arrays, a page of strings (labels), a bare-text scalar (value)
-//   - INSERT / UPDATE / DELETE lifecycles with their exact wire bodies (the
+//   - INSERT / REPLACE / UPDATE / DELETE lifecycles with their exact wire bodies (the
 //     fields object, the ADF comment body as an object), EXEC actions
 //     (transition), POST partial update (sprints), a 303 redirect followed
 //   - the vendor's 404 error body surfaced
@@ -179,9 +179,9 @@ try {
   check('issue get by key', r.rows?.length === 1 && r.rows[0].summary === 'stackql-smoke integration', r.err || JSON.stringify(r.rows));
 
   mark = log.length;
-  r = await runSql(`UPDATE ${P}.issues.issues SET fields = '{"summary": "stackql-smoke integration (updated)"}' WHERE issue_id_or_key = '${newKey}'`);
+  r = await runSql(`REPLACE ${P}.issues.issues SET fields = '{"summary": "stackql-smoke integration (updated)"}' WHERE issue_id_or_key = '${newKey}'`);
   const updated = apiCalls(mark, 'PUT', `/rest/api/3/issue/${newKey}`);
-  check('issue UPDATE sends PUT with the fields object', !r.err && updated[0]?.body?.fields?.summary === 'stackql-smoke integration (updated)', r.err || wire(mark));
+  check('issue REPLACE sends PUT with the fields object', !r.err && updated[0]?.body?.fields?.summary === 'stackql-smoke integration (updated)', r.err || wire(mark));
 
   mark = log.length;
   r = await runSql(`EXEC ${P}.issues.issues.transition @issue_id_or_key = '${newKey}', @transition = '{"id": "31"}'`);
@@ -201,8 +201,8 @@ try {
   check('comments: 3 rows over 2 pages (total-driven offset)', r.rows?.length === 3 && commentPages.length === 2 && commentPages[1].query.startAt === '2', r.err || wire(mark));
   const commentId = r.rows?.[0]?.id;
   mark = log.length;
-  r = await runSql(`UPDATE ${P}.issues.comments SET body = '${ADF('edited')}' WHERE issue_id_or_key = '${newKey}' AND id = '${commentId}'`);
-  check('comment UPDATE sends the ADF body', !r.err && apiCalls(mark, 'PUT', `/rest/api/3/issue/${newKey}/comment/${commentId}`)[0]?.body?.body?.type === 'doc', r.err || wire(mark));
+  r = await runSql(`REPLACE ${P}.issues.comments SET body = '${ADF('edited')}' WHERE issue_id_or_key = '${newKey}' AND id = '${commentId}'`);
+  check('comment REPLACE sends the ADF body', !r.err && apiCalls(mark, 'PUT', `/rest/api/3/issue/${newKey}/comment/${commentId}`)[0]?.body?.body?.type === 'doc', r.err || wire(mark));
   r = await runSql(`DELETE FROM ${P}.issues.comments WHERE issue_id_or_key = '${newKey}' AND id = '${commentId}'`);
   check('comment DELETE', !r.err && !state.comments.has(commentId), r.err);
 
@@ -220,9 +220,9 @@ try {
   const vPost = apiCalls(mark, 'POST', '/rest/api/3/version');
   check('version INSERT: snake columns to camelCase wire, typed number', !!vId && vPost[0]?.body?.projectId === 10001 && vPost[0]?.body?.name === 'stackql-smoke-v1', r.err || wire(mark));
   mark = log.length;
-  r = await runSql(`UPDATE ${P}.projects.versions SET description = 'updated', released = true WHERE id = '${vId}'`);
+  r = await runSql(`REPLACE ${P}.projects.versions SET description = 'updated', released = true WHERE id = '${vId}'`);
   const vPut = apiCalls(mark, 'PUT', `/rest/api/3/version/${vId}`);
-  check('version UPDATE: typed boolean on the wire', !r.err && vPut[0]?.body?.released === true && vPut[0]?.body?.description === 'updated', r.err || wire(mark));
+  check('version REPLACE: typed boolean on the wire', !r.err && vPut[0]?.body?.released === true && vPut[0]?.body?.description === 'updated', r.err || wire(mark));
   r = await runSql(`SELECT id, name, released FROM ${P}.projects.versions WHERE project_id_or_key = 'SQLUAT'`);
   check('versions list by project', r.rows?.some((x) => x.id === vId), r.err || JSON.stringify(r.rows));
   r = await runSql(`DELETE FROM ${P}.projects.versions WHERE id = '${vId}'`);
@@ -230,9 +230,9 @@ try {
 
   // ------------------------------------------- entity property: raw value
   mark = log.length;
-  r = await runSql(`UPDATE ${P}.projects.properties SET value = '{"by": "stackql", "n": 2}' WHERE project_id_or_key = 'SQLUAT' AND property_key = 'stackql-smoke-p'`);
+  r = await runSql(`REPLACE ${P}.projects.properties SET value = '{"by": "stackql", "n": 2}' WHERE project_id_or_key = 'SQLUAT' AND property_key = 'stackql-smoke-p'`);
   const propPut = apiCalls(mark, 'PUT', '/rest/api/3/project/SQLUAT/properties/stackql-smoke-p');
-  check('property UPDATE sends the value as the raw body', !r.err && propPut[0]?.raw === '{"by":"stackql","n":2}', r.err || wire(mark));
+  check('property REPLACE sends the value as the raw body', !r.err && propPut[0]?.raw === '{"by":"stackql","n":2}', r.err || wire(mark));
   r = await runSql(`SELECT key, value FROM ${P}.projects.properties WHERE project_id_or_key = 'SQLUAT' AND property_key = 'stackql-smoke-p'`);
   check('property reads back', r.rows?.length === 1 && /stackql/.test(JSON.stringify(r.rows[0].value)), r.err || JSON.stringify(r.rows));
   r = await runSql(`DELETE FROM ${P}.projects.properties WHERE project_id_or_key = 'SQLUAT' AND property_key = 'stackql-smoke-p'`);

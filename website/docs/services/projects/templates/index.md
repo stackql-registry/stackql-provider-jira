@@ -131,8 +131,8 @@ The following methods are available for this resource:
     <td>Save custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to save a customised template&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
     <td>Edit custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to edit an existing customised template.&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
@@ -277,20 +277,20 @@ project_template_key
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Edit custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to edit an existing customised template.&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***
 
 ```sql
-UPDATE jira.projects.templates
+REPLACE jira.projects.templates
 SET 
 template_description = '{{ template_description }}',
 template_generation_options = '{{ template_generation_options }}',

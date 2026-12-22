@@ -190,8 +190,8 @@ The following methods are available for this resource:
     <td>Creates a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-use_group_id"><code>use_group_id</code></a></td>
     <td>Updates any of the following details of a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).&lt;br /&gt;&lt;br /&gt; *  name&lt;br /&gt; *  leadAccountId&lt;br /&gt; *  scheduling&lt;br /&gt;    &lt;br /&gt;     *  estimation with StoryPoints, Days or Hours as possible values&lt;br /&gt;     *  startDate&lt;br /&gt;        &lt;br /&gt;         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values&lt;br /&gt;         *  dateCustomFieldId&lt;br /&gt;     *  endDate&lt;br /&gt;        &lt;br /&gt;         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values&lt;br /&gt;         *  dateCustomFieldId&lt;br /&gt;     *  inferredDates with None, SprintDates or ReleaseDates as possible values&lt;br /&gt;     *  dependencies with Sequential or Concurrent as possible values&lt;br /&gt; *  issueSources&lt;br /&gt;    &lt;br /&gt;     *  type with Board, Project or Filter as possible values&lt;br /&gt;     *  value&lt;br /&gt; *  exclusionRules&lt;br /&gt;    &lt;br /&gt;     *  numberOfDaysToShowCompletedIssues&lt;br /&gt;     *  issueIds&lt;br /&gt;     *  workStatusIds&lt;br /&gt;     *  workStatusCategoryIds&lt;br /&gt;     *  issueTypeIds&lt;br /&gt;     *  releaseIds&lt;br /&gt; *  crossProjectReleases&lt;br /&gt;    &lt;br /&gt;     *  name&lt;br /&gt;     *  releaseIds&lt;br /&gt; *  customFields&lt;br /&gt;    &lt;br /&gt;     *  customFieldId&lt;br /&gt;     *  filter&lt;br /&gt; *  permissions&lt;br /&gt;    &lt;br /&gt;     *  type with View or Edit as possible values&lt;br /&gt;     *  holder&lt;br /&gt;        &lt;br /&gt;         *  type with Group or AccountId as possible values&lt;br /&gt;         *  value&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt;&lt;br /&gt;*Note that "add" operations do not respect array indexes in target locations. Call the "Get plan" endpoint to find out the order of array elements.*</td>
@@ -447,20 +447,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates any of the following details of a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).&lt;br /&gt;&lt;br /&gt; *  name&lt;br /&gt; *  leadAccountId&lt;br /&gt; *  scheduling&lt;br /&gt;    &lt;br /&gt;     *  estimation with StoryPoints, Days or Hours as possible values&lt;br /&gt;     *  startDate&lt;br /&gt;        &lt;br /&gt;         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values&lt;br /&gt;         *  dateCustomFieldId&lt;br /&gt;     *  endDate&lt;br /&gt;        &lt;br /&gt;         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values&lt;br /&gt;         *  dateCustomFieldId&lt;br /&gt;     *  inferredDates with None, SprintDates or ReleaseDates as possible values&lt;br /&gt;     *  dependencies with Sequential or Concurrent as possible values&lt;br /&gt; *  issueSources&lt;br /&gt;    &lt;br /&gt;     *  type with Board, Project or Filter as possible values&lt;br /&gt;     *  value&lt;br /&gt; *  exclusionRules&lt;br /&gt;    &lt;br /&gt;     *  numberOfDaysToShowCompletedIssues&lt;br /&gt;     *  issueIds&lt;br /&gt;     *  workStatusIds&lt;br /&gt;     *  workStatusCategoryIds&lt;br /&gt;     *  issueTypeIds&lt;br /&gt;     *  releaseIds&lt;br /&gt; *  crossProjectReleases&lt;br /&gt;    &lt;br /&gt;     *  name&lt;br /&gt;     *  releaseIds&lt;br /&gt; *  customFields&lt;br /&gt;    &lt;br /&gt;     *  customFieldId&lt;br /&gt;     *  filter&lt;br /&gt; *  permissions&lt;br /&gt;    &lt;br /&gt;     *  type with View or Edit as possible values&lt;br /&gt;     *  holder&lt;br /&gt;        &lt;br /&gt;         *  type with Group or AccountId as possible values&lt;br /&gt;         *  value&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt;&lt;br /&gt;*Note that "add" operations do not respect array indexes in target locations. Call the "Get plan" endpoint to find out the order of array elements.*
 
 ```sql
-UPDATE jira.plans.plans
+REPLACE jira.plans.plans
 SET 
 -- No updatable properties
 WHERE 

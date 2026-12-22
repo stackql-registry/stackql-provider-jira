@@ -19,7 +19,7 @@ softwareApplication: true
 
 import CopyableCode from '@site/src/components/CopyableCode/CopyableCode';
 
-The `jira` provider maps the Jira Cloud platform REST API (v3) and the Jira Software REST API to SQL: issues and everything attached to them (comments, worklogs, transitions, links, watchers, changelogs), projects with their components, versions and roles, users and groups, workflows and statuses, fields and custom field contexts, issue types, screens, the permission, notification and issue security schemes, filters, dashboards, plans, site configuration and audit records, and the Jira Software boards, sprints and epics. Search issues with JQL inside a `WHERE` clause, inventory and audit a site's configuration as rows, report across projects and providers, and create, change, transition and remove issues and their configuration with `INSERT`, `UPDATE`, `EXEC` and `DELETE`.
+The `jira` provider maps the Jira Cloud platform REST API (v3) and the Jira Software REST API to SQL: issues and everything attached to them (comments, worklogs, transitions, links, watchers, changelogs), projects with their components, versions and roles, users and groups, workflows and statuses, fields and custom field contexts, issue types, screens, the permission, notification and issue security schemes, filters, dashboards, plans, site configuration and audit records, and the Jira Software boards, sprints and epics. Search issues with JQL inside a `WHERE` clause, inventory and audit a site's configuration as rows, report across projects and providers, and create, change, transition and remove issues and their configuration with `INSERT`, `REPLACE`, `UPDATE`, `EXEC` and `DELETE`.
 
 
 :::info[Provider Summary] 
@@ -245,7 +245,7 @@ INSERT INTO jira.issues.issues (fields)
 SELECT '{"project": {"key": "ENG"}, "summary": "Rotate the build agent keys", "issuetype": {"name": "Task"}, "labels": ["ops"]}'
 RETURNING id, key;
 
-UPDATE jira.issues.issues
+REPLACE jira.issues.issues
 SET fields = '{"summary": "Rotate the build agent keys before Friday"}'
 WHERE issue_id_or_key = 'ENG-123';
 
@@ -271,7 +271,7 @@ INSERT INTO jira.projects.versions (name, project_id, description)
 SELECT '2026.12', 10001, 'December release'
 RETURNING id, name;
 
-UPDATE jira.projects.versions
+REPLACE jira.projects.versions
 SET released = true, release_date = '2026-12-15'
 WHERE id = '10042';
 

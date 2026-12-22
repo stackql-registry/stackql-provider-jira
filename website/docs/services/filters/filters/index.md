@@ -255,8 +255,8 @@ The following methods are available for this resource:
     <td>Creates a filter. The filter is shared according to the &#91;default share scope&#93;(#api-rest-api-3-filter-post). The filter is not selected as a favorite.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-override_share_permissions"><code>override_share_permissions</code></a></td>
     <td>Updates a filter. Use this operation to update a filter's name, description, JQL, or sharing.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however the user must own the filter.</td>
@@ -1380,20 +1380,20 @@ view_url
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a filter. Use this operation to update a filter's name, description, JQL, or sharing.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however the user must own the filter.
 
 ```sql
-UPDATE jira.filters.filters
+REPLACE jira.filters.filters
 SET 
 description = '{{ description }}',
 edit_permissions = '{{ edit_permissions }}',

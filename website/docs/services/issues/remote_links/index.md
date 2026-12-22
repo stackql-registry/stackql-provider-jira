@@ -170,8 +170,8 @@ The following methods are available for this resource:
     <td>Creates or updates a remote issue link for an issue.&lt;br /&gt;&lt;br /&gt;If a `globalId` is provided and a remote issue link with that global ID is found it is updated. Any fields without values in the request are set to null. Otherwise, the remote issue link is created.&lt;br /&gt;&lt;br /&gt;This operation requires &#91;issue linking to be active&#93;(https:​//confluence.atlassian.com/x/yoXKM).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Link issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-link_id"><code>link_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-object"><code>object</code></a></td>
     <td></td>
     <td>Updates a remote issue link for an issue.&lt;br /&gt;&lt;br /&gt;Note: Fields without values in the request are set to null.&lt;br /&gt;&lt;br /&gt;This operation requires &#91;issue linking to be active&#93;(https:​//confluence.atlassian.com/x/yoXKM).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Link issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.</td>
@@ -369,20 +369,20 @@ self
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a remote issue link for an issue.&lt;br /&gt;&lt;br /&gt;Note: Fields without values in the request are set to null.&lt;br /&gt;&lt;br /&gt;This operation requires &#91;issue linking to be active&#93;(https:​//confluence.atlassian.com/x/yoXKM).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Link issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.
 
 ```sql
-UPDATE jira.issues.remote_links
+REPLACE jira.issues.remote_links
 SET 
 application = '{{ application }}',
 global_id = '{{ global_id }}',

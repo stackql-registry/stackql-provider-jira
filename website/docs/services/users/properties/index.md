@@ -123,8 +123,8 @@ The following methods are available for this resource:
     <td>Returns the keys of all properties for a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to access the property keys on any user.&lt;br /&gt; *  Access to Jira, to access the calling user's property keys.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-user_key"><code>user_key</code></a>, <a href="#parameter-username"><code>username</code></a></td>
     <td>Sets the value of a user's property. Use this resource to store custom data against a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set a property on any user.&lt;br /&gt; *  Access to Jira, to set a property on the calling user's record.</td>
@@ -225,20 +225,20 @@ AND username = '{{ username }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Sets the value of a user's property. Use this resource to store custom data against a user.&lt;br /&gt;&lt;br /&gt;Note: This operation does not access the &#91;user properties&#93;(https:​//confluence.atlassian.com/x/8YxjL) created and maintained in Jira.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set a property on any user.&lt;br /&gt; *  Access to Jira, to set a property on the calling user's record.
 
 ```sql
-UPDATE jira.users.properties
+REPLACE jira.users.properties
 SET 
 -- No updatable properties
 WHERE 

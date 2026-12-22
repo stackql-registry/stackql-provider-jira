@@ -140,8 +140,8 @@ The following methods are available for this resource:
     <td>Creates options and, where the custom select field is of the type Select List (cascading), cascading options for a custom select field. The options are added to a context of the field.&lt;br /&gt;&lt;br /&gt;The maximum number of options that can be created per request is 1000 and each field can have a maximum of 10000 options.&lt;br /&gt;&lt;br /&gt;This operation works for custom field options created in Jira or the operations from this resource. **To work with issue field select list options created for Connect apps use the &#91;Issue custom field options (apps)&#93;(#api-group-issue-custom-field-options--apps-) operations.**&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-context_id"><code>context_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
     <td>Updates the options of a custom field.&lt;br /&gt;&lt;br /&gt;If any of the options are not found, no options are updated. Options where the values in the request match the current values aren't updated and aren't reported in the response.&lt;br /&gt;&lt;br /&gt;Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
@@ -351,20 +351,20 @@ options
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the options of a custom field.&lt;br /&gt;&lt;br /&gt;If any of the options are not found, no options are updated. Options where the values in the request match the current values aren't updated and aren't reported in the response.&lt;br /&gt;&lt;br /&gt;Note that this operation **only works for issue field select list options created in Jira or using operations from the &#91;Issue custom field options&#93;(#api-group-Issue-custom-field-options) resource**, it cannot be used with issue field select list options created by Connect apps.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
-UPDATE jira.fields.custom_field_options
+REPLACE jira.fields.custom_field_options
 SET 
 options = '{{ options }}'
 WHERE 

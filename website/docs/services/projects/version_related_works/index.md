@@ -111,8 +111,8 @@ The following methods are available for this resource:
     <td>Creates a related work for the given version. You can only create a generic link type of related works via this API. relatedWorkId will be auto-generated UUID, that does not need to be provided.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-category"><code>category</code></a></td>
     <td></td>
     <td>Updates the given related work. You can only update generic link related works via Rest APIs. Any archived version related works can't be edited.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.</td>
@@ -256,20 +256,20 @@ url
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates the given related work. You can only update generic link related works via Rest APIs. Any archived version related works can't be edited.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.
 
 ```sql
-UPDATE jira.projects.version_related_works
+REPLACE jira.projects.version_related_works
 SET 
 category = '{{ category }}',
 title = '{{ title }}',

@@ -240,8 +240,8 @@ The following methods are available for this resource:
     <td>Adds a worklog to an issue.&lt;br /&gt;&lt;br /&gt;Time tracking must be enabled in Jira, otherwise this operation returns an error. For more information, see &#91;Configuring time tracking&#93;(https:​//confluence.atlassian.com/x/qoXKM).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* and *Work on issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-notify_users"><code>notify_users</code></a>, <a href="#parameter-adjust_estimate"><code>adjust_estimate</code></a>, <a href="#parameter-new_estimate"><code>new_estimate</code></a>, <a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-override_editable_flag"><code>override_editable_flag</code></a></td>
     <td>Updates a worklog.&lt;br /&gt;&lt;br /&gt;Time tracking must be enabled in Jira, otherwise this operation returns an error. For more information, see &#91;Configuring time tracking&#93;(https:​//confluence.atlassian.com/x/qoXKM).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Edit all worklogs*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any worklog or *Edit own worklogs* to update worklogs created by the user.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
@@ -574,20 +574,20 @@ visibility
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates a worklog.&lt;br /&gt;&lt;br /&gt;Time tracking must be enabled in Jira, otherwise this operation returns an error. For more information, see &#91;Configuring time tracking&#93;(https:​//confluence.atlassian.com/x/qoXKM).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Edit all worklogs*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any worklog or *Edit own worklogs* to update worklogs created by the user.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
 
 ```sql
-UPDATE jira.issues.worklogs
+REPLACE jira.issues.worklogs
 SET 
 comment = '{{ comment }}',
 properties = '{{ properties }}',

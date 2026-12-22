@@ -89,8 +89,8 @@ The following methods are available for this resource:
     <td>Returns a paginated list of default values grouped by custom field context.&lt;br /&gt;&lt;br /&gt;Each context includes its base default with `isAnyIssueType=true`, even in a restricted context or when unset (`value: null`). Additional entries are explicitly stored issue-type overrides. Inherited defaults are not duplicated. Pagination is by context. Filtering by `issueTypeId` limits only the returned overrides; each returned context still includes its base default, even when none of its overrides match the filter.&lt;br /&gt;&lt;br /&gt;The value object on each entry is the same polymorphic `CustomFieldContextDefaultValueBean` exposed by the deprecated `GET /defaultValue` endpoint - its concrete subtype depends on the custom field's type (see the list of supported types on that endpoint). The response omits the picker settings `versionOrder` and `userFilter`.&lt;br /&gt;&lt;br /&gt;Only tenants enrolled in the early access program (EAP) can access this resource. See the &#91;EAP announcement&#93;(https:​//ecosystem.atlassian.net/browse/CHANGE-3082) for details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-contexts"><code>contexts</code></a></td>
     <td></td>
     <td>Updates default values for individual issue types in custom field contexts.&lt;br /&gt;&lt;br /&gt;Only tenants enrolled in the early access program (EAP) can access this resource. See the &#91;EAP announcement&#93;(https:​//ecosystem.atlassian.net/browse/CHANGE-3082) for details.&lt;br /&gt;&lt;br /&gt;Each entry targets either one issue type through `issueTypeId`, or the catch-all configuration through `isAnyIssueType=true`. Null clears the base default. The value may omit `versionOrder` and `userFilter` or supply null. A non-null setting rejects the entire request with HTTP 400. Each context group requires defaultValues. In merge mode (the default), omitted defaults are preserved. In replace mode, omitted defaults are cleared and removeOverride is invalid. Each scope may appear only once. The operation defaults to `set`, which requires a value. `operation="removeOverride"` requires issueTypeId and allows the value property to be omitted or null. The contextId belongs on the context group; setting contextId inside the value object is invalid.</td>
@@ -173,20 +173,20 @@ AND max_results = '{{ max_results }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates default values for individual issue types in custom field contexts.&lt;br /&gt;&lt;br /&gt;Only tenants enrolled in the early access program (EAP) can access this resource. See the &#91;EAP announcement&#93;(https:​//ecosystem.atlassian.net/browse/CHANGE-3082) for details.&lt;br /&gt;&lt;br /&gt;Each entry targets either one issue type through `issueTypeId`, or the catch-all configuration through `isAnyIssueType=true`. Null clears the base default. The value may omit `versionOrder` and `userFilter` or supply null. A non-null setting rejects the entire request with HTTP 400. Each context group requires defaultValues. In merge mode (the default), omitted defaults are preserved. In replace mode, omitted defaults are cleared and removeOverride is invalid. Each scope may appear only once. The operation defaults to `set`, which requires a value. `operation="removeOverride"` requires issueTypeId and allows the value property to be omitted or null. The contextId belongs on the context group; setting contextId inside the value object is invalid.
 
 ```sql
-UPDATE jira.fields.custom_field_context_default_values
+REPLACE jira.fields.custom_field_context_default_values
 SET 
 contexts = '{{ contexts }}'
 WHERE 

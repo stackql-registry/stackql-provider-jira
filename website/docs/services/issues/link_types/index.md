@@ -160,8 +160,8 @@ The following methods are available for this resource:
     <td>Creates an issue link type. Use this operation to create descriptions of the reasons why issues are linked. The issue link type consists of a name and descriptions for a link's inward and outward relationships.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_link_type_id"><code>issue_link_type_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
     <td>Updates an issue link type.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
@@ -321,20 +321,20 @@ self
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Updates an issue link type.&lt;br /&gt;&lt;br /&gt;To use this operation, the site must have &#91;issue linking&#93;(https:​//confluence.atlassian.com/x/yoXKM) enabled.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
-UPDATE jira.issues.link_types
+REPLACE jira.issues.link_types
 SET 
 id = '{{ id }}',
 inward = '{{ inward }}',

@@ -3911,7 +3911,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -3994,11 +3994,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/issue_security_schemes/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/issue_security_schemes/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/issue_security_schemes/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/issue_security_schemes/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/issue_security_schemes/methods/replace'
     issue_security_levels:
       id: jira.permissions.issue_security_levels
       name: issue_security_levels
@@ -4329,7 +4329,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -4346,11 +4346,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/schemes/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/schemes/methods/replace'
     grants:
       id: jira.permissions.grants
       name: grants
