@@ -158,70 +158,70 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Endpoint for fetching a field association scheme by its ID&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Endpoint for fetching a field association scheme by its ID<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-query"><code>query</code></a>, <a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a></td>
-    <td>REST endpoint for retrieving a paginated list of field association schemes with optional filtering.&lt;br /&gt;&lt;br /&gt;This endpoint allows clients to fetch field association schemes with optional filtering by project IDs and text queries. The response includes scheme details with navigation links and filter metadata when applicable.&lt;br /&gt;&lt;br /&gt;Filtering Behavior:&lt;br /&gt;&lt;br /&gt; *  When projectId or query parameters are provided, the response includes matchedFilters metadata showing which filters were applied.&lt;br /&gt; *  When no filters are applied, matchedFilters is omitted from individual scheme objects&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>REST endpoint for retrieving a paginated list of field association schemes with optional filtering.<br /><br />This endpoint allows clients to fetch field association schemes with optional filtering by project IDs and text queries. The response includes scheme details with navigation links and filter metadata when applicable.<br /><br />Filtering Behavior:<br /><br /> *  When projectId or query parameters are provided, the response includes matchedFilters metadata showing which filters were applied.<br /> *  When no filters are applied, matchedFilters is omitted from individual scheme objects<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td></td>
-    <td>Endpoint for creating a new field association scheme.&lt;br /&gt;&lt;br /&gt;A new scheme is **not** copied from, or based on, any existing field association scheme. Instead, it is initialised with a minimal default set of critical fields sourced from the instance's own *system* and *product* fields (the fields returned by the product's field API), rather than from a scheme you specify.&lt;br /&gt;&lt;br /&gt;To create a scheme that is based on an existing one, use the *Clone field scheme* endpoint instead.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Endpoint for creating a new field association scheme.<br /><br />A new scheme is **not** copied from, or based on, any existing field association scheme. Instead, it is initialised with a minimal default set of critical fields sourced from the instance's own *system* and *product* fields (the fields returned by the product's field API), rather than from a scheme you specify.<br /><br />To create a scheme that is based on an existing one, use the *Clone field scheme* endpoint instead.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Endpoint for updating an existing field association scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Endpoint for updating an existing field association scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Delete a specified field association scheme&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Delete a specified field association scheme<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_fields"><CopyableCode code="remove_fields" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Remove fields associated with field association schemes.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Remove fields associated with field association schemes.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#update_fields"><CopyableCode code="update_fields" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Update fields associated with field association schemes.&lt;br /&gt;&lt;br /&gt;**Request body limits:** a single request can update associations for at most **100 fields** (the top-level field ID keys of the request body), and each field association item may reference at most 50 field schemes. Exceeding a limit returns a 400 response with an error such as "The fieldIds must contain no more than 100 items."&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Update fields associated with field association schemes.<br /><br />**Request body limits:** a single request can update associations for at most **100 fields** (the top-level field ID keys of the request body), and each field association item may reference at most 50 field schemes. Exceeding a limit returns a 400 response with an error such as "The fieldIds must contain no more than 100 items."<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#remove_field_parameters"><CopyableCode code="remove_field_parameters" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Remove field association parameters overrides for work types.&lt;br /&gt;&lt;br /&gt;**Request body limits:** a single request can remove at most **100 parameters**. The number of removals is counted as the sum, across every removal entry, of the number of work types multiplied by the number of parameter names in that entry. Exceeding this limit returns a 400 response with the error "Request exceeds maximum number of parameters that can be removed 100".&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Remove field association parameters overrides for work types.<br /><br />**Request body limits:** a single request can remove at most **100 parameters**. The number of removals is counted as the sum, across every removal entry, of the number of work types multiplied by the number of parameter names in that entry. Exceeding this limit returns a 400 response with the error "Request exceeds maximum number of parameters that can be removed 100".<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#update_field_parameters"><CopyableCode code="update_field_parameters" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Update field association item parameters in field association schemes.&lt;br /&gt;&lt;br /&gt;**Request body limits:** a single request can update parameters for at most **100 fields** (the top-level field ID keys of the request body). In addition, each field may include at most 50 update items, and each update item may reference at most 50 field schemes. Exceeding any of these limits returns a 400 response with an error such as "The fieldIds must contain no more than 100 items."&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Update field association item parameters in field association schemes.<br /><br />**Request body limits:** a single request can update parameters for at most **100 fields** (the top-level field ID keys of the request body). In addition, each field may include at most 50 update items, and each update item may reference at most 50 field schemes. Exceeding any of these limits returns a 400 response with an error such as "The fieldIds must contain no more than 100 items."<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#clone"><CopyableCode code="clone" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td></td>
-    <td>Endpoint for cloning an existing field association scheme into a new one.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Endpoint for cloning an existing field association scheme into a new one.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -283,7 +283,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Endpoint for fetching a field association scheme by its ID&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Endpoint for fetching a field association scheme by its ID<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -301,7 +301,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list">
 
-REST endpoint for retrieving a paginated list of field association schemes with optional filtering.&lt;br /&gt;&lt;br /&gt;This endpoint allows clients to fetch field association schemes with optional filtering by project IDs and text queries. The response includes scheme details with navigation links and filter metadata when applicable.&lt;br /&gt;&lt;br /&gt;Filtering Behavior:&lt;br /&gt;&lt;br /&gt; *  When projectId or query parameters are provided, the response includes matchedFilters metadata showing which filters were applied.&lt;br /&gt; *  When no filters are applied, matchedFilters is omitted from individual scheme objects&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+REST endpoint for retrieving a paginated list of field association schemes with optional filtering.<br /><br />This endpoint allows clients to fetch field association schemes with optional filtering by project IDs and text queries. The response includes scheme details with navigation links and filter metadata when applicable.<br /><br />Filtering Behavior:<br /><br /> *  When projectId or query parameters are provided, the response includes matchedFilters metadata showing which filters were applied.<br /> *  When no filters are applied, matchedFilters is omitted from individual scheme objects<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -335,7 +335,7 @@ AND max_results = '{{ max_results }}'
 >
 <TabItem value="create">
 
-Endpoint for creating a new field association scheme.&lt;br /&gt;&lt;br /&gt;A new scheme is **not** copied from, or based on, any existing field association scheme. Instead, it is initialised with a minimal default set of critical fields sourced from the instance's own *system* and *product* fields (the fields returned by the product's field API), rather than from a scheme you specify.&lt;br /&gt;&lt;br /&gt;To create a scheme that is based on an existing one, use the *Clone field scheme* endpoint instead.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Endpoint for creating a new field association scheme.<br /><br />A new scheme is **not** copied from, or based on, any existing field association scheme. Instead, it is initialised with a minimal default set of critical fields sourced from the instance's own *system* and *product* fields (the fields returned by the product's field API), rather than from a scheme you specify.<br /><br />To create a scheme that is based on an existing one, use the *Clone field scheme* endpoint instead.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.fields.schemes (
@@ -377,20 +377,20 @@ links
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Endpoint for updating an existing field association scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Endpoint for updating an existing field association scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
-UPDATE jira.fields.schemes
+REPLACE jira.fields.schemes
 SET 
 description = '{{ description }}',
 name = '{{ name }}'
@@ -417,7 +417,7 @@ links;
 >
 <TabItem value="delete">
 
-Delete a specified field association scheme&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Delete a specified field association scheme<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.fields.schemes
@@ -445,7 +445,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="remove_fields">
 
-Remove fields associated with field association schemes.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Remove fields associated with field association schemes.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.schemes.remove_fields 
@@ -455,7 +455,7 @@ EXEC jira.fields.schemes.remove_fields
 </TabItem>
 <TabItem value="update_fields">
 
-Update fields associated with field association schemes.&lt;br /&gt;&lt;br /&gt;**Request body limits:** a single request can update associations for at most **100 fields** (the top-level field ID keys of the request body), and each field association item may reference at most 50 field schemes. Exceeding a limit returns a 400 response with an error such as "The fieldIds must contain no more than 100 items."&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Update fields associated with field association schemes.<br /><br />**Request body limits:** a single request can update associations for at most **100 fields** (the top-level field ID keys of the request body), and each field association item may reference at most 50 field schemes. Exceeding a limit returns a 400 response with an error such as "The fieldIds must contain no more than 100 items."<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.schemes.update_fields 
@@ -465,7 +465,7 @@ EXEC jira.fields.schemes.update_fields
 </TabItem>
 <TabItem value="remove_field_parameters">
 
-Remove field association parameters overrides for work types.&lt;br /&gt;&lt;br /&gt;**Request body limits:** a single request can remove at most **100 parameters**. The number of removals is counted as the sum, across every removal entry, of the number of work types multiplied by the number of parameter names in that entry. Exceeding this limit returns a 400 response with the error "Request exceeds maximum number of parameters that can be removed 100".&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Remove field association parameters overrides for work types.<br /><br />**Request body limits:** a single request can remove at most **100 parameters**. The number of removals is counted as the sum, across every removal entry, of the number of work types multiplied by the number of parameter names in that entry. Exceeding this limit returns a 400 response with the error "Request exceeds maximum number of parameters that can be removed 100".<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.schemes.remove_field_parameters 
@@ -475,7 +475,7 @@ EXEC jira.fields.schemes.remove_field_parameters
 </TabItem>
 <TabItem value="update_field_parameters">
 
-Update field association item parameters in field association schemes.&lt;br /&gt;&lt;br /&gt;**Request body limits:** a single request can update parameters for at most **100 fields** (the top-level field ID keys of the request body). In addition, each field may include at most 50 update items, and each update item may reference at most 50 field schemes. Exceeding any of these limits returns a 400 response with an error such as "The fieldIds must contain no more than 100 items."&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Update field association item parameters in field association schemes.<br /><br />**Request body limits:** a single request can update parameters for at most **100 fields** (the top-level field ID keys of the request body). In addition, each field may include at most 50 update items, and each update item may reference at most 50 field schemes. Exceeding any of these limits returns a 400 response with an error such as "The fieldIds must contain no more than 100 items."<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.schemes.update_field_parameters 
@@ -485,7 +485,7 @@ EXEC jira.fields.schemes.update_field_parameters
 </TabItem>
 <TabItem value="clone">
 
-Endpoint for cloning an existing field association scheme into a new one.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Endpoint for cloning an existing field association scheme into a new one.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.schemes.clone 

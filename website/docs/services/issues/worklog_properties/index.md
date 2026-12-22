@@ -113,28 +113,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-worklog_id"><code>worklog_id</code></a>, <a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns the value of a worklog property.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
+    <td>Returns the value of a worklog property.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-worklog_id"><code>worklog_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns the keys of all properties for a worklog.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
+    <td>Returns the keys of all properties for a worklog.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-worklog_id"><code>worklog_id</code></a>, <a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td></td>
-    <td>Sets the value of a worklog property. Use this operation to store custom data against the worklog.&lt;br /&gt;&lt;br /&gt;The value of the request body must be a &#91;valid&#93;(http:​//tools.ietf.org/html/rfc4627), non-empty JSON blob. The maximum length is 32768 characters.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Edit all worklogs*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any worklog or *Edit own worklogs* to update worklogs created by the user.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
+    <td>Sets the value of a worklog property. Use this operation to store custom data against the worklog.<br /><br />The value of the request body must be a &#91;valid&#93;(http:​//tools.ietf.org/html/rfc4627), non-empty JSON blob. The maximum length is 32768 characters.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  *Edit all worklogs*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any worklog or *Edit own worklogs* to update worklogs created by the user.<br /> *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-worklog_id"><code>worklog_id</code></a>, <a href="#parameter-property_key"><code>property_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a worklog property.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
+    <td>Deletes a worklog property.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.</td>
 </tr>
 </tbody>
 </table>
@@ -186,7 +186,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the value of a worklog property.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
+Returns the value of a worklog property.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
 
 ```sql
 SELECT
@@ -202,7 +202,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list">
 
-Returns the keys of all properties for a worklog.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
+Returns the keys of all properties for a worklog.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
 
 ```sql
 SELECT
@@ -218,20 +218,20 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Sets the value of a worklog property. Use this operation to store custom data against the worklog.&lt;br /&gt;&lt;br /&gt;The value of the request body must be a &#91;valid&#93;(http:​//tools.ietf.org/html/rfc4627), non-empty JSON blob. The maximum length is 32768 characters.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  *Edit all worklogs*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any worklog or *Edit own worklogs* to update worklogs created by the user.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
+Sets the value of a worklog property. Use this operation to store custom data against the worklog.<br /><br />The value of the request body must be a &#91;valid&#93;(http:​//tools.ietf.org/html/rfc4627), non-empty JSON blob. The maximum length is 32768 characters.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  *Edit all worklogs*&#91; project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) to update any worklog or *Edit own worklogs* to update worklogs created by the user.<br /> *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
 
 ```sql
-UPDATE jira.issues.worklog_properties
+REPLACE jira.issues.worklog_properties
 SET 
 value = '{{ value }}'
 WHERE 
@@ -255,7 +255,7 @@ AND value = '{{ value }}' --required;
 >
 <TabItem value="delete">
 
-Deletes a worklog property.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.&lt;br /&gt; *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.&lt;br /&gt; *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
+Deletes a worklog property.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project that the issue is in.<br /> *  If &#91;issue-level security&#93;(https:​//confluence.atlassian.com/x/J4lKLg) is configured, issue-level security permission to view the issue.<br /> *  If the worklog has visibility restrictions, belongs to the group or has the role visibility is restricted to.
 
 ```sql
 DELETE FROM jira.issues.worklog_properties

@@ -86,14 +86,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-board_id"><code>board_id</code></a></td>
-    <td>Returns the estimation of the issue and a fieldId of the field that is used for it. `boardId` param is required. This param determines which field will be updated on a issue.&lt;br /&gt;&lt;br /&gt;Original time internally stores and returns the estimation as a number of seconds.&lt;br /&gt;&lt;br /&gt;The field used for estimation on the given board can be obtained from &#91;board configuration resource&#93;(#agile/1.0/board-getConfiguration). More information about the field are returned by &#91;edit meta resource&#93;(#api-rest-api-3-issue-getEditIssueMeta) or &#91;field resource&#93;(#api-rest-api-3-field-get).</td>
+    <td>Returns the estimation of the issue and a fieldId of the field that is used for it. `boardId` param is required. This param determines which field will be updated on a issue.<br /><br />Original time internally stores and returns the estimation as a number of seconds.<br /><br />The field used for estimation on the given board can be obtained from &#91;board configuration resource&#93;(#agile/1.0/board-getConfiguration). More information about the field are returned by &#91;edit meta resource&#93;(#api-rest-api-3-issue-getEditIssueMeta) or &#91;field resource&#93;(#api-rest-api-3-field-get).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-issue_id_or_key"><code>issue_id_or_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-board_id"><code>board_id</code></a></td>
-    <td>Updates the estimation of the issue. boardId param is required. This param determines which field will be updated on a issue.&lt;br /&gt;&lt;br /&gt;Note that this resource changes the estimation field of the issue regardless of appearance the field on the screen.&lt;br /&gt;&lt;br /&gt;Original time tracking estimation field accepts estimation in formats like "1w", "2d", "3h", "20m" or number which represent number of minutes. However, internally the field stores and returns the estimation as a number of seconds.&lt;br /&gt;&lt;br /&gt;The field used for estimation on the given board can be obtained from &#91;board configuration resource&#93;(#agile/1.0/board-getConfiguration). More information about the field are returned by &#91;edit meta resource&#93;(#api-rest-api-3-issue-issueIdOrKey-editmeta-get) or &#91;field resource&#93;(#api-rest-api-3-field-get).</td>
+    <td>Updates the estimation of the issue. boardId param is required. This param determines which field will be updated on a issue.<br /><br />Note that this resource changes the estimation field of the issue regardless of appearance the field on the screen.<br /><br />Original time tracking estimation field accepts estimation in formats like "1w", "2d", "3h", "20m" or number which represent number of minutes. However, internally the field stores and returns the estimation as a number of seconds.<br /><br />The field used for estimation on the given board can be obtained from &#91;board configuration resource&#93;(#agile/1.0/board-getConfiguration). More information about the field are returned by &#91;edit meta resource&#93;(#api-rest-api-3-issue-issueIdOrKey-editmeta-get) or &#91;field resource&#93;(#api-rest-api-3-field-get).</td>
 </tr>
 </tbody>
 </table>
@@ -139,7 +139,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the estimation of the issue and a fieldId of the field that is used for it. `boardId` param is required. This param determines which field will be updated on a issue.&lt;br /&gt;&lt;br /&gt;Original time internally stores and returns the estimation as a number of seconds.&lt;br /&gt;&lt;br /&gt;The field used for estimation on the given board can be obtained from &#91;board configuration resource&#93;(#agile/1.0/board-getConfiguration). More information about the field are returned by &#91;edit meta resource&#93;(#api-rest-api-3-issue-getEditIssueMeta) or &#91;field resource&#93;(#api-rest-api-3-field-get).
+Returns the estimation of the issue and a fieldId of the field that is used for it. `boardId` param is required. This param determines which field will be updated on a issue.<br /><br />Original time internally stores and returns the estimation as a number of seconds.<br /><br />The field used for estimation on the given board can be obtained from &#91;board configuration resource&#93;(#agile/1.0/board-getConfiguration). More information about the field are returned by &#91;edit meta resource&#93;(#api-rest-api-3-issue-getEditIssueMeta) or &#91;field resource&#93;(#api-rest-api-3-field-get).
 
 ```sql
 SELECT
@@ -155,20 +155,20 @@ AND board_id = '{{ board_id }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the estimation of the issue. boardId param is required. This param determines which field will be updated on a issue.&lt;br /&gt;&lt;br /&gt;Note that this resource changes the estimation field of the issue regardless of appearance the field on the screen.&lt;br /&gt;&lt;br /&gt;Original time tracking estimation field accepts estimation in formats like "1w", "2d", "3h", "20m" or number which represent number of minutes. However, internally the field stores and returns the estimation as a number of seconds.&lt;br /&gt;&lt;br /&gt;The field used for estimation on the given board can be obtained from &#91;board configuration resource&#93;(#agile/1.0/board-getConfiguration). More information about the field are returned by &#91;edit meta resource&#93;(#api-rest-api-3-issue-issueIdOrKey-editmeta-get) or &#91;field resource&#93;(#api-rest-api-3-field-get).
+Updates the estimation of the issue. boardId param is required. This param determines which field will be updated on a issue.<br /><br />Note that this resource changes the estimation field of the issue regardless of appearance the field on the screen.<br /><br />Original time tracking estimation field accepts estimation in formats like "1w", "2d", "3h", "20m" or number which represent number of minutes. However, internally the field stores and returns the estimation as a number of seconds.<br /><br />The field used for estimation on the given board can be obtained from &#91;board configuration resource&#93;(#agile/1.0/board-getConfiguration). More information about the field are returned by &#91;edit meta resource&#93;(#api-rest-api-3-issue-issueIdOrKey-editmeta-get) or &#91;field resource&#93;(#api-rest-api-3-field-get).
 
 ```sql
-UPDATE jira.agile.issue_estimations
+REPLACE jira.agile.issue_estimations
 SET 
 value = '{{ value }}'
 WHERE 

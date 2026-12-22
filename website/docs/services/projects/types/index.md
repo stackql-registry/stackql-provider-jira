@@ -143,14 +143,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_type_key"><code>project_type_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a &#91;project type&#93;(https:​//confluence.atlassian.com/x/Var1Nw).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns a &#91;project type&#93;(https:​//confluence.atlassian.com/x/Var1Nw).<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns all &#91;project types&#93;(https:​//confluence.atlassian.com/x/Var1Nw), whether or not the instance has a valid license for each type.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns all &#91;project types&#93;(https:​//confluence.atlassian.com/x/Var1Nw), whether or not the instance has a valid license for each type.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 </tbody>
 </table>
@@ -192,7 +192,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a &#91;project type&#93;(https:​//confluence.atlassian.com/x/Var1Nw).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns a &#91;project type&#93;(https:​//confluence.atlassian.com/x/Var1Nw).<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 SELECT
@@ -209,7 +209,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list">
 
-Returns all &#91;project types&#93;(https:​//confluence.atlassian.com/x/Var1Nw), whether or not the instance has a valid license for each type.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns all &#91;project types&#93;(https:​//confluence.atlassian.com/x/Var1Nw), whether or not the instance has a valid license for each type.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 SELECT

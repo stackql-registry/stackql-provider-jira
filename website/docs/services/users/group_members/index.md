@@ -40,7 +40,7 @@ The following fields are returned by `SELECT` queries:
 >
 <TabItem value="list">
 
-User details permitted by the user's Atlassian Account privacy settings. However, be aware of these exceptions:&lt;br /&gt;&lt;br /&gt; *  User record deleted from Atlassian: This occurs as the result of a right to be forgotten request. In this case, `displayName` provides an indication and other parameters have default values or are blank (for example, email is blank).&lt;br /&gt; *  User record corrupted: This occurs as a results of events such as a server import and can only happen to deleted users. In this case, `accountId` returns *unknown* and all other parameters have fallback values.&lt;br /&gt; *  User record unavailable: This usually occurs due to an internal service outage. In this case, all parameters have fallback values.
+User details permitted by the user's Atlassian Account privacy settings. However, be aware of these exceptions:<br /><br /> *  User record deleted from Atlassian: This occurs as the result of a right to be forgotten request. In this case, `displayName` provides an indication and other parameters have default values or are blank (for example, email is blank).<br /> *  User record corrupted: This occurs as a results of events such as a server import and can only happen to deleted users. In this case, `accountId` returns *unknown* and all other parameters have fallback values.<br /> *  User record unavailable: This usually occurs due to an internal service outage. In this case, all parameters have fallback values.
 
 <table>
 <thead>
@@ -126,21 +126,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-groupname"><code>groupname</code></a>, <a href="#parameter-group_id"><code>group_id</code></a>, <a href="#parameter-include_inactive_users"><code>include_inactive_users</code></a>, <a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of all users in a group.&lt;br /&gt;&lt;br /&gt;Note that users are ordered by username, however the username is not returned in the results due to privacy reasons.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** either of:&lt;br /&gt;&lt;br /&gt; *  *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of all users in a group.<br /><br />Note that users are ordered by username, however the username is not returned in the results due to privacy reasons.<br /><br />**&#91;Permissions&#93;(#permissions) required:** either of:<br /><br /> *  *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-groupname"><code>groupname</code></a>, <a href="#parameter-group_id"><code>group_id</code></a></td>
-    <td>Adds a user to a group.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
+    <td>Adds a user to a group.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-groupname"><code>groupname</code></a>, <a href="#parameter-group_id"><code>group_id</code></a>, <a href="#parameter-username"><code>username</code></a></td>
-    <td>Removes a user from a group.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
+    <td>Removes a user from a group.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
 </tr>
 </tbody>
 </table>
@@ -211,7 +211,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of all users in a group.&lt;br /&gt;&lt;br /&gt;Note that users are ordered by username, however the username is not returned in the results due to privacy reasons.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** either of:&lt;br /&gt;&lt;br /&gt; *  *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a &#91;paginated&#93;(#pagination) list of all users in a group.<br /><br />Note that users are ordered by username, however the username is not returned in the results due to privacy reasons.<br /><br />**&#91;Permissions&#93;(#permissions) required:** either of:<br /><br /> *  *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -249,7 +249,7 @@ AND max_results = '{{ max_results }}'
 >
 <TabItem value="create">
 
-Adds a user to a group.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
+Adds a user to a group.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
 
 ```sql
 INSERT INTO jira.users.group_members (
@@ -313,7 +313,7 @@ users
 >
 <TabItem value="delete">
 
-Removes a user from a group.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
+Removes a user from a group.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
 
 ```sql
 DELETE FROM jira.users.group_members

@@ -86,21 +86,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-group_id"><code>group_id</code></a>, <a href="#parameter-group_name"><code>group_name</code></a>, <a href="#parameter-access_type"><code>access_type</code></a>, <a href="#parameter-application_key"><code>application_key</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of groups.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of groups.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td></td>
-    <td>Creates a group.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
+    <td>Creates a group.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-groupname"><code>groupname</code></a>, <a href="#parameter-group_id"><code>group_id</code></a>, <a href="#parameter-swap_group"><code>swap_group</code></a>, <a href="#parameter-swap_group_id"><code>swap_group_id</code></a></td>
-    <td>Deletes a group.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* strategic &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
+    <td>Deletes a group.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* strategic &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).</td>
 </tr>
 </tbody>
 </table>
@@ -181,7 +181,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of groups.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a &#91;paginated&#93;(#pagination) list of groups.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse users and groups* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -212,7 +212,7 @@ AND application_key = '{{ application_key }}'
 >
 <TabItem value="create">
 
-Creates a group.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
+Creates a group.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
 
 ```sql
 INSERT INTO jira.users.groups (
@@ -258,7 +258,7 @@ users
 >
 <TabItem value="delete">
 
-Deletes a group.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* strategic &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
+Deletes a group.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Site administration (that is, member of the *site-admin* strategic &#91;group&#93;(https:​//confluence.atlassian.com/x/24xjL)).
 
 ```sql
 DELETE FROM jira.users.groups

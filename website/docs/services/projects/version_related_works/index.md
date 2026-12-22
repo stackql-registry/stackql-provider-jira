@@ -101,28 +101,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns related work items for the given version id.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the version.</td>
+    <td>Returns related work items for the given version id.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the version.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-category"><code>category</code></a></td>
     <td></td>
-    <td>Creates a related work for the given version. You can only create a generic link type of related works via this API. relatedWorkId will be auto-generated UUID, that does not need to be provided.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.</td>
+    <td>Creates a related work for the given version. You can only create a generic link type of related works via this API. relatedWorkId will be auto-generated UUID, that does not need to be provided.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-category"><code>category</code></a></td>
     <td></td>
-    <td>Updates the given related work. You can only update generic link related works via Rest APIs. Any archived version related works can't be edited.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.</td>
+    <td>Updates the given related work. You can only update generic link related works via Rest APIs. Any archived version related works can't be edited.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-version_id"><code>version_id</code></a>, <a href="#parameter-related_work_id"><code>related_work_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes the given related work for the given version.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.</td>
+    <td>Deletes the given related work for the given version.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.</td>
 </tr>
 </tbody>
 </table>
@@ -173,7 +173,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns related work items for the given version id.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the version.
+Returns related work items for the given version id.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project containing the version.
 
 ```sql
 SELECT
@@ -202,7 +202,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="create">
 
-Creates a related work for the given version. You can only create a generic link type of related works via this API. relatedWorkId will be auto-generated UUID, that does not need to be provided.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.
+Creates a related work for the given version. You can only create a generic link type of related works via this API. relatedWorkId will be auto-generated UUID, that does not need to be provided.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.
 
 ```sql
 INSERT INTO jira.projects.version_related_works (
@@ -256,20 +256,20 @@ url
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates the given related work. You can only update generic link related works via Rest APIs. Any archived version related works can't be edited.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.
+Updates the given related work. You can only update generic link related works via Rest APIs. Any archived version related works can't be edited.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.
 
 ```sql
-UPDATE jira.projects.version_related_works
+REPLACE jira.projects.version_related_works
 SET 
 category = '{{ category }}',
 title = '{{ title }}',
@@ -299,7 +299,7 @@ url;
 >
 <TabItem value="delete">
 
-Deletes the given related work for the given version.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.
+Deletes the given related work for the given version.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Resolve issues:* and *Edit issues* &#91;Managing project permissions&#93;(https:​//confluence.atlassian.com/adminjiraserver/managing-project-permissions-938847145.html) for the project that contains the version.
 
 ```sql
 DELETE FROM jira.projects.version_related_works

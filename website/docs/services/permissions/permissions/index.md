@@ -74,21 +74,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns all permissions, including:&lt;br /&gt;&lt;br /&gt; *  global permissions.&lt;br /&gt; *  project permissions.&lt;br /&gt; *  global permissions added by plugins.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns all permissions, including:<br /><br /> *  global permissions.<br /> *  project permissions.<br /> *  global permissions added by plugins.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#check"><CopyableCode code="check" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns:&lt;br /&gt;&lt;br /&gt; *  for a list of global permissions, the global permissions granted to a user.&lt;br /&gt; *  for a list of project permissions and lists of projects and issues, for each project permission a list of the projects and issues a user can access or manipulate.&lt;br /&gt;&lt;br /&gt;If no account ID is provided, the operation returns details for the logged in user.&lt;br /&gt;&lt;br /&gt;Note that:&lt;br /&gt;&lt;br /&gt; *  Invalid project and issue IDs are ignored.&lt;br /&gt; *  A maximum of 1000 projects and 1000 issues can be checked.&lt;br /&gt; *  Null values in `globalPermissions`, `projectPermissions`, `projectPermissions.projects`, and `projectPermissions.issues` are ignored.&lt;br /&gt; *  Empty strings in `projectPermissions.permissions` are ignored.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The required OAuth 2.0 scopes will be updated on June 15, 2024.&lt;br /&gt;&lt;br /&gt; *  **Classic**: `read:jira-work`&lt;br /&gt; *  **Granular**: `read:permission:jira`&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) to check the permissions for other users, otherwise none. However, Connect apps can make a call from the app server to the product to obtain permission details for any user, without admin permission. This Connect app ability doesn't apply to calls made using AP.request() in a browser.</td>
+    <td>Returns:<br /><br /> *  for a list of global permissions, the global permissions granted to a user.<br /> *  for a list of project permissions and lists of projects and issues, for each project permission a list of the projects and issues a user can access or manipulate.<br /><br />If no account ID is provided, the operation returns details for the logged in user.<br /><br />Note that:<br /><br /> *  Invalid project and issue IDs are ignored.<br /> *  A maximum of 1000 projects and 1000 issues can be checked.<br /> *  Null values in `globalPermissions`, `projectPermissions`, `projectPermissions.projects`, and `projectPermissions.issues` are ignored.<br /> *  Empty strings in `projectPermissions.permissions` are ignored.<br /><br />**Deprecation notice:** The required OAuth 2.0 scopes will be updated on June 15, 2024.<br /><br /> *  **Classic**: `read:jira-work`<br /> *  **Granular**: `read:permission:jira`<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) to check the permissions for other users, otherwise none. However, Connect apps can make a call from the app server to the product to obtain permission details for any user, without admin permission. This Connect app ability doesn't apply to calls made using AP.request() in a browser.</td>
 </tr>
 <tr>
     <td><a href="#get_permitted_projects"><CopyableCode code="get_permitted_projects" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-permissions"><code>permissions</code></a></td>
     <td></td>
-    <td>Returns all the projects where the user is granted a list of project permissions.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns all the projects where the user is granted a list of project permissions.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 </tbody>
 </table>
@@ -124,7 +124,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns all permissions, including:&lt;br /&gt;&lt;br /&gt; *  global permissions.&lt;br /&gt; *  project permissions.&lt;br /&gt; *  global permissions added by plugins.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns all permissions, including:<br /><br /> *  global permissions.<br /> *  project permissions.<br /> *  global permissions added by plugins.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 SELECT
@@ -150,7 +150,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="check">
 
-Returns:&lt;br /&gt;&lt;br /&gt; *  for a list of global permissions, the global permissions granted to a user.&lt;br /&gt; *  for a list of project permissions and lists of projects and issues, for each project permission a list of the projects and issues a user can access or manipulate.&lt;br /&gt;&lt;br /&gt;If no account ID is provided, the operation returns details for the logged in user.&lt;br /&gt;&lt;br /&gt;Note that:&lt;br /&gt;&lt;br /&gt; *  Invalid project and issue IDs are ignored.&lt;br /&gt; *  A maximum of 1000 projects and 1000 issues can be checked.&lt;br /&gt; *  Null values in `globalPermissions`, `projectPermissions`, `projectPermissions.projects`, and `projectPermissions.issues` are ignored.&lt;br /&gt; *  Empty strings in `projectPermissions.permissions` are ignored.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The required OAuth 2.0 scopes will be updated on June 15, 2024.&lt;br /&gt;&lt;br /&gt; *  **Classic**: `read:jira-work`&lt;br /&gt; *  **Granular**: `read:permission:jira`&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) to check the permissions for other users, otherwise none. However, Connect apps can make a call from the app server to the product to obtain permission details for any user, without admin permission. This Connect app ability doesn't apply to calls made using AP.request() in a browser.
+Returns:<br /><br /> *  for a list of global permissions, the global permissions granted to a user.<br /> *  for a list of project permissions and lists of projects and issues, for each project permission a list of the projects and issues a user can access or manipulate.<br /><br />If no account ID is provided, the operation returns details for the logged in user.<br /><br />Note that:<br /><br /> *  Invalid project and issue IDs are ignored.<br /> *  A maximum of 1000 projects and 1000 issues can be checked.<br /> *  Null values in `globalPermissions`, `projectPermissions`, `projectPermissions.projects`, and `projectPermissions.issues` are ignored.<br /> *  Empty strings in `projectPermissions.permissions` are ignored.<br /><br />**Deprecation notice:** The required OAuth 2.0 scopes will be updated on June 15, 2024.<br /><br /> *  **Classic**: `read:jira-work`<br /> *  **Granular**: `read:permission:jira`<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg) to check the permissions for other users, otherwise none. However, Connect apps can make a call from the app server to the product to obtain permission details for any user, without admin permission. This Connect app ability doesn't apply to calls made using AP.request() in a browser.
 
 ```sql
 EXEC jira.permissions.permissions.check 
@@ -166,7 +166,7 @@ EXEC jira.permissions.permissions.check
 </TabItem>
 <TabItem value="get_permitted_projects">
 
-Returns all the projects where the user is granted a list of project permissions.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns all the projects where the user is granted a list of project permissions.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 EXEC jira.permissions.permissions.get_permitted_projects 

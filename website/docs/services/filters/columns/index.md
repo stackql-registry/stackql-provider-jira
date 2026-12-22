@@ -86,21 +86,21 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns the columns configured for a filter. The column configuration is used when the filter's results are viewed in *List View* with the *Columns* set to *Filter*.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None, however, column details are only returned for:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.</td>
+    <td>Returns the columns configured for a filter. The column configuration is used when the filter's results are viewed in *List View* with the *Columns* set to *Filter*.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None, however, column details are only returned for:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Sets the columns for a filter. Only navigable fields can be set as columns. Use &#91;Get fields&#93;(#api-rest-api-3-field-get) to get the list fields in Jira. A navigable field has `navigable` set to `true`.&lt;br /&gt;&lt;br /&gt;Send the columns as a JSON request body, for example `&#123;"columns": &#91;"summary", "description"&#93;&#125;`. To remove all columns from the filter, send an empty `columns` array or omit `columns` from the request body.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, columns are only set for:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.</td>
+    <td>Sets the columns for a filter. Only navigable fields can be set as columns. Use &#91;Get fields&#93;(#api-rest-api-3-field-get) to get the list fields in Jira. A navigable field has `navigable` set to `true`.<br /><br />Send the columns as a JSON request body, for example `&#123;"columns": &#91;"summary", "description"&#93;&#125;`. To remove all columns from the filter, send an empty `columns` array or omit `columns` from the request body.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, columns are only set for:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Reset the user's column configuration for the filter to the default.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, columns are only reset for:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.</td>
+    <td>Reset the user's column configuration for the filter to the default.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, columns are only reset for:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.</td>
 </tr>
 </tbody>
 </table>
@@ -141,7 +141,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns the columns configured for a filter. The column configuration is used when the filter's results are viewed in *List View* with the *Columns* set to *Filter*.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None, however, column details are only returned for:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.
+Returns the columns configured for a filter. The column configuration is used when the filter's results are viewed in *List View* with the *Columns* set to *Filter*.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None, however, column details are only returned for:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.
 
 ```sql
 SELECT
@@ -156,20 +156,20 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Sets the columns for a filter. Only navigable fields can be set as columns. Use &#91;Get fields&#93;(#api-rest-api-3-field-get) to get the list fields in Jira. A navigable field has `navigable` set to `true`.&lt;br /&gt;&lt;br /&gt;Send the columns as a JSON request body, for example `&#123;"columns": &#91;"summary", "description"&#93;&#125;`. To remove all columns from the filter, send an empty `columns` array or omit `columns` from the request body.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, columns are only set for:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.
+Sets the columns for a filter. Only navigable fields can be set as columns. Use &#91;Get fields&#93;(#api-rest-api-3-field-get) to get the list fields in Jira. A navigable field has `navigable` set to `true`.<br /><br />Send the columns as a JSON request body, for example `&#123;"columns": &#91;"summary", "description"&#93;&#125;`. To remove all columns from the filter, send an empty `columns` array or omit `columns` from the request body.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, columns are only set for:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.
 
 ```sql
-UPDATE jira.filters.columns
+REPLACE jira.filters.columns
 SET 
 columns = '{{ columns }}'
 WHERE 
@@ -190,7 +190,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Reset the user's column configuration for the filter to the default.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, columns are only reset for:&lt;br /&gt;&lt;br /&gt; *  filters owned by the user.&lt;br /&gt; *  filters shared with a group that the user is a member of.&lt;br /&gt; *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.&lt;br /&gt; *  filters shared with a public project.&lt;br /&gt; *  filters shared with the public.
+Reset the user's column configuration for the filter to the default.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira, however, columns are only reset for:<br /><br /> *  filters owned by the user.<br /> *  filters shared with a group that the user is a member of.<br /> *  filters shared with a private project that the user has *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.<br /> *  filters shared with a public project.<br /> *  filters shared with the public.
 
 ```sql
 DELETE FROM jira.filters.columns

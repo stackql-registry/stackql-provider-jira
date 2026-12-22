@@ -19,8 +19,10 @@
 //   GET        path ends in a parameter -> SELECT get; a row array in the
 //              response -> SELECT list; anything else -> SELECT get
 //   POST       on a node that can be read -> INSERT create
-//   PUT        on a node that can be read -> UPDATE update (Jira's PUTs are
-//              edits of the fields supplied, not proven full replacements)
+//   PUT        on a node that can be read -> REPLACE replace (fleet rule,
+//              2026-12-22: a PUT that modifies a resource's properties is
+//              REPLACE)
+//   PATCH      on a node that can be read -> UPDATE update
 //   DELETE     on a node that can be read or created -> DELETE delete
 //   actions    a node with no read (POST .../notify, PUT .../assignee,
 //              POST .../archive) is not a resource: its operations are hoisted
@@ -408,7 +410,9 @@ export function mapService(doc, service, specKey, resolver, { resourceRules = []
         derived.push({ o, resource, method: isList ? 'list' : 'get', sqlVerb: 'select', objectKey: isList ? proposeObjectKey(o.resp) : '' });
       } else if (o.verb === 'post') {
         derived.push({ o, resource, method: 'create', sqlVerb: 'insert' });
-      } else if (o.verb === 'put' || o.verb === 'patch') {
+      } else if (o.verb === 'put') {
+        derived.push({ o, resource, method: 'replace', sqlVerb: 'replace' });
+      } else if (o.verb === 'patch') {
         derived.push({ o, resource, method: 'update', sqlVerb: 'update' });
       } else if (o.verb === 'delete') {
         derived.push({ o, resource, method: 'delete', sqlVerb: 'delete' });

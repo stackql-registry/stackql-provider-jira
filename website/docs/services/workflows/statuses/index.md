@@ -237,56 +237,56 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id_or_name"><code>id_or_name</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a status. The status must be associated with an active workflow to be returned.&lt;br /&gt;&lt;br /&gt;If a name is used on more than one status, only the status found first is returned. Therefore, identifying the status by its ID may be preferable.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;&#91;Permissions&#93;(#permissions) required: *Browse projects* &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) for the project.</td>
+    <td>Returns a status. The status must be associated with an active workflow to be returned.<br /><br />If a name is used on more than one status, only the status found first is returned. Therefore, identifying the status by its ID may be preferable.<br /><br />This operation can be accessed anonymously.<br /><br />&#91;Permissions&#93;(#permissions) required: *Browse projects* &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) for the project.</td>
 </tr>
 <tr>
     <td><a href="#list_by_ids"><CopyableCode code="list_by_ids" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a list of the statuses specified by one or more status IDs.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
+    <td>Returns a list of the statuses specified by one or more status IDs.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
 </tr>
 <tr>
     <td><a href="#list_by_names"><CopyableCode code="list_by_names" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-name"><code>name</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-project_id"><code>project_id</code></a></td>
-    <td>Returns a list of the statuses specified by one or more status names.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Browse projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
+    <td>Returns a list of the statuses specified by one or more status names.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Browse projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-search_string"><code>search_string</code></a>, <a href="#parameter-status_category"><code>status_category</code></a>, <a href="#parameter-include_global_statuses"><code>include_global_statuses</code></a></td>
-    <td>Returns a &#91;paginated&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/intro/#pagination) list of statuses that match a search on name or project.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
+    <td>Returns a &#91;paginated&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/intro/#pagination) list of statuses that match a search on name or project.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-statuses"><code>statuses</code></a></td>
     <td></td>
-    <td>Creates statuses for a global or project scope.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
+    <td>Creates statuses for a global or project scope.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-statuses"><code>statuses</code></a></td>
     <td></td>
-    <td>Updates statuses by ID.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
+    <td>Updates statuses by ID.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes statuses by ID.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
+    <td>Deletes statuses by ID.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)</td>
 </tr>
 <tr>
     <td><a href="#list_all"><CopyableCode code="list_all" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a list of all statuses associated with active workflows.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;&#91;Permissions&#93;(#permissions) required: *Browse projects* &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) for the project.</td>
+    <td>Returns a list of all statuses associated with active workflows.<br /><br />This operation can be accessed anonymously.<br /><br />&#91;Permissions&#93;(#permissions) required: *Browse projects* &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) for the project.</td>
 </tr>
 </tbody>
 </table>
@@ -370,7 +370,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a status. The status must be associated with an active workflow to be returned.&lt;br /&gt;&lt;br /&gt;If a name is used on more than one status, only the status found first is returned. Therefore, identifying the status by its ID may be preferable.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;&#91;Permissions&#93;(#permissions) required: *Browse projects* &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) for the project.
+Returns a status. The status must be associated with an active workflow to be returned.<br /><br />If a name is used on more than one status, only the status found first is returned. Therefore, identifying the status by its ID may be preferable.<br /><br />This operation can be accessed anonymously.<br /><br />&#91;Permissions&#93;(#permissions) required: *Browse projects* &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) for the project.
 
 ```sql
 SELECT
@@ -389,7 +389,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list_by_ids">
 
-Returns a list of the statuses specified by one or more status IDs.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
+Returns a list of the statuses specified by one or more status IDs.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
 
 ```sql
 SELECT
@@ -406,7 +406,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list_by_names">
 
-Returns a list of the statuses specified by one or more status names.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Browse projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
+Returns a list of the statuses specified by one or more status names.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Browse projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
 
 ```sql
 SELECT
@@ -424,7 +424,7 @@ AND project_id = '{{ project_id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/intro/#pagination) list of statuses that match a search on name or project.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
+Returns a &#91;paginated&#93;(https:​//developer.atlassian.com/cloud/jira/platform/rest/v3/intro/#pagination) list of statuses that match a search on name or project.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
 
 ```sql
 SELECT
@@ -458,7 +458,7 @@ AND include_global_statuses = '{{ include_global_statuses }}'
 >
 <TabItem value="create">
 
-Creates statuses for a global or project scope.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
+Creates statuses for a global or project scope.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
 
 ```sql
 INSERT INTO jira.workflows.statuses (
@@ -507,20 +507,20 @@ status_category
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates statuses by ID.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
+Updates statuses by ID.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
 
 ```sql
-UPDATE jira.workflows.statuses
+REPLACE jira.workflows.statuses
 SET 
 statuses = '{{ statuses }}'
 WHERE 
@@ -541,7 +541,7 @@ AND statuses = '{{ statuses }}' --required;
 >
 <TabItem value="delete">
 
-Deletes statuses by ID.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)&lt;br /&gt; *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
+Deletes statuses by ID.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer projects* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)<br /> *  *Administer Jira* &#91;project permission.&#93;(https:​//confluence.atlassian.com/x/yodKLg)
 
 ```sql
 DELETE FROM jira.workflows.statuses
@@ -565,7 +565,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="list_all">
 
-Returns a list of all statuses associated with active workflows.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;&#91;Permissions&#93;(#permissions) required: *Browse projects* &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) for the project.
+Returns a list of all statuses associated with active workflows.<br /><br />This operation can be accessed anonymously.<br /><br />&#91;Permissions&#93;(#permissions) required: *Browse projects* &#91;project permission&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-permissions/) for the project.
 
 ```sql
 EXEC jira.workflows.statuses.list_all 

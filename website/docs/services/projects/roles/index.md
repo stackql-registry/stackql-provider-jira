@@ -203,42 +203,42 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Gets the project role details and the default actors associated with the role. The list of default actors is sorted by display name.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Gets the project role details and the default actors associated with the role. The list of default actors is sorted by display name.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Gets a list of all project roles, complete with project role details and default actors.&lt;br /&gt;&lt;br /&gt;### About project roles ###&lt;br /&gt;&lt;br /&gt;&#91;Project roles&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/) are a flexible way to to associate users and groups with projects. In Jira Cloud, the list of project roles is shared globally with all projects, but each project can have a different set of actors associated with it (unlike groups, which have the same membership throughout all Jira applications).&lt;br /&gt;&lt;br /&gt;Project roles are used in &#91;permission schemes&#93;(#api-rest-api-3-permissionscheme-get), &#91;email notification schemes&#93;(#api-rest-api-3-notificationscheme-get), &#91;issue security levels&#93;(#api-rest-api-3-issuesecurityschemes-get), &#91;comment visibility&#93;(#api-rest-api-3-comment-list-post), and workflow conditions.&lt;br /&gt;&lt;br /&gt;#### Members and actors ####&lt;br /&gt;&lt;br /&gt;In the Jira REST API, a member of a project role is called an *actor*. An *actor* is a group or user associated with a project role.&lt;br /&gt;&lt;br /&gt;Actors may be set as &#91;default members&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/#Specifying-'default-members'-for-a-project-role) of the project role or set at the project level:&lt;br /&gt;&lt;br /&gt; *  Default actors: Users and groups that are assigned to the project role for all newly created projects. The default actors can be removed at the project level later if desired.&lt;br /&gt; *  Actors: Users and groups that are associated with a project role for a project, which may differ from the default actors. This enables you to assign a user to different roles in different projects.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Gets a list of all project roles, complete with project role details and default actors.<br /><br />### About project roles ###<br /><br />&#91;Project roles&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/) are a flexible way to to associate users and groups with projects. In Jira Cloud, the list of project roles is shared globally with all projects, but each project can have a different set of actors associated with it (unlike groups, which have the same membership throughout all Jira applications).<br /><br />Project roles are used in &#91;permission schemes&#93;(#api-rest-api-3-permissionscheme-get), &#91;email notification schemes&#93;(#api-rest-api-3-notificationscheme-get), &#91;issue security levels&#93;(#api-rest-api-3-issuesecurityschemes-get), &#91;comment visibility&#93;(#api-rest-api-3-comment-list-post), and workflow conditions.<br /><br />#### Members and actors ####<br /><br />In the Jira REST API, a member of a project role is called an *actor*. An *actor* is a group or user associated with a project role.<br /><br />Actors may be set as &#91;default members&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/#Specifying-'default-members'-for-a-project-role) of the project role or set at the project level:<br /><br /> *  Default actors: Users and groups that are assigned to the project role for all newly created projects. The default actors can be removed at the project level later if desired.<br /> *  Actors: Users and groups that are associated with a project role for a project, which may differ from the default actors. This enables you to assign a user to different roles in different projects.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Creates a new project role with no &#91;default actors&#93;(#api-rest-api-3-resolution-get). You can use the &#91;Add default actors to project role&#93;(#api-rest-api-3-role-id-actors-post) operation to add default actors to the project role after creating it.&lt;br /&gt;&lt;br /&gt;*Note that although a new project role is available to all projects upon creation, any default actors that are associated with the project role are not added to projects that existed prior to the role being created.*&lt;&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates a new project role with no &#91;default actors&#93;(#api-rest-api-3-resolution-get). You can use the &#91;Add default actors to project role&#93;(#api-rest-api-3-role-id-actors-post) operation to add default actors to the project role after creating it.<br /><br />*Note that although a new project role is available to all projects upon creation, any default actors that are associated with the project role are not added to projects that existed prior to the role being created.*&lt;<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates either the project role's name or its description.&lt;br /&gt;&lt;br /&gt;You cannot update both the name and description at the same time using this operation. If you send a request with a name and a description only the name is updated.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates either the project role's name or its description.<br /><br />You cannot update both the name and description at the same time using this operation. If you send a request with a name and a description only the name is updated.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+</tr>
+<tr>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
+    <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
+    <td></td>
+    <td>Updates the project role's name and description. You must include both a name and a description in the request.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-swap"><code>swap</code></a></td>
-    <td>Deletes a project role. You must specify a replacement project role if you wish to delete a project role that is in use.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
-</tr>
-<tr>
-    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
-    <td><CopyableCode code="exec" /></td>
-    <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
-    <td></td>
-    <td>Updates the project role's name and description. You must include both a name and a description in the request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes a project role. You must specify a replacement project role if you wish to delete a project role that is in use.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -264,7 +264,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 <tr id="parameter-id">
     <td><CopyableCode code="id" /></td>
     <td><code>integer (int64)</code></td>
-    <td>The ID of the project role. Use &#91;Get all project roles&#93;(#api-rest-api-3-role-get) to get a list of project role IDs.</td>
+    <td>The ID of the project role to delete. Use &#91;Get all project roles&#93;(#api-rest-api-3-role-get) to get a list of project role IDs.</td>
 </tr>
 <tr id="parameter-swap">
     <td><CopyableCode code="swap" /></td>
@@ -285,7 +285,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Gets the project role details and the default actors associated with the role. The list of default actors is sorted by display name.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Gets the project role details and the default actors associated with the role. The list of default actors is sorted by display name.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -308,7 +308,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </TabItem>
 <TabItem value="list">
 
-Gets a list of all project roles, complete with project role details and default actors.&lt;br /&gt;&lt;br /&gt;### About project roles ###&lt;br /&gt;&lt;br /&gt;&#91;Project roles&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/) are a flexible way to to associate users and groups with projects. In Jira Cloud, the list of project roles is shared globally with all projects, but each project can have a different set of actors associated with it (unlike groups, which have the same membership throughout all Jira applications).&lt;br /&gt;&lt;br /&gt;Project roles are used in &#91;permission schemes&#93;(#api-rest-api-3-permissionscheme-get), &#91;email notification schemes&#93;(#api-rest-api-3-notificationscheme-get), &#91;issue security levels&#93;(#api-rest-api-3-issuesecurityschemes-get), &#91;comment visibility&#93;(#api-rest-api-3-comment-list-post), and workflow conditions.&lt;br /&gt;&lt;br /&gt;#### Members and actors ####&lt;br /&gt;&lt;br /&gt;In the Jira REST API, a member of a project role is called an *actor*. An *actor* is a group or user associated with a project role.&lt;br /&gt;&lt;br /&gt;Actors may be set as &#91;default members&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/#Specifying-'default-members'-for-a-project-role) of the project role or set at the project level:&lt;br /&gt;&lt;br /&gt; *  Default actors: Users and groups that are assigned to the project role for all newly created projects. The default actors can be removed at the project level later if desired.&lt;br /&gt; *  Actors: Users and groups that are associated with a project role for a project, which may differ from the default actors. This enables you to assign a user to different roles in different projects.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Gets a list of all project roles, complete with project role details and default actors.<br /><br />### About project roles ###<br /><br />&#91;Project roles&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/) are a flexible way to to associate users and groups with projects. In Jira Cloud, the list of project roles is shared globally with all projects, but each project can have a different set of actors associated with it (unlike groups, which have the same membership throughout all Jira applications).<br /><br />Project roles are used in &#91;permission schemes&#93;(#api-rest-api-3-permissionscheme-get), &#91;email notification schemes&#93;(#api-rest-api-3-notificationscheme-get), &#91;issue security levels&#93;(#api-rest-api-3-issuesecurityschemes-get), &#91;comment visibility&#93;(#api-rest-api-3-comment-list-post), and workflow conditions.<br /><br />#### Members and actors ####<br /><br />In the Jira REST API, a member of a project role is called an *actor*. An *actor* is a group or user associated with a project role.<br /><br />Actors may be set as &#91;default members&#93;(https:​//support.atlassian.com/jira-cloud-administration/docs/manage-project-roles/#Specifying-'default-members'-for-a-project-role) of the project role or set at the project level:<br /><br /> *  Default actors: Users and groups that are assigned to the project role for all newly created projects. The default actors can be removed at the project level later if desired.<br /> *  Actors: Users and groups that are associated with a project role for a project, which may differ from the default actors. This enables you to assign a user to different roles in different projects.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -342,7 +342,7 @@ WHERE cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="create">
 
-Creates a new project role with no &#91;default actors&#93;(#api-rest-api-3-resolution-get). You can use the &#91;Add default actors to project role&#93;(#api-rest-api-3-role-id-actors-post) operation to add default actors to the project role after creating it.&lt;br /&gt;&lt;br /&gt;*Note that although a new project role is available to all projects upon creation, any default actors that are associated with the project role are not added to projects that existed prior to the role being created.*&lt;&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates a new project role with no &#91;default actors&#93;(#api-rest-api-3-resolution-get). You can use the &#91;Add default actors to project role&#93;(#api-rest-api-3-role-id-actors-post) operation to add default actors to the project role after creating it.<br /><br />*Note that although a new project role is available to all projects upon creation, any default actors that are associated with the project role are not added to projects that existed prior to the role being created.*&lt;<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.projects.roles (
@@ -401,10 +401,47 @@ self
 >
 <TabItem value="update">
 
-Updates either the project role's name or its description.&lt;br /&gt;&lt;br /&gt;You cannot update both the name and description at the same time using this operation. If you send a request with a name and a description only the name is updated.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates either the project role's name or its description.<br /><br />You cannot update both the name and description at the same time using this operation. If you send a request with a name and a description only the name is updated.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 UPDATE jira.projects.roles
+SET 
+description = '{{ description }}',
+name = '{{ name }}'
+WHERE 
+id = '{{ id }}' --required
+AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set
+RETURNING
+id,
+name,
+translated_name,
+actors,
+admin,
+current_user_role,
+default,
+description,
+role_configurable,
+scope,
+self;
+```
+</TabItem>
+</Tabs>
+
+
+## `REPLACE` examples
+
+<Tabs
+    defaultValue="replace"
+    values={[
+        { label: 'replace', value: 'replace' }
+    ]}
+>
+<TabItem value="replace">
+
+Updates the project role's name and description. You must include both a name and a description in the request.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+
+```sql
+REPLACE jira.projects.roles
 SET 
 description = '{{ description }}',
 name = '{{ name }}'
@@ -438,42 +475,13 @@ self;
 >
 <TabItem value="delete">
 
-Deletes a project role. You must specify a replacement project role if you wish to delete a project role that is in use.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes a project role. You must specify a replacement project role if you wish to delete a project role that is in use.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.projects.roles
 WHERE id = '{{ id }}' --required
 AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set
 AND swap = '{{ swap }}'
-;
-```
-</TabItem>
-</Tabs>
-
-
-## Lifecycle Methods
-
-EXEC variables use wire (API) names.
-
-<Tabs
-    defaultValue="replace"
-    values={[
-        { label: 'replace', value: 'replace' }
-    ]}
->
-<TabItem value="replace">
-
-Updates the project role's name and description. You must include both a name and a description in the request.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
-
-```sql
-EXEC jira.projects.roles.replace 
-@id='{{ id }}' --required, 
-@cloud_id='{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set 
-@@json=
-'{
-"description": "{{ description }}", 
-"name": "{{ name }}"
-}'
 ;
 ```
 </TabItem>

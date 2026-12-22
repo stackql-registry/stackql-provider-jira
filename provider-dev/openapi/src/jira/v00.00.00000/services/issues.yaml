@@ -17318,7 +17318,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -17445,11 +17445,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/issues/methods/search'
         insert:
           - $ref: '#/components/x-stackQL-resources/issues/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/issues/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/issues/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/issues/methods/replace'
     bulk_editable_fields:
       id: jira.issues.bulk_editable_fields
       name: bulk_editable_fields
@@ -17658,7 +17658,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -17675,11 +17675,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/comments/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/comments/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/comments/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/comments/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/comments/methods/replace'
     comment_properties:
       id: jira.issues.comment_properties
       name: comment_properties
@@ -17710,7 +17710,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -17729,11 +17729,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/comment_properties/methods/get'
           - $ref: '#/components/x-stackQL-resources/comment_properties/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/comment_properties/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/comment_properties/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/comment_properties/methods/replace'
     events:
       id: jira.issues.events
       name: events
@@ -17960,7 +17960,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -17979,11 +17979,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/properties/methods/get'
           - $ref: '#/components/x-stackQL-resources/properties/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/properties/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/properties/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/properties/methods/replace'
     remote_links:
       id: jira.issues.remote_links
       name: remote_links
@@ -18041,7 +18041,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -18058,11 +18058,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/remote_links/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/remote_links/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/remote_links/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/remote_links/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/remote_links/methods/replace'
     transitions:
       id: jira.issues.transitions
       name: transitions
@@ -18250,7 +18250,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -18287,11 +18287,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/worklogs/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/worklogs/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/worklogs/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/worklogs/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/worklogs/methods/replace'
     worklog_properties:
       id: jira.issues.worklog_properties
       name: worklog_properties
@@ -18322,7 +18322,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -18341,11 +18341,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/worklog_properties/methods/get'
           - $ref: '#/components/x-stackQL-resources/worklog_properties/methods/list'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/worklog_properties/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/worklog_properties/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/worklog_properties/methods/replace'
     links:
       id: jira.issues.links
       name: links
@@ -18428,7 +18428,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -18445,11 +18445,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/link_types/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/link_types/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/link_types/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/link_types/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/link_types/methods/replace'
     labels:
       id: jira.issues.labels
       name: labels

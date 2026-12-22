@@ -86,14 +86,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-type"><code>type</code></a>, <a href="#parameter-entity_id"><code>entity_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns the system and custom avatars for a project, issue type or priority.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  for custom project avatars, *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project the avatar belongs to.&lt;br /&gt; *  for custom issue type avatars, *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for at least one project the issue type is used in.&lt;br /&gt; *  for system avatars, none.&lt;br /&gt; *  for priority avatars, none.</td>
+    <td>Returns the system and custom avatars for a project, issue type or priority.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  for custom project avatars, *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project the avatar belongs to.<br /> *  for custom issue type avatars, *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for at least one project the issue type is used in.<br /> *  for system avatars, none.<br /> *  for priority avatars, none.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-type"><code>type</code></a>, <a href="#parameter-owning_object_id"><code>owning_object_id</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes an avatar from a project, issue type or priority.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes an avatar from a project, issue type or priority.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -149,7 +149,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the system and custom avatars for a project, issue type or priority.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  for custom project avatars, *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project the avatar belongs to.&lt;br /&gt; *  for custom issue type avatars, *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for at least one project the issue type is used in.&lt;br /&gt; *  for system avatars, none.&lt;br /&gt; *  for priority avatars, none.
+Returns the system and custom avatars for a project, issue type or priority.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  for custom project avatars, *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for the project the avatar belongs to.<br /> *  for custom issue type avatars, *Browse projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for at least one project the issue type is used in.<br /> *  for system avatars, none.<br /> *  for priority avatars, none.
 
 ```sql
 SELECT
@@ -175,7 +175,7 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 >
 <TabItem value="delete">
 
-Deletes an avatar from a project, issue type or priority.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes an avatar from a project, issue type or priority.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.system.avatars

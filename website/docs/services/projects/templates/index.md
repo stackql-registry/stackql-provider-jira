@@ -121,28 +121,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-template_key"><code>template_key</code></a></td>
-    <td>Get custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to get a live custom project template details by either templateKey or projectId&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
+    <td>Get custom template<br /><br />This API endpoint allows you to get a live custom project template details by either templateKey or projectId<br /><br />***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Save custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to save a customised template&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
+    <td>Save custom template<br /><br />This API endpoint allows you to save a customised template<br /><br />***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Edit custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to edit an existing customised template.&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
+    <td>Edit custom template<br /><br />This API endpoint allows you to edit an existing customised template.<br /><br />***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-template_key"><code>template_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Remove custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to remove a specified customised template&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
+    <td>Remove custom template<br /><br />This API endpoint allows you to remove a specified customised template<br /><br />***Note: Custom Templates are only supported for Jira Enterprise edition.***</td>
 </tr>
 </tbody>
 </table>
@@ -193,7 +193,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Get custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to get a live custom project template details by either templateKey or projectId&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***
+Get custom template<br /><br />This API endpoint allows you to get a live custom project template details by either templateKey or projectId<br /><br />***Note: Custom Templates are only supported for Jira Enterprise edition.***
 
 ```sql
 SELECT
@@ -227,7 +227,7 @@ AND template_key = '{{ template_key }}'
 >
 <TabItem value="create">
 
-Save custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to save a customised template&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***
+Save custom template<br /><br />This API endpoint allows you to save a customised template<br /><br />***Note: Custom Templates are only supported for Jira Enterprise edition.***
 
 ```sql
 INSERT INTO jira.projects.templates (
@@ -277,20 +277,20 @@ project_template_key
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Edit custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to edit an existing customised template.&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***
+Edit custom template<br /><br />This API endpoint allows you to edit an existing customised template.<br /><br />***Note: Custom Templates are only supported for Jira Enterprise edition.***
 
 ```sql
-UPDATE jira.projects.templates
+REPLACE jira.projects.templates
 SET 
 template_description = '{{ template_description }}',
 template_generation_options = '{{ template_generation_options }}',
@@ -313,7 +313,7 @@ cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Remove custom template&lt;br /&gt;&lt;br /&gt;This API endpoint allows you to remove a specified customised template&lt;br /&gt;&lt;br /&gt;***Note: Custom Templates are only supported for Jira Enterprise edition.***
+Remove custom template<br /><br />This API endpoint allows you to remove a specified customised template<br /><br />***Note: Custom Templates are only supported for Jira Enterprise edition.***
 
 ```sql
 DELETE FROM jira.projects.templates

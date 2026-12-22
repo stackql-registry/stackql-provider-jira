@@ -86,14 +86,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-username"><code>username</code></a></td>
-    <td>Returns the default &#91;issue table columns&#93;(https:​//confluence.atlassian.com/x/XYdKLg) for the user. If `accountId` is not passed in the request, the calling user's details are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLgl), to get the column details for any user.&lt;br /&gt; *  Permission to access Jira, to get the calling user's column details.</td>
+    <td>Returns the default &#91;issue table columns&#93;(https:​//confluence.atlassian.com/x/XYdKLg) for the user. If `accountId` is not passed in the request, the calling user's details are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLgl), to get the column details for any user.<br /> *  Permission to access Jira, to get the calling user's column details.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-account_id"><code>account_id</code></a>, <a href="#parameter-username"><code>username</code></a></td>
-    <td>Resets the default &#91; issue table columns&#93;(https:​//confluence.atlassian.com/x/XYdKLg) for the user to the system default. If `accountId` is not passed, the calling user's default columns are reset.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set the columns on any user.&lt;br /&gt; *  Permission to access Jira, to set the calling user's columns.</td>
+    <td>Resets the default &#91; issue table columns&#93;(https:​//confluence.atlassian.com/x/XYdKLg) for the user to the system default. If `accountId` is not passed, the calling user's default columns are reset.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set the columns on any user.<br /> *  Permission to access Jira, to set the calling user's columns.</td>
 </tr>
 </tbody>
 </table>
@@ -139,7 +139,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns the default &#91;issue table columns&#93;(https:​//confluence.atlassian.com/x/XYdKLg) for the user. If `accountId` is not passed in the request, the calling user's details are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLgl), to get the column details for any user.&lt;br /&gt; *  Permission to access Jira, to get the calling user's column details.
+Returns the default &#91;issue table columns&#93;(https:​//confluence.atlassian.com/x/XYdKLg) for the user. If `accountId` is not passed in the request, the calling user's details are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLgl), to get the column details for any user.<br /> *  Permission to access Jira, to get the calling user's column details.
 
 ```sql
 SELECT
@@ -165,7 +165,7 @@ AND username = '{{ username }}'
 >
 <TabItem value="delete">
 
-Resets the default &#91; issue table columns&#93;(https:​//confluence.atlassian.com/x/XYdKLg) for the user to the system default. If `accountId` is not passed, the calling user's default columns are reset.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set the columns on any user.&lt;br /&gt; *  Permission to access Jira, to set the calling user's columns.
+Resets the default &#91; issue table columns&#93;(https:​//confluence.atlassian.com/x/XYdKLg) for the user to the system default. If `accountId` is not passed, the calling user's default columns are reset.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg), to set the columns on any user.<br /> *  Permission to access Jira, to set the calling user's columns.
 
 ```sql
 DELETE FROM jira.users.columns

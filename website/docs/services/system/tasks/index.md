@@ -141,14 +141,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-task_id"><code>task_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns the status of a &#91;long-running asynchronous task&#93;(#async).&lt;br /&gt;&lt;br /&gt;When a task has finished, this operation returns the JSON blob applicable to the task. See the documentation of the operation that created the task for details. Task details are not permanently retained. As of September 2019, details are retained for 14 days although this period may change without notice.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The required OAuth 2.0 scopes will be updated on June 15, 2024.&lt;br /&gt;&lt;br /&gt; *  `read:jira-work`&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** either of:&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  Creator of the task.</td>
+    <td>Returns the status of a &#91;long-running asynchronous task&#93;(#async).<br /><br />When a task has finished, this operation returns the JSON blob applicable to the task. See the documentation of the operation that created the task for details. Task details are not permanently retained. As of September 2019, details are retained for 14 days although this period may change without notice.<br /><br />**Deprecation notice:** The required OAuth 2.0 scopes will be updated on June 15, 2024.<br /><br /> *  `read:jira-work`<br /><br />**&#91;Permissions&#93;(#permissions) required:** either of:<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  Creator of the task.</td>
 </tr>
 <tr>
     <td><a href="#cancel"><CopyableCode code="cancel" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-task_id"><code>task_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Cancels a task.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** either of:&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  Creator of the task.</td>
+    <td>Cancels a task.<br /><br />**&#91;Permissions&#93;(#permissions) required:** either of:<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  Creator of the task.</td>
 </tr>
 </tbody>
 </table>
@@ -189,7 +189,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns the status of a &#91;long-running asynchronous task&#93;(#async).&lt;br /&gt;&lt;br /&gt;When a task has finished, this operation returns the JSON blob applicable to the task. See the documentation of the operation that created the task for details. Task details are not permanently retained. As of September 2019, details are retained for 14 days although this period may change without notice.&lt;br /&gt;&lt;br /&gt;**Deprecation notice:** The required OAuth 2.0 scopes will be updated on June 15, 2024.&lt;br /&gt;&lt;br /&gt; *  `read:jira-work`&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** either of:&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  Creator of the task.
+Returns the status of a &#91;long-running asynchronous task&#93;(#async).<br /><br />When a task has finished, this operation returns the JSON blob applicable to the task. See the documentation of the operation that created the task for details. Task details are not permanently retained. As of September 2019, details are retained for 14 days although this period may change without notice.<br /><br />**Deprecation notice:** The required OAuth 2.0 scopes will be updated on June 15, 2024.<br /><br /> *  `read:jira-work`<br /><br />**&#91;Permissions&#93;(#permissions) required:** either of:<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  Creator of the task.
 
 ```sql
 SELECT
@@ -227,7 +227,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="cancel">
 
-Cancels a task.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** either of:&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt; *  Creator of the task.
+Cancels a task.<br /><br />**&#91;Permissions&#93;(#permissions) required:** either of:<br /><br /> *  *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /> *  Creator of the task.
 
 ```sql
 EXEC jira.system.tasks.cancel 

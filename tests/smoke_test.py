@@ -5,8 +5,8 @@ Exercises the salient resources against a real Jira Cloud site (a dedicated
 trial or free site, never production): read smokes across the surface (the
 cloud ID lookup, identity, projects, the offset-paginated reads, the JQL
 search, schemes, the audit log), then self-cleaning write lifecycles in a
-dedicated project - an issue (INSERT, UPDATE, transition EXEC, ADF comment
-INSERT / UPDATE / DELETE, an issue link, DELETE), a version (the UPDATE typed
+dedicated project - an issue (INSERT, REPLACE, transition EXEC, ADF comment
+INSERT / REPLACE / DELETE, an issue link, DELETE), a version (the REPLACE typed
 boolean probe), a component, a saved filter, a project property and a project
 category - and, only behind --with-project-lifecycle, a whole project
 create / update / delete. The resources and mutations are the ones the
@@ -373,7 +373,7 @@ class Smoke:
                           f"SELECT key, json_extract(fields, '$.summary') AS summary, json_extract(fields, '$.status.name') AS status "
                           f"FROM {P}.issues.issues WHERE jql = {sql_str(f'project = {SMOKE_PROJECT} AND labels = {SMOKE} ORDER BY created DESC')}",
                           lambda r: any(x.get("key") == key for x in r))
-            self.step("issues UPDATE summary", f"UPDATE {P}.issues.issues SET fields = {sql_str(json.dumps({'summary': self.name + ' (updated)'}))} "
+            self.step("issues REPLACE summary", f"REPLACE {P}.issues.issues SET fields = {sql_str(json.dumps({'summary': self.name + ' (updated)'}))} "
                       f"WHERE issue_id_or_key = {sql_str(key)}")
             self.step("issues read back the update", f"SELECT json_extract(fields, '$.summary') AS summary FROM {P}.issues.issues "
                       f"WHERE issue_id_or_key = {sql_str(key)}", contains="(updated)")
@@ -393,7 +393,7 @@ class Smoke:
             self.step("comments list (ADF via json_extract)", f"SELECT id, json_extract(body, '$.content[0].content[0].text') AS text "
                       f"FROM {P}.issues.comments WHERE issue_id_or_key = {sql_str(key)}", contains="stackql smoke comment")
             if cid:
-                self.step("comments UPDATE", f"UPDATE {P}.issues.comments SET body = {sql_str(adf('stackql smoke comment (edited)'))} "
+                self.step("comments REPLACE", f"REPLACE {P}.issues.comments SET body = {sql_str(adf('stackql smoke comment (edited)'))} "
                           f"WHERE issue_id_or_key = {sql_str(key)} AND id = {sql_str(cid)}")
                 self.step("comments read back the edit", f"SELECT json_extract(body, '$.content[0].content[0].text') AS text "
                           f"FROM {P}.issues.comments WHERE issue_id_or_key = {sql_str(key)} AND id = {sql_str(cid)}", contains="(edited)")
@@ -425,8 +425,8 @@ class Smoke:
         if not vid:
             return
         try:
-            self.step("versions UPDATE (typed boolean released = true)",
-                      f"UPDATE {P}.projects.versions SET released = true, description = 'released by stackql smoke' WHERE id = {sql_str(vid)}")
+            self.step("versions REPLACE (typed boolean released = true)",
+                      f"REPLACE {P}.projects.versions SET released = true, description = 'released by stackql smoke' WHERE id = {sql_str(vid)}")
             self.step("versions read back released", f"SELECT name, released FROM {P}.projects.versions WHERE id = {sql_str(vid)}",
                       expect_rows=True, check=lambda r: str(r[0].get("released")).lower() == "true")
             self.step("versions list by project", f"SELECT id, name FROM {P}.projects.versions WHERE project_id_or_key = {sql_str(SMOKE_PROJECT)}",
@@ -443,7 +443,7 @@ class Smoke:
         if not cid:
             return
         try:
-            self.step("components UPDATE description", f"UPDATE {P}.projects.components SET description = 'updated' WHERE id = {sql_str(cid)}")
+            self.step("components REPLACE description", f"REPLACE {P}.projects.components SET description = 'updated' WHERE id = {sql_str(cid)}")
             self.step("components list by project", f"SELECT id, name, description FROM {P}.projects.components "
                       f"WHERE project_id_or_key = {sql_str(SMOKE_PROJECT)}", contains="updated")
         finally:
@@ -458,7 +458,7 @@ class Smoke:
         if not fid:
             return
         try:
-            self.step("filters UPDATE description", f"UPDATE {P}.filters.filters SET name = {sql_str(self.name)}, description = 'updated' "
+            self.step("filters REPLACE description", f"REPLACE {P}.filters.filters SET name = {sql_str(self.name)}, description = 'updated' "
                       f"WHERE id = {sql_str(fid)}")
             self.step("filters get", f"SELECT id, name, jql, description FROM {P}.filters.filters WHERE id = {sql_str(fid)}", contains="updated")
         finally:
@@ -527,8 +527,8 @@ class Smoke:
     def property_and_category(self) -> None:
         print("== project property and project category ==")
         prop = f"{SMOKE}-{self.stamp}"
-        self.step("properties UPDATE (set a JSON value)",
-                  f"UPDATE {P}.projects.properties SET value = '{{\"by\": \"stackql\"}}' "
+        self.step("properties REPLACE (set a JSON value)",
+                  f"REPLACE {P}.projects.properties SET value = '{{\"by\": \"stackql\"}}' "
                   f"WHERE project_id_or_key = {sql_str(SMOKE_PROJECT)} AND property_key = {sql_str(prop)}")
         self.step("properties read back", f"SELECT key, value FROM {P}.projects.properties "
                   f"WHERE project_id_or_key = {sql_str(SMOKE_PROJECT)} AND property_key = {sql_str(prop)}", contains="stackql")
@@ -540,7 +540,7 @@ class Smoke:
         cat = rows[0].get("id") if rows else None
         if cat:
             try:
-                self.step("categories UPDATE", f"UPDATE {P}.projects.categories SET description = 'updated' WHERE id = {sql_str(cat)}")
+                self.step("categories REPLACE", f"REPLACE {P}.projects.categories SET description = 'updated' WHERE id = {sql_str(cat)}")
                 self.step("categories get", f"SELECT name, description FROM {P}.projects.categories WHERE id = {sql_str(cat)}",
                           contains="updated")
             finally:
@@ -556,7 +556,7 @@ class Smoke:
         if not rows:
             return
         try:
-            self.step("projects UPDATE description", f"UPDATE {P}.projects.projects SET description = 'stackql smoke project' "
+            self.step("projects REPLACE description", f"REPLACE {P}.projects.projects SET description = 'stackql smoke project' "
                       f"WHERE project_id_or_key = {sql_str(key)}")
             self.step("projects read back the description", f"SELECT key, description FROM {P}.projects.projects "
                       f"WHERE project_id_or_key = {sql_str(key)} AND expand = 'description'", contains="stackql smoke project")

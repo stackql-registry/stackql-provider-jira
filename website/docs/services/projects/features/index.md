@@ -119,8 +119,8 @@ The following methods are available for this resource:
     <td>Returns the list of features for a project.</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-feature_key"><code>feature_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
     <td>Sets the state of a project feature.</td>
@@ -190,20 +190,20 @@ AND cloud_id = '{{ cloud_id }}' -- required unless ATLASSIAN_CLOUD_ID is set
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
 Sets the state of a project feature.
 
 ```sql
-UPDATE jira.projects.features
+REPLACE jira.projects.features
 SET 
 state = '{{ state }}'
 WHERE 

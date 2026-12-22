@@ -86,14 +86,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_id"><code>project_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of issue type schemes and, for each issue type scheme, a list of the projects that use it.&lt;br /&gt;&lt;br /&gt;Only issue type schemes used in classic projects are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of issue type schemes and, for each issue type scheme, a list of the projects that use it.<br /><br />Only issue type schemes used in classic projects are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#assign"><CopyableCode code="assign" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-issueTypeSchemeId"><code>issueTypeSchemeId</code></a>, <a href="#parameter-projectId"><code>projectId</code></a></td>
     <td></td>
-    <td>Assigns an issue type scheme to a project.&lt;br /&gt;&lt;br /&gt;If any issues in the project are assigned issue types not present in the new scheme, the operation will fail. To complete the assignment those issues must be updated to use issue types in the new scheme.&lt;br /&gt;&lt;br /&gt;Issue type schemes can only be assigned to classic projects.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Assigns an issue type scheme to a project.<br /><br />If any issues in the project are assigned issue types not present in the new scheme, the operation will fail. To complete the assignment those issues must be updated to use issue types in the new scheme.<br /><br />Issue type schemes can only be assigned to classic projects.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -144,7 +144,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of issue type schemes and, for each issue type scheme, a list of the projects that use it.&lt;br /&gt;&lt;br /&gt;Only issue type schemes used in classic projects are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a &#91;paginated&#93;(#pagination) list of issue type schemes and, for each issue type scheme, a list of the projects that use it.<br /><br />Only issue type schemes used in classic projects are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -173,7 +173,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="assign">
 
-Assigns an issue type scheme to a project.&lt;br /&gt;&lt;br /&gt;If any issues in the project are assigned issue types not present in the new scheme, the operation will fail. To complete the assignment those issues must be updated to use issue types in the new scheme.&lt;br /&gt;&lt;br /&gt;Issue type schemes can only be assigned to classic projects.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Assigns an issue type scheme to a project.<br /><br />If any issues in the project are assigned issue types not present in the new scheme, the operation will fail. To complete the assignment those issues must be updated to use issue types in the new scheme.<br /><br />Issue type schemes can only be assigned to classic projects.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.issue_types.scheme_project_associations.assign 

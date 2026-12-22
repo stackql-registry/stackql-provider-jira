@@ -9014,7 +9014,7 @@ components:
               type: golang_template_text_v0.3.0
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9081,11 +9081,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/statuses/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/statuses/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/statuses/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/statuses/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/statuses/methods/replace'
     status_categories:
       id: jira.workflows.status_categories
       name: status_categories
@@ -9550,7 +9550,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9575,11 +9575,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/schemes/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/schemes/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/schemes/methods/replace'
     scheme_project_associations:
       id: jira.workflows.scheme_project_associations
       name: scheme_project_associations
@@ -9644,7 +9644,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9659,11 +9659,11 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/scheme_defaults/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/scheme_defaults/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/scheme_defaults/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/scheme_defaults/methods/replace'
     scheme_drafts:
       id: jira.workflows.scheme_drafts
       name: scheme_drafts
@@ -9685,7 +9685,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9711,11 +9711,11 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/scheme_drafts/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/scheme_drafts/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/scheme_drafts/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/scheme_drafts/methods/replace'
     scheme_draft_defaults:
       id: jira.workflows.scheme_draft_defaults
       name: scheme_draft_defaults
@@ -9737,7 +9737,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9752,11 +9752,11 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/scheme_draft_defaults/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/scheme_draft_defaults/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/scheme_draft_defaults/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/scheme_draft_defaults/methods/replace'
     scheme_draft_issue_types:
       id: jira.workflows.scheme_draft_issue_types
       name: scheme_draft_issue_types
@@ -9778,7 +9778,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9793,11 +9793,11 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/scheme_draft_issue_types/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/scheme_draft_issue_types/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/scheme_draft_issue_types/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/scheme_draft_issue_types/methods/replace'
     scheme_draft_workflows:
       id: jira.workflows.scheme_draft_workflows
       name: scheme_draft_workflows
@@ -9819,7 +9819,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9834,11 +9834,11 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/scheme_draft_workflows/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/scheme_draft_workflows/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/scheme_draft_workflows/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/scheme_draft_workflows/methods/replace'
     scheme_issue_types:
       id: jira.workflows.scheme_issue_types
       name: scheme_issue_types
@@ -9860,7 +9860,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9875,11 +9875,11 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/scheme_issue_types/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/scheme_issue_types/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/scheme_issue_types/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/scheme_issue_types/methods/replace'
     scheme_workflows:
       id: jira.workflows.scheme_workflows
       name: scheme_workflows
@@ -9901,7 +9901,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -9916,11 +9916,11 @@ components:
         select:
           - $ref: '#/components/x-stackQL-resources/scheme_workflows/methods/get'
         insert: []
-        update:
-          - $ref: '#/components/x-stackQL-resources/scheme_workflows/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/scheme_workflows/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/scheme_workflows/methods/replace'
     scheme_project_usages:
       id: jira.workflows.scheme_project_usages
       name: scheme_project_usages

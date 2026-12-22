@@ -133,28 +133,28 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-permission_id"><code>permission_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a permission grant.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Returns a permission grant.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns all permission grants for a permission scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Returns all permission grants for a permission scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Creates a permission grant in a permission scheme.&lt;br /&gt;&lt;br /&gt;For a group custom field grant, use a Group Picker (single group) or Group Picker (multiple groups) custom field. Requests referencing a custom field type deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(#group-custom-field-grants) for the deprecated field types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates a permission grant in a permission scheme.<br /><br />For a group custom field grant, use a Group Picker (single group) or Group Picker (multiple groups) custom field. Requests referencing a custom field type deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(#group-custom-field-grants) for the deprecated field types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-scheme_id"><code>scheme_id</code></a>, <a href="#parameter-permission_id"><code>permission_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a permission grant from a permission scheme. See &#91;About permission schemes and grants&#93;(../api-group-permission-schemes/#about-permission-schemes-and-grants) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes a permission grant from a permission scheme. See &#91;About permission schemes and grants&#93;(../api-group-permission-schemes/#about-permission-schemes-and-grants) for more details.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -206,7 +206,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a permission grant.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Returns a permission grant.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 SELECT
@@ -224,7 +224,7 @@ AND expand = '{{ expand }}'
 </TabItem>
 <TabItem value="list">
 
-Returns all permission grants for a permission scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Returns all permission grants for a permission scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 SELECT
@@ -253,7 +253,7 @@ AND expand = '{{ expand }}'
 >
 <TabItem value="create">
 
-Creates a permission grant in a permission scheme.&lt;br /&gt;&lt;br /&gt;For a group custom field grant, use a Group Picker (single group) or Group Picker (multiple groups) custom field. Requests referencing a custom field type deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(#group-custom-field-grants) for the deprecated field types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates a permission grant in a permission scheme.<br /><br />For a group custom field grant, use a Group Picker (single group) or Group Picker (multiple groups) custom field. Requests referencing a custom field type deprecated for group grants return `400 Bad Request`. See &#91;Group custom field grants&#93;(#group-custom-field-grants) for the deprecated field types.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.permissions.grants (
@@ -319,7 +319,7 @@ self
 >
 <TabItem value="delete">
 
-Deletes a permission grant from a permission scheme. See &#91;About permission schemes and grants&#93;(../api-group-permission-schemes/#about-permission-schemes-and-grants) for more details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes a permission grant from a permission scheme. See &#91;About permission schemes and grants&#93;(../api-group-permission-schemes/#about-permission-schemes-and-grants) for more details.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.permissions.grants

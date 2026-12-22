@@ -173,49 +173,49 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-use_group_id"><code>use_group_id</code></a></td>
-    <td>Returns a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-include_trashed"><code>include_trashed</code></a>, <a href="#parameter-include_archived"><code>include_archived</code></a>, <a href="#parameter-cursor"><code>cursor</code></a>, <a href="#parameter-max_results"><code>max_results</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of plans.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of plans.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-issue_sources"><code>issue_sources</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-scheduling"><code>scheduling</code></a></td>
     <td><a href="#parameter-use_group_id"><code>use_group_id</code></a></td>
-    <td>Creates a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-use_group_id"><code>use_group_id</code></a></td>
-    <td>Updates any of the following details of a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).&lt;br /&gt;&lt;br /&gt; *  name&lt;br /&gt; *  leadAccountId&lt;br /&gt; *  scheduling&lt;br /&gt;    &lt;br /&gt;     *  estimation with StoryPoints, Days or Hours as possible values&lt;br /&gt;     *  startDate&lt;br /&gt;        &lt;br /&gt;         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values&lt;br /&gt;         *  dateCustomFieldId&lt;br /&gt;     *  endDate&lt;br /&gt;        &lt;br /&gt;         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values&lt;br /&gt;         *  dateCustomFieldId&lt;br /&gt;     *  inferredDates with None, SprintDates or ReleaseDates as possible values&lt;br /&gt;     *  dependencies with Sequential or Concurrent as possible values&lt;br /&gt; *  issueSources&lt;br /&gt;    &lt;br /&gt;     *  type with Board, Project or Filter as possible values&lt;br /&gt;     *  value&lt;br /&gt; *  exclusionRules&lt;br /&gt;    &lt;br /&gt;     *  numberOfDaysToShowCompletedIssues&lt;br /&gt;     *  issueIds&lt;br /&gt;     *  workStatusIds&lt;br /&gt;     *  workStatusCategoryIds&lt;br /&gt;     *  issueTypeIds&lt;br /&gt;     *  releaseIds&lt;br /&gt; *  crossProjectReleases&lt;br /&gt;    &lt;br /&gt;     *  name&lt;br /&gt;     *  releaseIds&lt;br /&gt; *  customFields&lt;br /&gt;    &lt;br /&gt;     *  customFieldId&lt;br /&gt;     *  filter&lt;br /&gt; *  permissions&lt;br /&gt;    &lt;br /&gt;     *  type with View or Edit as possible values&lt;br /&gt;     *  holder&lt;br /&gt;        &lt;br /&gt;         *  type with Group or AccountId as possible values&lt;br /&gt;         *  value&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt;&lt;br /&gt;*Note that "add" operations do not respect array indexes in target locations. Call the "Get plan" endpoint to find out the order of array elements.*</td>
+    <td>Updates any of the following details of a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).<br /><br /> *  name<br /> *  leadAccountId<br /> *  scheduling<br />    <br />     *  estimation with StoryPoints, Days or Hours as possible values<br />     *  startDate<br />        <br />         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values<br />         *  dateCustomFieldId<br />     *  endDate<br />        <br />         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values<br />         *  dateCustomFieldId<br />     *  inferredDates with None, SprintDates or ReleaseDates as possible values<br />     *  dependencies with Sequential or Concurrent as possible values<br /> *  issueSources<br />    <br />     *  type with Board, Project or Filter as possible values<br />     *  value<br /> *  exclusionRules<br />    <br />     *  numberOfDaysToShowCompletedIssues<br />     *  issueIds<br />     *  workStatusIds<br />     *  workStatusCategoryIds<br />     *  issueTypeIds<br />     *  releaseIds<br /> *  crossProjectReleases<br />    <br />     *  name<br />     *  releaseIds<br /> *  customFields<br />    <br />     *  customFieldId<br />     *  filter<br /> *  permissions<br />    <br />     *  type with View or Edit as possible values<br />     *  holder<br />        <br />         *  type with Group or AccountId as possible values<br />         *  value<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /><br />*Note that "add" operations do not respect array indexes in target locations. Call the "Get plan" endpoint to find out the order of array elements.*</td>
 </tr>
 <tr>
     <td><a href="#archive"><CopyableCode code="archive" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Archives a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Archives a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#duplicate"><CopyableCode code="duplicate" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a></td>
     <td></td>
-    <td>Duplicates a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Duplicates a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#trash"><CopyableCode code="trash" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-plan_id"><code>plan_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Moves a plan to trash.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Moves a plan to trash.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -282,7 +282,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -306,7 +306,7 @@ AND use_group_id = '{{ use_group_id }}'
 </TabItem>
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of plans.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Returns a &#91;paginated&#93;(#pagination) list of plans.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 SELECT
@@ -338,7 +338,7 @@ AND max_results = '{{ max_results }}'
 >
 <TabItem value="create">
 
-Creates a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.plans.plans (
@@ -447,20 +447,20 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates any of the following details of a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).&lt;br /&gt;&lt;br /&gt; *  name&lt;br /&gt; *  leadAccountId&lt;br /&gt; *  scheduling&lt;br /&gt;    &lt;br /&gt;     *  estimation with StoryPoints, Days or Hours as possible values&lt;br /&gt;     *  startDate&lt;br /&gt;        &lt;br /&gt;         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values&lt;br /&gt;         *  dateCustomFieldId&lt;br /&gt;     *  endDate&lt;br /&gt;        &lt;br /&gt;         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values&lt;br /&gt;         *  dateCustomFieldId&lt;br /&gt;     *  inferredDates with None, SprintDates or ReleaseDates as possible values&lt;br /&gt;     *  dependencies with Sequential or Concurrent as possible values&lt;br /&gt; *  issueSources&lt;br /&gt;    &lt;br /&gt;     *  type with Board, Project or Filter as possible values&lt;br /&gt;     *  value&lt;br /&gt; *  exclusionRules&lt;br /&gt;    &lt;br /&gt;     *  numberOfDaysToShowCompletedIssues&lt;br /&gt;     *  issueIds&lt;br /&gt;     *  workStatusIds&lt;br /&gt;     *  workStatusCategoryIds&lt;br /&gt;     *  issueTypeIds&lt;br /&gt;     *  releaseIds&lt;br /&gt; *  crossProjectReleases&lt;br /&gt;    &lt;br /&gt;     *  name&lt;br /&gt;     *  releaseIds&lt;br /&gt; *  customFields&lt;br /&gt;    &lt;br /&gt;     *  customFieldId&lt;br /&gt;     *  filter&lt;br /&gt; *  permissions&lt;br /&gt;    &lt;br /&gt;     *  type with View or Edit as possible values&lt;br /&gt;     *  holder&lt;br /&gt;        &lt;br /&gt;         *  type with Group or AccountId as possible values&lt;br /&gt;         *  value&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).&lt;br /&gt;&lt;br /&gt;*Note that "add" operations do not respect array indexes in target locations. Call the "Get plan" endpoint to find out the order of array elements.*
+Updates any of the following details of a plan using &#91;JSON Patch&#93;(https:​//datatracker.ietf.org/doc/html/rfc6902).<br /><br /> *  name<br /> *  leadAccountId<br /> *  scheduling<br />    <br />     *  estimation with StoryPoints, Days or Hours as possible values<br />     *  startDate<br />        <br />         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values<br />         *  dateCustomFieldId<br />     *  endDate<br />        <br />         *  type with DueDate, TargetStartDate, TargetEndDate or DateCustomField as possible values<br />         *  dateCustomFieldId<br />     *  inferredDates with None, SprintDates or ReleaseDates as possible values<br />     *  dependencies with Sequential or Concurrent as possible values<br /> *  issueSources<br />    <br />     *  type with Board, Project or Filter as possible values<br />     *  value<br /> *  exclusionRules<br />    <br />     *  numberOfDaysToShowCompletedIssues<br />     *  issueIds<br />     *  workStatusIds<br />     *  workStatusCategoryIds<br />     *  issueTypeIds<br />     *  releaseIds<br /> *  crossProjectReleases<br />    <br />     *  name<br />     *  releaseIds<br /> *  customFields<br />    <br />     *  customFieldId<br />     *  filter<br /> *  permissions<br />    <br />     *  type with View or Edit as possible values<br />     *  holder<br />        <br />         *  type with Group or AccountId as possible values<br />         *  value<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).<br /><br />*Note that "add" operations do not respect array indexes in target locations. Call the "Get plan" endpoint to find out the order of array elements.*
 
 ```sql
-UPDATE jira.plans.plans
+REPLACE jira.plans.plans
 SET 
 -- No updatable properties
 WHERE 
@@ -486,7 +486,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="archive">
 
-Archives a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Archives a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.plans.plans.archive 
@@ -497,7 +497,7 @@ EXEC jira.plans.plans.archive
 </TabItem>
 <TabItem value="duplicate">
 
-Duplicates a plan.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Duplicates a plan.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.plans.plans.duplicate 
@@ -512,7 +512,7 @@ EXEC jira.plans.plans.duplicate
 </TabItem>
 <TabItem value="trash">
 
-Moves a plan to trash.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Moves a plan to trash.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.plans.plans.trash 

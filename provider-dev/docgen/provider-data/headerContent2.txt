@@ -213,7 +213,7 @@ INSERT INTO jira.issues.issues (fields)
 SELECT '{"project": {"key": "ENG"}, "summary": "Rotate the build agent keys", "issuetype": {"name": "Task"}, "labels": ["ops"]}'
 RETURNING id, key;
 
-UPDATE jira.issues.issues
+REPLACE jira.issues.issues
 SET fields = '{"summary": "Rotate the build agent keys before Friday"}'
 WHERE issue_id_or_key = 'ENG-123';
 
@@ -239,7 +239,7 @@ INSERT INTO jira.projects.versions (name, project_id, description)
 SELECT '2026.12', 10001, 'December release'
 RETURNING id, name;
 
-UPDATE jira.projects.versions
+REPLACE jira.projects.versions
 SET released = true, release_date = '2026-12-15'
 WHERE id = '10042';
 

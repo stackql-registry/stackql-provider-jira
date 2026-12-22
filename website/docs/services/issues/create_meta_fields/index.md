@@ -131,7 +131,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_id_or_key"><code>project_id_or_key</code></a>, <a href="#parameter-issue_type_id"><code>issue_type_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a></td>
-    <td>Returns a page of field metadata for a specified project and issuetype id. Use the information to populate the requests in &#91; Create issue&#93;(#api-rest-api-3-issue-post) and &#91;Create issues&#93;(#api-rest-api-3-issue-bulk-post).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Create issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) in the requested projects.</td>
+    <td>Returns a page of field metadata for a specified project and issuetype id. Use the information to populate the requests in &#91; Create issue&#93;(#api-rest-api-3-issue-post) and &#91;Create issues&#93;(#api-rest-api-3-issue-bulk-post).<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Create issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) in the requested projects.</td>
 </tr>
 </tbody>
 </table>
@@ -187,7 +187,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a page of field metadata for a specified project and issuetype id. Use the information to populate the requests in &#91; Create issue&#93;(#api-rest-api-3-issue-post) and &#91;Create issues&#93;(#api-rest-api-3-issue-bulk-post).&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Create issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) in the requested projects.
+Returns a page of field metadata for a specified project and issuetype id. Use the information to populate the requests in &#91; Create issue&#93;(#api-rest-api-3-issue-post) and &#91;Create issues&#93;(#api-rest-api-3-issue-bulk-post).<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Create issues* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) in the requested projects.
 
 ```sql
 SELECT

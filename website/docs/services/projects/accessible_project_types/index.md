@@ -143,7 +143,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-project_type_key"><code>project_type_key</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a &#91;project type&#93;(https:​//confluence.atlassian.com/x/Var1Nw) if it is accessible to the user.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Returns a &#91;project type&#93;(https:​//confluence.atlassian.com/x/Var1Nw) if it is accessible to the user.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
@@ -192,7 +192,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Returns a &#91;project type&#93;(https:​//confluence.atlassian.com/x/Var1Nw) if it is accessible to the user.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Returns a &#91;project type&#93;(https:​//confluence.atlassian.com/x/Var1Nw) if it is accessible to the user.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 SELECT

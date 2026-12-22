@@ -2203,7 +2203,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -2247,10 +2247,10 @@ components:
           - $ref: '#/components/x-stackQL-resources/plans/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/plans/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/plans/methods/update'
+        update: []
         delete: []
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/plans/methods/replace'
     teams:
       id: jira.plans.teams
       name: teams
@@ -2310,7 +2310,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -2326,11 +2326,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/atlassian_teams/methods/get'
         insert:
           - $ref: '#/components/x-stackQL-resources/atlassian_teams/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/atlassian_teams/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/atlassian_teams/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/atlassian_teams/methods/replace'
     plan_only_teams:
       id: jira.plans.plan_only_teams
       name: plan_only_teams
@@ -2363,7 +2363,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -2379,11 +2379,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/plan_only_teams/methods/get'
         insert:
           - $ref: '#/components/x-stackQL-resources/plan_only_teams/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/plan_only_teams/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/plan_only_teams/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/plan_only_teams/methods/replace'
 servers:
   - url: https://api.atlassian.com/ex/jira/{cloud_id}
     description: The Atlassian API gateway for one Jira Cloud site.

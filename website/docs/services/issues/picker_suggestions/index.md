@@ -101,7 +101,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-query"><code>query</code></a>, <a href="#parameter-current_jql"><code>current_jql</code></a>, <a href="#parameter-current_issue_key"><code>current_issue_key</code></a>, <a href="#parameter-current_project_id"><code>current_project_id</code></a>, <a href="#parameter-show_sub_tasks"><code>show_sub_tasks</code></a>, <a href="#parameter-show_sub_task_parent"><code>show_sub_task_parent</code></a></td>
-    <td>Returns lists of issues matching a query string. Use this resource to provide auto-completion suggestions when the user is looking for an issue using a word or string.&lt;br /&gt;&lt;br /&gt;This operation returns two lists:&lt;br /&gt;&lt;br /&gt; *  `History Search` which includes issues from the user's history of created, edited, or viewed issues that contain the string in the `query` parameter.&lt;br /&gt; *  `Current Search` which includes issues that match the JQL expression in `currentJQL` and contain the string in the `query` parameter.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns lists of issues matching a query string. Use this resource to provide auto-completion suggestions when the user is looking for an issue using a word or string.<br /><br />This operation returns two lists:<br /><br /> *  `History Search` which includes issues from the user's history of created, edited, or viewed issues that contain the string in the `query` parameter.<br /> *  `Current Search` which includes issues that match the JQL expression in `currentJQL` and contain the string in the `query` parameter.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 </tbody>
 </table>
@@ -167,7 +167,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns lists of issues matching a query string. Use this resource to provide auto-completion suggestions when the user is looking for an issue using a word or string.&lt;br /&gt;&lt;br /&gt;This operation returns two lists:&lt;br /&gt;&lt;br /&gt; *  `History Search` which includes issues from the user's history of created, edited, or viewed issues that contain the string in the `query` parameter.&lt;br /&gt; *  `Current Search` which includes issues that match the JQL expression in `currentJQL` and contain the string in the `query` parameter.&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns lists of issues matching a query string. Use this resource to provide auto-completion suggestions when the user is looking for an issue using a word or string.<br /><br />This operation returns two lists:<br /><br /> *  `History Search` which includes issues from the user's history of created, edited, or viewed issues that contain the string in the `query` parameter.<br /> *  `Current Search` which includes issues that match the JQL expression in `currentJQL` and contain the string in the `query` parameter.<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 SELECT

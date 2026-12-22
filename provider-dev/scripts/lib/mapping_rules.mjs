@@ -252,15 +252,16 @@ export const METHOD_RULES = [
   { service: 'projects', verb: 'post', re: P(`${A}/project/{}/role/{}`), resource: 'project_roles', method: 'add_actors', sqlVerb: 'exec' },
   { service: 'projects', verb: 'put', re: P(`${A}/project/{}/role/{}`), resource: 'project_roles', method: 'set_actors', sqlVerb: 'exec' },
   { service: 'projects', verb: 'delete', re: P(`${A}/project/{}/role/{}`), resource: 'project_roles', method: 'delete_actor', sqlVerb: 'exec' },
-  // POST /role/{id} is the vendor's partial update; PUT is documented as a
-  // full update (EXEC replace - not proven full replacement)
+  // POST /role/{id} is the vendor's partial update (UPDATE); the PUT is the
+  // documented full update of the role's properties, so REPLACE (fleet rule,
+  // 2026-12-22: EXEC is only for lifecycle operations)
   { service: 'projects', verb: 'get', re: P(`${A}/role/{}`), resource: 'roles', method: 'get', sqlVerb: 'select' },
   { service: 'projects', verb: 'post', re: P(`${A}/role/{}`), resource: 'roles', method: 'update', sqlVerb: 'update' },
-  { service: 'projects', verb: 'put', re: P(`${A}/role/{}`), resource: 'roles', method: 'replace', sqlVerb: 'exec' },
+  { service: 'projects', verb: 'put', re: P(`${A}/role/{}`), resource: 'roles', method: 'replace', sqlVerb: 'replace' },
   { service: 'projects', verb: 'get', re: P(`${A}/policies/project/{}`), resource: 'project_policies', method: 'get', sqlVerb: 'select' },
-  { service: 'projects', verb: 'put', re: P(`${A}/policies/project/{}/policies`), resource: 'project_policies', method: 'update', sqlVerb: 'update' },
+  { service: 'projects', verb: 'put', re: P(`${A}/policies/project/{}/policies`), resource: 'project_policies', method: 'replace', sqlVerb: 'replace' },
   { service: 'projects', verb: 'post', re: P(`${A}/policies/project/{}/validate`), resource: 'project_policies', method: 'validate', sqlVerb: 'exec' },
-  { service: 'projects', verb: 'put', re: P(`${A}/project-template/edit-template`), resource: 'project_templates', method: 'update', sqlVerb: 'update' },
+  { service: 'projects', verb: 'put', re: P(`${A}/project-template/edit-template`), resource: 'project_templates', method: 'replace', sqlVerb: 'replace' },
   { service: 'projects', verb: 'delete', re: P(`${A}/project-template/remove-template`), resource: 'project_templates', method: 'delete', sqlVerb: 'delete' },
   { service: 'projects', verb: 'post', re: P(`${A}/project-template/save-template`), resource: 'project_templates', method: 'create', sqlVerb: 'insert' },
   // ------------------------------------------------------------------ users
@@ -302,7 +303,7 @@ export const METHOD_RULES = [
   { service: 'workflows', verb: 'get', re: P(`${A}/statuses`), resource: 'statuses', method: 'list_by_ids', sqlVerb: 'select', objectKey: '' },
   { service: 'workflows', verb: 'get', re: P(`${A}/statuses/byNames`), resource: 'statuses', method: 'list_by_names', sqlVerb: 'select', objectKey: '' },
   { service: 'workflows', verb: 'get', re: P(`${A}/workflowscheme/{}`), resource: 'workflow_schemes', method: 'get', sqlVerb: 'select' },
-  { service: 'workflows', verb: 'put', re: P(`${A}/workflowscheme/{}`), resource: 'workflow_schemes', method: 'update', sqlVerb: 'update' },
+  { service: 'workflows', verb: 'put', re: P(`${A}/workflowscheme/{}`), resource: 'workflow_schemes', method: 'replace', sqlVerb: 'replace' },
   { service: 'workflows', verb: 'post', re: P(`${A}/workflowscheme/read`), resource: 'workflow_schemes', method: 'bulk_get', sqlVerb: 'exec' },
   { service: 'workflows', verb: 'post', re: P(`${A}/workflowscheme/update`), resource: 'workflow_schemes', method: 'update_scheme', sqlVerb: 'exec' },
   { service: 'workflows', verb: 'post', re: P(`${A}/workflowscheme/update/mappings`), resource: 'workflow_schemes', method: 'get_required_mappings', sqlVerb: 'exec' },
@@ -387,9 +388,10 @@ export const METHOD_RULES = [
   { service: 'agile', verb: 'post', re: P(`${AG}/epic/{}`), resource: 'epics', method: 'update', sqlVerb: 'update' },
   { service: 'agile', verb: 'post', re: P(`${AG}/epic/{}/issue`), resource: 'epics', method: 'move_issues', sqlVerb: 'exec' },
   { service: 'agile', verb: 'post', re: P(`${AG}/epic/none/issue`), resource: 'epics', method: 'remove_issues', sqlVerb: 'exec' },
-  // POST /sprint/{id} is the partial update; PUT is documented as a full
-  // update (EXEC replace - not proven full replacement)
+  // POST /sprint/{id} is the partial update (UPDATE); the PUT is the
+  // documented full update of the sprint's properties, so REPLACE (fleet
+  // rule, 2026-12-22)
   { service: 'agile', verb: 'post', re: P(`${AG}/sprint/{}`), resource: 'sprints', method: 'update', sqlVerb: 'update' },
-  { service: 'agile', verb: 'put', re: P(`${AG}/sprint/{}`), resource: 'sprints', method: 'replace', sqlVerb: 'exec' },
+  { service: 'agile', verb: 'put', re: P(`${AG}/sprint/{}`), resource: 'sprints', method: 'replace', sqlVerb: 'replace' },
   { service: 'agile', verb: 'post', re: P(`${AG}/sprint/{}/issue`), resource: 'sprints', method: 'move_issues', sqlVerb: 'exec' }
 ];

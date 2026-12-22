@@ -672,7 +672,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Moves (ranks) issues before or after a given issue. At most 50 issues may be ranked at once.&lt;br /&gt;&lt;br /&gt;This operation may fail for some issues, although this will be rare. In that case the 207 status code is returned for the whole response and detailed information regarding each issue is available in the response body.&lt;br /&gt;&lt;br /&gt;If rankCustomFieldId is not defined, the default rank field will be used.</td>
+    <td>Moves (ranks) issues before or after a given issue. At most 50 issues may be ranked at once.<br /><br />This operation may fail for some issues, although this will be rare. In that case the 207 status code is returned for the whole response and detailed information regarding each issue is available in the response body.<br /><br />If rankCustomFieldId is not defined, the default rank field will be used.</td>
 </tr>
 </tbody>
 </table>
@@ -1011,7 +1011,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="rank">
 
-Moves (ranks) issues before or after a given issue. At most 50 issues may be ranked at once.&lt;br /&gt;&lt;br /&gt;This operation may fail for some issues, although this will be rare. In that case the 207 status code is returned for the whole response and detailed information regarding each issue is available in the response body.&lt;br /&gt;&lt;br /&gt;If rankCustomFieldId is not defined, the default rank field will be used.
+Moves (ranks) issues before or after a given issue. At most 50 issues may be ranked at once.<br /><br />This operation may fail for some issues, although this will be rare. In that case the 207 status code is returned for the whole response and detailed information regarding each issue is available in the response body.<br /><br />If rankCustomFieldId is not defined, the default rank field will be used.
 
 ```sql
 EXEC jira.agile.issues.rank 

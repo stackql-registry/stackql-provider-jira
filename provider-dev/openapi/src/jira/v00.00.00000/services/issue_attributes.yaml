@@ -5673,7 +5673,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -5690,11 +5690,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/priorities/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/priorities/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/priorities/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/priorities/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/priorities/methods/replace'
     priority_schemes:
       id: jira.issue_attributes.priority_schemes
       name: priority_schemes
@@ -5768,7 +5768,7 @@ components:
             openAPIDocKey: '204'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -5784,11 +5784,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/priority_schemes/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/priority_schemes/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/priority_schemes/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/priority_schemes/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/priority_schemes/methods/replace'
     available_priorities:
       id: jira.issue_attributes.available_priorities
       name: available_priorities
@@ -6003,7 +6003,7 @@ components:
             openAPIDocKey: '200'
           request:
             nativeCasing: camel
-        update:
+        replace:
           config:
             requestBodyTranslate:
               algorithm: naive
@@ -6020,11 +6020,11 @@ components:
           - $ref: '#/components/x-stackQL-resources/resolutions/methods/list'
         insert:
           - $ref: '#/components/x-stackQL-resources/resolutions/methods/create'
-        update:
-          - $ref: '#/components/x-stackQL-resources/resolutions/methods/update'
+        update: []
         delete:
           - $ref: '#/components/x-stackQL-resources/resolutions/methods/delete'
-        replace: []
+        replace:
+          - $ref: '#/components/x-stackQL-resources/resolutions/methods/replace'
 servers:
   - url: https://api.atlassian.com/ex/jira/{cloud_id}
     description: The Atlassian API gateway for one Jira Cloud site.

@@ -248,6 +248,7 @@ function routes(state) {
     ['POST', new RegExp(`^${AG}/sprint$`), (m, q, body) => { const id = state.nextSprint++; const s = { id, self: `https://api.atlassian.com/ex/jira/${CLOUD_ID}/rest/agile/1.0/sprint/${id}`, name: body.name, state: 'future', originBoardId: body.originBoardId, goal: body.goal || '' }; state.sprints.set(String(id), s); return [201, s]; }],
     ['GET', new RegExp(`^${AG}/sprint/([^/]+)$`), (m) => { const s = state.sprints.get(m[1]); return s ? [200, s] : [404, errorBody('Sprint does not exist')]; }],
     ['POST', new RegExp(`^${AG}/sprint/([^/]+)$`), (m, q, body) => { const s = state.sprints.get(m[1]); if (!s) return [404, errorBody('Sprint does not exist')]; Object.assign(s, body); return [200, s]; }],
+    ['PUT', new RegExp(`^${AG}/sprint/([^/]+)$`), (m, q, body) => { const s = state.sprints.get(m[1]); if (!s) return [404, errorBody('Sprint does not exist')]; Object.assign(s, body); return [200, s]; }],
     ['DELETE', new RegExp(`^${AG}/sprint/([^/]+)$`), (m) => (state.sprints.delete(m[1]) ? [204, null] : [404, errorBody('Sprint does not exist')])]
   ];
 }

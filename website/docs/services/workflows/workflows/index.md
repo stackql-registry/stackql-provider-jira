@@ -141,77 +141,77 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-query_string"><code>query_string</code></a>, <a href="#parameter-order_by"><code>order_by</code></a>, <a href="#parameter-scope"><code>scope</code></a>, <a href="#parameter-is_active"><code>is_active</code></a>, <a href="#parameter-project_id"><code>project_id</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of global and project workflows. If workflow names are specified in the query string, details of those workflows are returned. Otherwise, all workflows are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of global and project workflows. If workflow names are specified in the query string, details of those workflows are returned. Otherwise, all workflows are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to access all, including project-scoped, workflows<br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Create workflows and related statuses.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* project permission to create all, including global-scoped, workflows&lt;br /&gt; *  *Administer projects* project permissions to create project-scoped workflows</td>
+    <td>Create workflows and related statuses.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* project permission to create all, including global-scoped, workflows<br /> *  *Administer projects* project permissions to create project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-entity_id"><code>entity_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a workflow.&lt;br /&gt;&lt;br /&gt;The workflow cannot be deleted if it is:&lt;br /&gt;&lt;br /&gt; *  an active workflow.&lt;br /&gt; *  a system workflow.&lt;br /&gt; *  associated with any workflow scheme.&lt;br /&gt; *  associated with any draft workflow scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes a workflow.<br /><br />The workflow cannot be deleted if it is:<br /><br /> *  an active workflow.<br /> *  a system workflow.<br /> *  associated with any workflow scheme.<br /> *  associated with any draft workflow scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#get_history"><CopyableCode code="get_history" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a workflow and related statuses for a specified workflow id and version number.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 365 days.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
+    <td>Returns a workflow and related statuses for a specified workflow id and version number.<br /><br />**Note:** Stored workflow data expires after 365 days.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to access all, including project-scoped, workflows<br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#list_history"><CopyableCode code="list_history" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a list of workflow history entries for a specified workflow id.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 365 days.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
+    <td>Returns a list of workflow history entries for a specified workflow id.<br /><br />**Note:** Stored workflow data expires after 365 days.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to access all, including project-scoped, workflows<br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#bulk_get"><CopyableCode code="bulk_get" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a list of workflows and related statuses by providing workflow names, workflow IDs, or project and issue types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
+    <td>Returns a list of workflows and related statuses by providing workflow names, workflow IDs, or project and issue types.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to access all, including project-scoped, workflows<br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#copy"><CopyableCode code="copy" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-workflowId"><code>workflowId</code></a>, <a href="#parameter-workflowName"><code>workflowName</code></a></td>
     <td></td>
-    <td>Copies an existing workflow, and the statuses it uses, into a new workflow with the given name. The copy is created in the same scope as the workflow it is copied from. If no description is provided, the copy is created with an empty description.&lt;br /&gt;&lt;br /&gt;Copying a workflow requires permission both to read the workflow being copied and to create the copy, which is created in the same scope as its source.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to copy all, including project-scoped, workflows&lt;br /&gt; *  To copy a project-scoped workflow, either the *Edit workflows* project permission, or both the *View (read-only) workflow* and *Administer projects* project permissions</td>
+    <td>Copies an existing workflow, and the statuses it uses, into a new workflow with the given name. The copy is created in the same scope as the workflow it is copied from. If no description is provided, the copy is created with an empty description.<br /><br />Copying a workflow requires permission both to read the workflow being copied and to create the copy, which is created in the same scope as its source.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to copy all, including project-scoped, workflows<br /> *  To copy a project-scoped workflow, either the *Edit workflows* project permission, or both the *View (read-only) workflow* and *Administer projects* project permissions</td>
 </tr>
 <tr>
     <td><a href="#validate_create"><CopyableCode code="validate_create" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-payload"><code>payload</code></a></td>
     <td></td>
-    <td>Validate the payload for bulk create workflows.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* project permission to create all, including global-scoped, workflows&lt;br /&gt; *  *Administer projects* project permissions to create project-scoped workflows</td>
+    <td>Validate the payload for bulk create workflows.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* project permission to create all, including global-scoped, workflows<br /> *  *Administer projects* project permissions to create project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#preview"><CopyableCode code="preview" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-projectId"><code>projectId</code></a></td>
     <td></td>
-    <td>Returns a requested workflow within a given project. The response provides a read-only preview of the workflow, omitting full configuration details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions</td>
+    <td>Returns a requested workflow within a given project. The response provides a read-only preview of the workflow, omitting full configuration details.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions</td>
 </tr>
 <tr>
     <td><a href="#bulk_update"><CopyableCode code="bulk_update" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Update workflows and related statuses.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* project permission to create all, including global-scoped, workflows&lt;br /&gt; *  *Administer projects* project permissions to create project-scoped workflows</td>
+    <td>Update workflows and related statuses.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* project permission to create all, including global-scoped, workflows<br /> *  *Administer projects* project permissions to create project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#validate_update"><CopyableCode code="validate_update" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-payload"><code>payload</code></a></td>
     <td></td>
-    <td>Validate the payload for bulk update workflows.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* project permission to create all, including global-scoped, workflows&lt;br /&gt; *  *Administer projects* project permissions to create project-scoped workflows</td>
+    <td>Validate the payload for bulk update workflows.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* project permission to create all, including global-scoped, workflows<br /> *  *Administer projects* project permissions to create project-scoped workflows</td>
 </tr>
 </tbody>
 </table>
@@ -292,7 +292,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of global and project workflows. If workflow names are specified in the query string, details of those workflows are returned. Otherwise, all workflows are returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
+Returns a &#91;paginated&#93;(#pagination) list of global and project workflows. If workflow names are specified in the query string, details of those workflows are returned. Otherwise, all workflows are returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to access all, including project-scoped, workflows<br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
 
 ```sql
 SELECT
@@ -336,7 +336,7 @@ AND project_id = '{{ project_id }}'
 >
 <TabItem value="create">
 
-Create workflows and related statuses.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* project permission to create all, including global-scoped, workflows&lt;br /&gt; *  *Administer projects* project permissions to create project-scoped workflows
+Create workflows and related statuses.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* project permission to create all, including global-scoped, workflows<br /> *  *Administer projects* project permissions to create project-scoped workflows
 
 ```sql
 INSERT INTO jira.workflows.workflows (
@@ -410,7 +410,7 @@ workflows
 >
 <TabItem value="delete">
 
-Deletes a workflow.&lt;br /&gt;&lt;br /&gt;The workflow cannot be deleted if it is:&lt;br /&gt;&lt;br /&gt; *  an active workflow.&lt;br /&gt; *  a system workflow.&lt;br /&gt; *  associated with any workflow scheme.&lt;br /&gt; *  associated with any draft workflow scheme.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes a workflow.<br /><br />The workflow cannot be deleted if it is:<br /><br /> *  an active workflow.<br /> *  a system workflow.<br /> *  associated with any workflow scheme.<br /> *  associated with any draft workflow scheme.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.workflows.workflows
@@ -441,7 +441,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="get_history">
 
-Returns a workflow and related statuses for a specified workflow id and version number.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 365 days.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
+Returns a workflow and related statuses for a specified workflow id and version number.<br /><br />**Note:** Stored workflow data expires after 365 days.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to access all, including project-scoped, workflows<br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
 
 ```sql
 EXEC jira.workflows.workflows.get_history 
@@ -456,7 +456,7 @@ EXEC jira.workflows.workflows.get_history
 </TabItem>
 <TabItem value="list_history">
 
-Returns a list of workflow history entries for a specified workflow id.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 365 days.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
+Returns a list of workflow history entries for a specified workflow id.<br /><br />**Note:** Stored workflow data expires after 365 days.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to access all, including project-scoped, workflows<br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
 
 ```sql
 EXEC jira.workflows.workflows.list_history 
@@ -471,7 +471,7 @@ EXEC jira.workflows.workflows.list_history
 </TabItem>
 <TabItem value="bulk_get">
 
-Returns a list of workflows and related statuses by providing workflow names, workflow IDs, or project and issue types.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
+Returns a list of workflows and related statuses by providing workflow names, workflow IDs, or project and issue types.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to access all, including project-scoped, workflows<br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
 
 ```sql
 EXEC jira.workflows.workflows.bulk_get 
@@ -487,7 +487,7 @@ EXEC jira.workflows.workflows.bulk_get
 </TabItem>
 <TabItem value="copy">
 
-Copies an existing workflow, and the statuses it uses, into a new workflow with the given name. The copy is created in the same scope as the workflow it is copied from. If no description is provided, the copy is created with an empty description.&lt;br /&gt;&lt;br /&gt;Copying a workflow requires permission both to read the workflow being copied and to create the copy, which is created in the same scope as its source.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to copy all, including project-scoped, workflows&lt;br /&gt; *  To copy a project-scoped workflow, either the *Edit workflows* project permission, or both the *View (read-only) workflow* and *Administer projects* project permissions
+Copies an existing workflow, and the statuses it uses, into a new workflow with the given name. The copy is created in the same scope as the workflow it is copied from. If no description is provided, the copy is created with an empty description.<br /><br />Copying a workflow requires permission both to read the workflow being copied and to create the copy, which is created in the same scope as its source.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* global permission to copy all, including project-scoped, workflows<br /> *  To copy a project-scoped workflow, either the *Edit workflows* project permission, or both the *View (read-only) workflow* and *Administer projects* project permissions
 
 ```sql
 EXEC jira.workflows.workflows.copy 
@@ -503,7 +503,7 @@ EXEC jira.workflows.workflows.copy
 </TabItem>
 <TabItem value="validate_create">
 
-Validate the payload for bulk create workflows.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* project permission to create all, including global-scoped, workflows&lt;br /&gt; *  *Administer projects* project permissions to create project-scoped workflows
+Validate the payload for bulk create workflows.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* project permission to create all, including global-scoped, workflows<br /> *  *Administer projects* project permissions to create project-scoped workflows
 
 ```sql
 EXEC jira.workflows.workflows.validate_create 
@@ -518,7 +518,7 @@ EXEC jira.workflows.workflows.validate_create
 </TabItem>
 <TabItem value="preview">
 
-Returns a requested workflow within a given project. The response provides a read-only preview of the workflow, omitting full configuration details.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions
+Returns a requested workflow within a given project. The response provides a read-only preview of the workflow, omitting full configuration details.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions
 
 ```sql
 EXEC jira.workflows.workflows.preview 
@@ -535,7 +535,7 @@ EXEC jira.workflows.workflows.preview
 </TabItem>
 <TabItem value="bulk_update">
 
-Update workflows and related statuses.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* project permission to create all, including global-scoped, workflows&lt;br /&gt; *  *Administer projects* project permissions to create project-scoped workflows
+Update workflows and related statuses.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* project permission to create all, including global-scoped, workflows<br /> *  *Administer projects* project permissions to create project-scoped workflows
 
 ```sql
 EXEC jira.workflows.workflows.bulk_update 
@@ -550,7 +550,7 @@ EXEC jira.workflows.workflows.bulk_update
 </TabItem>
 <TabItem value="validate_update">
 
-Validate the payload for bulk update workflows.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* project permission to create all, including global-scoped, workflows&lt;br /&gt; *  *Administer projects* project permissions to create project-scoped workflows
+Validate the payload for bulk update workflows.<br /><br />**&#91;Permissions&#93;(#permissions) required:**<br /><br /> *  *Administer Jira* project permission to create all, including global-scoped, workflows<br /> *  *Administer projects* project permissions to create project-scoped workflows
 
 ```sql
 EXEC jira.workflows.workflows.validate_update 

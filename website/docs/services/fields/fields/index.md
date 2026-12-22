@@ -156,63 +156,63 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-start_at"><code>start_at</code></a>, <a href="#parameter-max_results"><code>max_results</code></a>, <a href="#parameter-type"><code>type</code></a>, <a href="#parameter-id"><code>id</code></a>, <a href="#parameter-query"><code>query</code></a>, <a href="#parameter-order_by"><code>order_by</code></a>, <a href="#parameter-expand"><code>expand</code></a>, <a href="#parameter-project_ids"><code>project_ids</code></a></td>
-    <td>Returns a &#91;paginated&#93;(#pagination) list of fields for Classic Jira projects. The list can include:&lt;br /&gt;&lt;br /&gt; *  all fields&lt;br /&gt; *  specific fields, by defining `id`&lt;br /&gt; *  fields that contain a string in the field name or description, by defining `query`&lt;br /&gt; *  specific fields that contain a string in the field name or description, by defining `id` and `query`&lt;br /&gt;&lt;br /&gt;Use `type` must be set to `custom` to show custom fields only.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
+    <td>Returns a &#91;paginated&#93;(#pagination) list of fields for Classic Jira projects. The list can include:<br /><br /> *  all fields<br /> *  specific fields, by defining `id`<br /> *  fields that contain a string in the field name or description, by defining `query`<br /> *  specific fields that contain a string in the field name or description, by defining `id` and `query`<br /><br />Use `type` must be set to `custom` to show custom fields only.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
     <td><CopyableCode code="insert" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-name"><code>name</code></a>, <a href="#parameter-type"><code>type</code></a></td>
     <td></td>
-    <td>Creates a custom field.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Creates a custom field.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
-    <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><a href="#replace"><CopyableCode code="replace" /></a></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-field_id"><code>field_id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Updates a custom field.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Updates a custom field.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
     <td><CopyableCode code="delete" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Deletes a custom field. The custom field is deleted whether it is in the trash or not. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.&lt;br /&gt;&lt;br /&gt;This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Deletes a custom field. The custom field is deleted whether it is in the trash or not. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.<br /><br />This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#list_all"><CopyableCode code="list_all" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns system and custom issue fields according to the following rules:&lt;br /&gt;&lt;br /&gt; *  Fields that cannot be added to the issue navigator are always returned.&lt;br /&gt; *  Fields that cannot be placed on an issue screen are always returned.&lt;br /&gt; *  Fields that depend on global Jira settings are only returned if the setting is enabled. That is, timetracking fields, subtasks, votes, and watches.&lt;br /&gt; *  Fields that are not associated to any used field configurations or screens are not returned.&lt;br /&gt; *  For all other fields, this operation only returns the fields that the user has permission to view (that is, the field is used in at least one project that the user has *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.)&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.</td>
+    <td>Returns system and custom issue fields according to the following rules:<br /><br /> *  Fields that cannot be added to the issue navigator are always returned.<br /> *  Fields that cannot be placed on an issue screen are always returned.<br /> *  Fields that depend on global Jira settings are only returned if the setting is enabled. That is, timetracking fields, subtasks, votes, and watches.<br /> *  Fields that are not associated to any used field configurations or screens are not returned.<br /> *  For all other fields, this operation only returns the fields that the user has permission to view (that is, the field is used in at least one project that the user has *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.)<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.</td>
 </tr>
 <tr>
     <td><a href="#remove_associations"><CopyableCode code="remove_associations" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-associationContexts"><code>associationContexts</code></a>, <a href="#parameter-fields"><code>fields</code></a></td>
     <td></td>
-    <td>Unassociates a set of fields with a project and issue type context.&lt;br /&gt;&lt;br /&gt;Fields will be unassociated with all projects/issue types that share the same field configuration which the provided project and issue types are using. This means that while the field will be unassociated with the provided project and issue types, it will also be unassociated with any other projects and issue types that share the same field configuration.&lt;br /&gt;&lt;br /&gt;If a success response is returned it means that the field association has been removed in any applicable contexts where it was present.&lt;br /&gt;&lt;br /&gt;Up to 50 fields and up to 100 projects and issue types can be unassociated in a single request. If more fields or projects are provided a 400 response will be returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Unassociates a set of fields with a project and issue type context.<br /><br />Fields will be unassociated with all projects/issue types that share the same field configuration which the provided project and issue types are using. This means that while the field will be unassociated with the provided project and issue types, it will also be unassociated with any other projects and issue types that share the same field configuration.<br /><br />If a success response is returned it means that the field association has been removed in any applicable contexts where it was present.<br /><br />Up to 50 fields and up to 100 projects and issue types can be unassociated in a single request. If more fields or projects are provided a 400 response will be returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#create_associations"><CopyableCode code="create_associations" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a>, <a href="#parameter-associationContexts"><code>associationContexts</code></a>, <a href="#parameter-fields"><code>fields</code></a></td>
     <td></td>
-    <td>Associates fields with projects.&lt;br /&gt;&lt;br /&gt;Fields will be associated with each issue type on the requested projects.&lt;br /&gt;&lt;br /&gt;Fields will be associated with all projects that share the same field configuration which the provided projects are using. This means that while the field will be associated with the requested projects, it will also be associated with any other projects that share the same field configuration.&lt;br /&gt;&lt;br /&gt;If a success response is returned it means that the field association has been created in any applicable contexts where it wasn't already present.&lt;br /&gt;&lt;br /&gt;Up to 50 fields and up to 100 projects can be associated in a single request. If more fields or projects are provided a 400 response will be returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Associates fields with projects.<br /><br />Fields will be associated with each issue type on the requested projects.<br /><br />Fields will be associated with all projects that share the same field configuration which the provided projects are using. This means that while the field will be associated with the requested projects, it will also be associated with any other projects that share the same field configuration.<br /><br />If a success response is returned it means that the field association has been created in any applicable contexts where it wasn't already present.<br /><br />Up to 50 fields and up to 100 projects can be associated in a single request. If more fields or projects are provided a 400 response will be returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#restore"><CopyableCode code="restore" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Restores a custom field from trash. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Restores a custom field from trash. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 <tr>
     <td><a href="#trash"><CopyableCode code="trash" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Moves a custom field to trash. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
+    <td>Moves a custom field to trash. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).</td>
 </tr>
 </tbody>
 </table>
@@ -298,7 +298,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Returns a &#91;paginated&#93;(#pagination) list of fields for Classic Jira projects. The list can include:&lt;br /&gt;&lt;br /&gt; *  all fields&lt;br /&gt; *  specific fields, by defining `id`&lt;br /&gt; *  fields that contain a string in the field name or description, by defining `query`&lt;br /&gt; *  specific fields that contain a string in the field name or description, by defining `id` and `query`&lt;br /&gt;&lt;br /&gt;Use `type` must be set to `custom` to show custom fields only.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
+Returns a &#91;paginated&#93;(#pagination) list of fields for Classic Jira projects. The list can include:<br /><br /> *  all fields<br /> *  specific fields, by defining `id`<br /> *  fields that contain a string in the field name or description, by defining `query`<br /> *  specific fields that contain a string in the field name or description, by defining `id` and `query`<br /><br />Use `type` must be set to `custom` to show custom fields only.<br /><br />**&#91;Permissions&#93;(#permissions) required:** Permission to access Jira.
 
 ```sql
 SELECT
@@ -345,7 +345,7 @@ AND project_ids = '{{ project_ids }}'
 >
 <TabItem value="create">
 
-Creates a custom field.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Creates a custom field.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 INSERT INTO jira.fields.fields (
@@ -451,20 +451,20 @@ searchable
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
-    defaultValue="update"
+    defaultValue="replace"
     values={[
-        { label: 'update', value: 'update' }
+        { label: 'replace', value: 'replace' }
     ]}
 >
-<TabItem value="update">
+<TabItem value="replace">
 
-Updates a custom field.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Updates a custom field.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
-UPDATE jira.fields.fields
+REPLACE jira.fields.fields
 SET 
 description = '{{ description }}',
 name = '{{ name }}',
@@ -487,7 +487,7 @@ AND cloud_id = '{{ cloud_id }}' --required unless ATLASSIAN_CLOUD_ID is set;
 >
 <TabItem value="delete">
 
-Deletes a custom field. The custom field is deleted whether it is in the trash or not. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.&lt;br /&gt;&lt;br /&gt;This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Deletes a custom field. The custom field is deleted whether it is in the trash or not. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.<br /><br />This operation is &#91;asynchronous&#93;(#async). Follow the `location` link in the response to determine the status of the task and use &#91;Get task&#93;(#api-rest-api-3-task-taskId-get) to obtain subsequent updates.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 DELETE FROM jira.fields.fields
@@ -515,7 +515,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="list_all">
 
-Returns system and custom issue fields according to the following rules:&lt;br /&gt;&lt;br /&gt; *  Fields that cannot be added to the issue navigator are always returned.&lt;br /&gt; *  Fields that cannot be placed on an issue screen are always returned.&lt;br /&gt; *  Fields that depend on global Jira settings are only returned if the setting is enabled. That is, timetracking fields, subtasks, votes, and watches.&lt;br /&gt; *  Fields that are not associated to any used field configurations or screens are not returned.&lt;br /&gt; *  For all other fields, this operation only returns the fields that the user has permission to view (that is, the field is used in at least one project that the user has *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.)&lt;br /&gt;&lt;br /&gt;This operation can be accessed anonymously.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** None.
+Returns system and custom issue fields according to the following rules:<br /><br /> *  Fields that cannot be added to the issue navigator are always returned.<br /> *  Fields that cannot be placed on an issue screen are always returned.<br /> *  Fields that depend on global Jira settings are only returned if the setting is enabled. That is, timetracking fields, subtasks, votes, and watches.<br /> *  Fields that are not associated to any used field configurations or screens are not returned.<br /> *  For all other fields, this operation only returns the fields that the user has permission to view (that is, the field is used in at least one project that the user has *Browse Projects* &#91;project permission&#93;(https:​//confluence.atlassian.com/x/yodKLg) for.)<br /><br />This operation can be accessed anonymously.<br /><br />**&#91;Permissions&#93;(#permissions) required:** None.
 
 ```sql
 EXEC jira.fields.fields.list_all 
@@ -525,7 +525,7 @@ EXEC jira.fields.fields.list_all
 </TabItem>
 <TabItem value="remove_associations">
 
-Unassociates a set of fields with a project and issue type context.&lt;br /&gt;&lt;br /&gt;Fields will be unassociated with all projects/issue types that share the same field configuration which the provided project and issue types are using. This means that while the field will be unassociated with the provided project and issue types, it will also be unassociated with any other projects and issue types that share the same field configuration.&lt;br /&gt;&lt;br /&gt;If a success response is returned it means that the field association has been removed in any applicable contexts where it was present.&lt;br /&gt;&lt;br /&gt;Up to 50 fields and up to 100 projects and issue types can be unassociated in a single request. If more fields or projects are provided a 400 response will be returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Unassociates a set of fields with a project and issue type context.<br /><br />Fields will be unassociated with all projects/issue types that share the same field configuration which the provided project and issue types are using. This means that while the field will be unassociated with the provided project and issue types, it will also be unassociated with any other projects and issue types that share the same field configuration.<br /><br />If a success response is returned it means that the field association has been removed in any applicable contexts where it was present.<br /><br />Up to 50 fields and up to 100 projects and issue types can be unassociated in a single request. If more fields or projects are provided a 400 response will be returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.fields.remove_associations 
@@ -540,7 +540,7 @@ EXEC jira.fields.fields.remove_associations
 </TabItem>
 <TabItem value="create_associations">
 
-Associates fields with projects.&lt;br /&gt;&lt;br /&gt;Fields will be associated with each issue type on the requested projects.&lt;br /&gt;&lt;br /&gt;Fields will be associated with all projects that share the same field configuration which the provided projects are using. This means that while the field will be associated with the requested projects, it will also be associated with any other projects that share the same field configuration.&lt;br /&gt;&lt;br /&gt;If a success response is returned it means that the field association has been created in any applicable contexts where it wasn't already present.&lt;br /&gt;&lt;br /&gt;Up to 50 fields and up to 100 projects can be associated in a single request. If more fields or projects are provided a 400 response will be returned.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Associates fields with projects.<br /><br />Fields will be associated with each issue type on the requested projects.<br /><br />Fields will be associated with all projects that share the same field configuration which the provided projects are using. This means that while the field will be associated with the requested projects, it will also be associated with any other projects that share the same field configuration.<br /><br />If a success response is returned it means that the field association has been created in any applicable contexts where it wasn't already present.<br /><br />Up to 50 fields and up to 100 projects can be associated in a single request. If more fields or projects are provided a 400 response will be returned.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.fields.create_associations 
@@ -555,7 +555,7 @@ EXEC jira.fields.fields.create_associations
 </TabItem>
 <TabItem value="restore">
 
-Restores a custom field from trash. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Restores a custom field from trash. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.fields.restore 
@@ -566,7 +566,7 @@ EXEC jira.fields.fields.restore
 </TabItem>
 <TabItem value="trash">
 
-Moves a custom field to trash. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
+Moves a custom field to trash. See &#91;Edit or delete a custom field&#93;(https:​//confluence.atlassian.com/x/Z44fOw) for more information on trashing and deleting custom fields.<br /><br />**&#91;Permissions&#93;(#permissions) required:** *Administer Jira* &#91;global permission&#93;(https:​//confluence.atlassian.com/x/x4dKLg).
 
 ```sql
 EXEC jira.fields.fields.trash 
