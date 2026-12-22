@@ -168,17 +168,17 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 <tr id="parameter-template_key">
     <td><CopyableCode code="template_key" /></td>
     <td><code>string</code></td>
-    <td>The \&#123;@link String\&#125; containing the key of the custom template to remove (wire: templateKey)</td>
+    <td>The key of the custom template to remove (wire: templateKey)</td>
 </tr>
 <tr id="parameter-project_id">
     <td><CopyableCode code="project_id" /></td>
     <td><code>string</code></td>
-    <td>optional - The \&#123;@link String\&#125; containing the project key linked to the custom template to retrieve (wire: projectId)</td>
+    <td>optional - The project key linked to the custom template to retrieve (wire: projectId)</td>
 </tr>
 <tr id="parameter-template_key">
     <td><CopyableCode code="template_key" /></td>
     <td><code>string</code></td>
-    <td>optional - The \&#123;@link String\&#125; containing the key of the custom template to retrieve (wire: templateKey)</td>
+    <td>optional - The key of the custom template to retrieve (wire: templateKey)</td>
 </tr>
 </tbody>
 </table>

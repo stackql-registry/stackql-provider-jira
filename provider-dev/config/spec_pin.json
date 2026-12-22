@@ -4,12 +4,12 @@
       "url": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
       "filename": "jira-platform-v3.json",
       "title": "The Jira Cloud platform REST API",
-      "spec_version": "1001.0.0-SNAPSHOT-c708f3bbbb25201455fbb24169cbdc71ef7764bf",
+      "spec_version": "1001.0.0-SNAPSHOT-b645a4b125af27868e93be51f0205cb9f3c1026d",
       "openapi": "3.0.1",
-      "paths": 433,
-      "operations": 630,
-      "sha256": "05c9357d861df796a65befa116f55f95fbbac1daaca60e0a1bf2ca3ba101c2ed",
-      "sanitized_sha256": "84d34031aff9549a5f4a8cd5669d5d54c7611ee81953816edb3313428fcd32e5",
+      "paths": 435,
+      "operations": 632,
+      "sha256": "79fbaba4331dd35327b3487699d0b653daab3a4169f5aa70d1e7bb2ba8602aa2",
+      "sanitized_sha256": "edb579eaa6483912b88ca519d2091c9c0ffb79c7fed2f447918c45b0f693d5b1",
       "fixes": {
         "type_null_to_nullable": 0,
         "type_array_lowered": 0,
@@ -22,11 +22,11 @@
         "property_response_schema_injected": 0,
         "array_or_item_response_lowered": 1,
         "documented_required_parameter_flagged": 3,
-        "data_security_policy_removed": 630
+        "data_security_policy_removed": 632
       },
       "redactions": {},
-      "bytes": 2515383,
-      "fetched": "2026-11-26"
+      "bytes": 2553777,
+      "fetched": "2026-12-22"
     },
     "software": {
       "url": "https://developer.atlassian.com/cloud/jira/software/swagger.v3.json",
@@ -36,8 +36,8 @@
       "openapi": "3.0.1",
       "paths": 78,
       "operations": 105,
-      "sha256": "4e108d54b99064475c6ba0f986cce46dcace81336e034b58a5400b93174b927a",
-      "sanitized_sha256": "f1951b77941c665b2ffab781e7f56d3c016e5847c0714f099774e4586fff0a39",
+      "sha256": "01d888e057c7b6aab7752c6e7c9eb253625975d0b3eba86259de9815a3dcbdfe",
+      "sanitized_sha256": "20da8e9dbaed346edd6af77bc1cdec29a813461c3361b4a25079404547281bf8",
       "fixes": {
         "type_null_to_nullable": 0,
         "type_array_lowered": 0,
@@ -53,8 +53,8 @@
         "data_security_policy_removed": 92
       },
       "redactions": {},
-      "bytes": 658314,
-      "fetched": "2026-11-25"
+      "bytes": 664267,
+      "fetched": "2026-12-22"
     }
   }
 }

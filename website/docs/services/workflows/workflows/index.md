@@ -162,14 +162,14 @@ The following methods are available for this resource:
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td></td>
-    <td>Returns a workflow and related statuses for a specified workflow id and version number.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 60 days. Additionally, no data from before the 30th of October 2025 is available.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
+    <td>Returns a workflow and related statuses for a specified workflow id and version number.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 365 days.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#list_history"><CopyableCode code="list_history" /></a></td>
     <td><CopyableCode code="exec" /></td>
     <td><a href="#parameter-cloud_id"><code>cloud_id</code></a></td>
     <td><a href="#parameter-expand"><code>expand</code></a></td>
-    <td>Returns a list of workflow history entries for a specified workflow id.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 60 days. Additionally, no data from before the 30th of October 2025 is available.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
+    <td>Returns a list of workflow history entries for a specified workflow id.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 365 days.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows</td>
 </tr>
 <tr>
     <td><a href="#bulk_get"><CopyableCode code="bulk_get" /></a></td>
@@ -441,7 +441,7 @@ EXEC variables use wire (API) names.
 >
 <TabItem value="get_history">
 
-Returns a workflow and related statuses for a specified workflow id and version number.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 60 days. Additionally, no data from before the 30th of October 2025 is available.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
+Returns a workflow and related statuses for a specified workflow id and version number.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 365 days.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
 
 ```sql
 EXEC jira.workflows.workflows.get_history 
@@ -456,7 +456,7 @@ EXEC jira.workflows.workflows.get_history
 </TabItem>
 <TabItem value="list_history">
 
-Returns a list of workflow history entries for a specified workflow id.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 60 days. Additionally, no data from before the 30th of October 2025 is available.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
+Returns a list of workflow history entries for a specified workflow id.&lt;br /&gt;&lt;br /&gt;**Note:** Stored workflow data expires after 365 days.&lt;br /&gt;&lt;br /&gt;**&#91;Permissions&#93;(#permissions) required:**&lt;br /&gt;&lt;br /&gt; *  *Administer Jira* global permission to access all, including project-scoped, workflows&lt;br /&gt; *  At least one of the *Administer projects* and *View (read-only) workflow* project permissions to access project-scoped workflows
 
 ```sql
 EXEC jira.workflows.workflows.list_history 

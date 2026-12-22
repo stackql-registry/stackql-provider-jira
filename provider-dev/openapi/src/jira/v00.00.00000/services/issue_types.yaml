@@ -2,7 +2,7 @@ openapi: 3.0.1
 info:
   title: Jira Issue Types
   description: Issue types, issue type properties, issue type schemes and issue type screen schemes.
-  version: 1001.0.0-SNAPSHOT-c708f3bbbb25201455fbb24169cbdc71ef7764bf
+  version: 1001.0.0-SNAPSHOT-b645a4b125af27868e93be51f0205cb9f3c1026d
   x-stackQL-sourceSpec: platform
 paths:
   /rest/api/3/issuetype:
@@ -175,7 +175,6 @@ paths:
             - read:project-category:jira
             - read:project:jira
           state: Beta
-      x-experimental: true
       x-atlassian-connect-scope: READ
   /rest/api/3/issuetype/{id}:
     delete:

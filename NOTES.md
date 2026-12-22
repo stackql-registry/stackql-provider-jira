@@ -97,7 +97,7 @@ The Jira Software operations declare these granular scopes in the spec's `securi
 ### 15. Engine facts for this build (stackql v1.1.959, omnisdk)
 
 - INSERT and UPDATE send typed JSON: `project_id = 10001` as a number, `released = true` as a boolean (live), JSON-shaped strings as objects and arrays (`fields`, `@user = '["..."]'` in EXEC).
-- A snake_case column, parameter or body attribute resolves to the camelCase wire name (`request.nativeCasing: camel` on all 611 methods, `snake_case_aliases: true`).
+- A snake_case column, parameter or body attribute resolves to the camelCase wire name (`request.nativeCasing: camel` on all 613 methods, `snake_case_aliases: true`).
 - A read of an absent issue surfaces the vendor's 404 body (`Issue does not exist or you do not have permission to see it.`).
 - The generator applies the CSV objectKey to GET methods only (finding 11).
 - pystackql returns an empty result for a read whose HTTP call failed, even with `suppress_errors=False` (stackql prints `null` on stdout and the failure on stderr); the smoke harness runs `stackql exec` itself and reads both streams.
@@ -129,6 +129,8 @@ Post-process rule 10 renames the path parameters to snake_case (369 parameters o
 
 2026-11-26: platform refreshed (version `1001.0.0-SNAPSHOT-a7b4351c...` -> `-c708f3bb...`, sha256 `b303b589...` -> `05c9357d...`); software unchanged. `spec_diff.mjs`: 630 -> 630 operations, none added, removed or renamed; schemas 1000 -> 1001, `ContextDefaultValueUpdate` added, `CustomFieldContextDefaultValuesUpdate` and `IssueTypeDefaultValueUpdate` changed: the body of `PUT /rest/api/3/field/{fieldId}/context/defaultValues` (`setContextDefaultValues`, x-experimental; `fields.custom_field_context_default_values.update`) takes a required `contexts` array of `{contextId, defaultValues, mode: merge | replace}` instead of `defaultValues`, so the UPDATE column is `contexts`. No fix-class candidates; the fix counts are as before. `make build`: the dictionary kept all 646 rows (0 added, 0 removed), 217 resources; `make test` passes (25/25, 59/59, meta-route). `make survey-pagination`: host classes unchanged (gateway 17, other host 2); four reads now evidence the gateway by `nextPage` instead of `self`.
 
+2026-12-22: both documents refreshed (spec-drift issue #5). Platform: version `-c708f3bb...` -> `-b645a4b1...`, sha256 `05c9357d...` -> `79fbaba4...`. `spec_diff.mjs`: 630 -> 632 operations, 2 added, none removed or renamed: `POST /rest/api/3/agents/sessions/search` (`searchAgentSessions`) and `GET /rest/api/3/issue/{issueIdOrKey}/agents/sessions/{conversationId}/repositories` (`getRepositories`), both x-experimental Rovo agent session reads under the `Agents` tag. Schemas 1001 -> 1048 (47 added: the `AgentSession*` family and the per-field-type `IssueTypeDefaultValue*Payload` family, `WorkflowChangeSummary`; 14 changed, none removed). Parameters: `GET /project/search` gained `nullsLast`; `GET /workflow/rule/config` lost `draft` (app-only, excluded, no provider change). Software: sha256 `4e108d54...` -> `01d888e0...`, 105 -> 105 operations, schemas unchanged (description and example text only). No fix-class candidates; the fix counts are as before plus the two new operations under `data_security_policy_removed`. Mapping: two `mapping_rules.mjs` entries next to the existing agent session rules - the search takes 1 to 20 work items in the body and pages each by its own body cursor, so it is an EXEC (`system.agent_sessions.search`, like `start_batch` / `start_uniform`), and the repository read is a single object (`system.agent_session_repositories.get`). `make build`: the dictionary kept all 646 rows (2 added, 0 removed), 218 resources, 613 methods; `make test` passes (25/25, 59/59, meta-route). `make survey-pagination` not re-run: neither new operation is a PageBean read, so the host classes cannot change.
+
 ## Engine issues to file
 
 Not filed from this build (filing is outward-facing; for the maintainers to raise):
@@ -148,7 +150,7 @@ Not filed from this build (filing is outward-facing; for the maintainers to rais
 
 ## Testing requirements
 
-- `make test` green after every regeneration (offline 25 checks, integration 59 checks, meta-route walk of 17 services and 217 resources).
+- `make test` green after every regeneration (offline 25 checks, integration 59 checks, meta-route walk of 17 services and 218 resources).
 - `make smoke` against the dedicated trial site before a publish; `make smoke-live` after (the provider is not in the public registry yet, so `--live` fails until it is published).
 - `make survey-pagination` after a spec refresh, then review `pagination_survey.json`.
 - Budget: Jira Cloud does not bill per call; the suite creates nothing billable (0.00). The gated `make smoke-project-lifecycle` creates and deletes a whole project (`enable_undo = false`).
